@@ -390,8 +390,8 @@ Reescribir "Uso" y "Estructura" para que `app.py` sea la app didáctica (4 pasos
 Run: `python -m pytest tests/ -q`
 Expected: `20 passed` (11 de `test_sdv_app.py` + 9 de `test_app_didactica.py`)
 
-Run: `python -c "import pathlib; t=pathlib.Path('app.py').read_text(encoding='utf-8'); print(len(t.splitlines()))"`
-Expected: entre 180 y 260
+Run: `$logicas = (Get-Content app.py) | Where-Object { $_.Trim() -ne "" -and -not $_.Trim().StartsWith("#") }; $logicas.Count`
+Expected: entre 180 y 260 líneas de código (el total incluye comentarios y líneas en blanco)
 
 Run: `Select-String -Path app.py -Pattern "unsafe_allow_html|use_container_width|components\.v1" -SimpleMatch`
 Expected: sin resultados
