@@ -1,0 +1,60 @@
+# Tema nativo de Streamlit (sin CSS). Claro + oscuro: si existen ambas
+# variantes, el usuario puede alternar el modo desde el menú de la app.
+
+[theme.light]
+primaryColor = "#4f46e5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7ff"
+textColor = "#1e1b4b"
+linkColor = "#4338ca"
+borderColor = "#e0e7ff"
+codeBackgroundColor = "#f5f7ff"
+linkUnderline = false
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "large"
+buttonRadius = "large"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+headingFontSizes = ["2.1rem", "1.6rem", "1.25rem", "1.05rem", "1rem", "0.9rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+dataframeBorderColor = "#e0e7ff"
+dataframeHeaderBackgroundColor = "#eef2ff"
+dataframeHeaderTextColor = "#312e81"
+chartCategoricalColors = ["#4f46e5", "#0891b2", "#16a34a", "#d97706", "#db2777", "#7c3aed", "#64748b"]
+greenColor = "#16a34a"
+orangeColor = "#d97706"
+redColor = "#dc2626"
+
+[theme.light.sidebar]
+backgroundColor = "#f5f7ff"
+borderColor = "#e0e7ff"
+
+[theme.dark]
+primaryColor = "#a5b4fc"
+backgroundColor = "#0b1020"
+secondaryBackgroundColor = "#151b2e"
+textColor = "#e2e8f0"
+linkColor = "#c7d2fe"
+borderColor = "#26304a"
+codeBackgroundColor = "#151b2e"
+linkUnderline = false
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "large"
+buttonRadius = "large"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+headingFontSizes = ["2.1rem", "1.6rem", "1.25rem", "1.05rem", "1rem", "0.9rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+dataframeBorderColor = "#26304a"
+dataframeHeaderBackgroundColor = "#1e1b4b"
+dataframeHeaderTextColor = "#e2e8f0"
+chartCategoricalColors = ["#a5b4fc", "#22d3ee", "#4ade80", "#fbbf24", "#f472b6", "#c084fc", "#94a3b8"]
+greenColor = "#4ade80"
+orangeColor = "#fbbf24"
+redColor = "#f87171"
+
+[theme.dark.sidebar]
+backgroundColor = "#0b1020"
+borderColor = "#26304a"
