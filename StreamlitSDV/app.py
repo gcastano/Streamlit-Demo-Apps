@@ -117,6 +117,27 @@ def nombre_tabla(archivo: str) -> str:
     return limpio or "datos"
 
 
+def entrenar(
+    df: pd.DataFrame,
+    metadata: Metadata,
+    tabla: str,
+    modelo: str,
+    filas: int,
+    epocas: int = 15,
+) -> pd.DataFrame:
+    """Entrena el sintetizador elegido y devuelve las filas sintéticas."""
+    if modelo in MODELOS_GENERATIVOS:
+        sintetizador = MODELOS[modelo](
+            metadata, epochs=epocas, verbose=False, locales=["es_ES"]
+        )
+    else:
+        sintetizador = MODELOS[modelo](metadata, locales=["es_ES"])
+    sintetizador.fit({tabla: df})
+    salida = sintetizador.sample(num_rows=filas)
+    # Con una tabla, SDV devuelve {tabla: DataFrame} o un DataFrame.
+    return salida[tabla] if isinstance(salida, dict) else salida
+
+
 def _cargar(df: pd.DataFrame, tabla: str) -> None:
     """Guarda los datos en la sesión y detecta su metadata."""
     st.session_state["df"] = df
@@ -213,3 +234,58 @@ with st.container(border=True):
 # Sin datos no hay nada que entrenar: se detiene aquí.
 if ss.df is None:
     st.stop()
+
+# ---------------------------------------------------------------- paso 3
+with st.container(border=True):
+    st.badge("Paso 3", color="violet")
+    st.subheader("Entrenar y generar", icon=":material/tune:")
+    st.caption(
+        "El sintetizador aprende la distribución de tus datos y genera filas "
+        "nuevas con `fit` y `sample`."
+    )
+
+    # Las redes neuronales aceptan épocas; la copula gaussiana no.
+    modelo = st.selectbox(
+        "Algoritmo",
+        list(MODELOS),
+        key="sel_modelo",
+        help="Gaussian Copula es el más rápido para empezar.",
+    )
+    epocas = 15
+    if modelo in MODELOS_GENERATIVOS:
+        epocas = st.slider(
+            "Épocas de entrenamiento",
+            min_value=1,
+            max_value=100,
+            value=15,
+            key="slider_epocas",
+            help="Cuántas vueltas da la red neuronal. Más épocas, más tiempo.",
+        )
+
+    filas = st.number_input(
+        "Filas sintéticas",
+        min_value=10,
+        max_value=100_000,
+        value=500,
+        step=50,
+        key="num_filas",
+    )
+    st.caption(DESCRIPCIONES[modelo])
+
+    if st.button(
+        "Entrenar y generar",
+        type="primary",
+        icon=":material/play_arrow:",
+        key="btn_entrenar",
+    ):
+        if ss.metadata is None:
+            st.error("No pude generar los datos: no hay metadata válida.")
+        else:
+            try:
+                with st.spinner("Entrenando el sintetizador…"):
+                    ss.sintetico = entrenar(
+                        ss.df, ss.metadata, ss.tabla, modelo, int(filas), int(epocas)
+                    )
+            except Exception as exc:  # noqa: BLE001 - SDV puede fallar con pocos datos
+                ss.sintetico = None
+                st.error(f"No pude generar los datos: {exc}")

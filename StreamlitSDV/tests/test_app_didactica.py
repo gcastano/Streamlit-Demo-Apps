@@ -2,6 +2,7 @@
 import tomllib
 from pathlib import Path
 
+import pandas as pd
 from streamlit.testing.v1 import AppTest
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -41,3 +42,35 @@ def test_corrector_de_tipo_actualiza_sdtype():
     assert not at.exception
     columnas = at.session_state["metadata"].to_dict()["tables"]["hoteles"]["columns"]
     assert columnas["estrellas"]["sdtype"] == "categorical"
+
+
+def test_paso_3_entrena_y_genera_filas_exactas():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    _el(at.number_input, "num_filas").set_value(500)
+    _el(at.button, "btn_entrenar").click()
+    at.run()
+    assert not at.exception
+    assert len(at.session_state["sintetico"]) == 500
+
+
+def test_modelo_generativo_expone_epocas():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    _el(at.selectbox, "sel_modelo").set_value("CTGAN")
+    at.run()
+    assert not at.exception
+    assert _el(at.slider, "slider_epocas").value == 15
+
+
+def test_dataset_vacio_muestra_error_sin_traceback():
+    at = AppTest.from_file(str(APP), default_timeout=180)
+    at.session_state["df"] = pd.DataFrame({"a": [], "b": []})
+    at.session_state["tabla"] = "datos"
+    at.run()
+    _el(at.button, "btn_entrenar").click()
+    at.run()
+    assert not at.exception
+    assert any("No pude generar" in e.value for e in at.error)
