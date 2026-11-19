@@ -16,6 +16,25 @@ def test_tema_tiene_modo_claro_y_oscuro():
     assert cfg["theme"]["light"]["sidebar"]["backgroundColor"] == "#f5f7ff"
 
 
+def _claves(diccionario, prefijo=""):
+    """Aplana un TOML anidado en claves tipo 'theme.light.primaryColor'."""
+    for clave, valor in diccionario.items():
+        ruta = f"{prefijo}{clave}"
+        if isinstance(valor, dict):
+            yield from _claves(valor, f"{ruta}.")
+        else:
+            yield ruta
+
+
+def test_todas_las_claves_del_tema_son_validas():
+    from streamlit import config
+
+    cfg = tomllib.loads((RAIZ / ".streamlit" / "config.toml").read_text(encoding="utf-8"))
+    validas = set(config.get_config_options())
+    invalidas = [clave for clave in _claves(cfg) if clave not in validas]
+    assert invalidas == []
+
+
 def _el(elementos, key):
     return next(e for e in elementos if e.key == key)
 
@@ -53,6 +72,19 @@ def test_paso_3_entrena_y_genera_filas_exactas():
     at.run()
     assert not at.exception
     assert len(at.session_state["sintetico"]) == 500
+
+
+def test_tvae_entrena_y_genera():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    _el(at.selectbox, "sel_modelo").set_value("TVAE")
+    at.run()
+    _el(at.number_input, "num_filas").set_value(50)
+    _el(at.button, "btn_entrenar").click()
+    at.run()
+    assert not at.exception
+    assert at.session_state["sintetico"] is not None, [e.value for e in at.error]
 
 
 def test_modelo_generativo_expone_epocas():

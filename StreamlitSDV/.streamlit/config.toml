@@ -1,6 +1,10 @@
 # Tema nativo de Streamlit (sin CSS). Claro + oscuro: si existen ambas
 # variantes, el usuario puede alternar el modo desde el menú de la app.
 
+[theme]
+# showSidebarBorder solo existe a nivel de tema, no por variante.
+showSidebarBorder = true
+
 [theme.light]
 primaryColor = "#4f46e5"
 backgroundColor = "#ffffff"
@@ -11,7 +15,7 @@ borderColor = "#e0e7ff"
 codeBackgroundColor = "#f5f7ff"
 linkUnderline = false
 showWidgetBorder = true
-showSidebarBorder = true
+
 baseRadius = "large"
 buttonRadius = "large"
 font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
@@ -40,7 +44,7 @@ borderColor = "#26304a"
 codeBackgroundColor = "#151b2e"
 linkUnderline = false
 showWidgetBorder = true
-showSidebarBorder = true
+
 baseRadius = "large"
 buttonRadius = "large"
 font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"

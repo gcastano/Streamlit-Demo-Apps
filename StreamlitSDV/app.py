@@ -91,11 +91,11 @@ def detectar_metadata(df: pd.DataFrame, tabla: str) -> Metadata:
 def entrenar(df: pd.DataFrame, metadata: Metadata, tabla: str, modelo: str,
              filas: int, epocas: int = 15) -> pd.DataFrame:
     """Entrena el sintetizador elegido y devuelve las filas sintéticas."""
-    if modelo in MODELOS_GENERATIVOS:
-        sintetizador = MODELOS[modelo](metadata, epochs=epocas, verbose=False,
-                                       locales=["es_ES"])
-    else:
-        sintetizador = MODELOS[modelo](metadata, locales=["es_ES"])
+    kwargs = {"epochs": epocas, "verbose": False} if modelo in MODELOS_GENERATIVOS else {}
+    # TVAE no acepta `locales` en SDV 2.2 (los demás sí lo usan para los sdtypes PII).
+    if modelo != "TVAE":
+        kwargs["locales"] = ["es_ES"]
+    sintetizador = MODELOS[modelo](metadata, **kwargs)
     sintetizador.fit({tabla: df})
     salida = sintetizador.sample(num_rows=filas)
     # Con una tabla, SDV devuelve {tabla: DataFrame} o un DataFrame.
