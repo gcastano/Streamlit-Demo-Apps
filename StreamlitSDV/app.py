@@ -1,0 +1,215 @@
+"""StreamlitSDV — app didáctica para explicar cómo usar SDV (Synthetic Data Vault).
+
+Cuatro pasos: tus datos -> metadata que detecta SDV -> entrenar y generar -> evaluar.
+En cada paso se muestra el código de SDV que se está ejecutando por detrás.
+"""
+import io
+import re
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import streamlit as st
+from sdv.metadata import Metadata
+from sdv.single_table import (
+    CTGANSynthesizer,
+    CopulaGANSynthesizer,
+    GaussianCopulaSynthesizer,
+    TVAESynthesizer,
+)
+
+# ---------------------------------------------------------------- página
+st.set_page_config(
+    page_title="StreamlitSDV",
+    page_icon=":material/database:",
+    layout="wide",
+)
+
+# ---------------------------------------------------------------- configuración
+# Nombre que ve el usuario -> clase del sintetizador de SDV.
+MODELOS = {
+    "Gaussian Copula": GaussianCopulaSynthesizer,
+    "CTGAN": CTGANSynthesizer,
+    "TVAE": TVAESynthesizer,
+    "CopulaGAN": CopulaGANSynthesizer,
+}
+# Estos tres son redes neuronales: tardan más y aceptan "epochs".
+MODELOS_GENERATIVOS = {"CTGAN", "TVAE", "CopulaGAN"}
+DESCRIPCIONES = {
+    "Gaussian Copula": "Rápido y buena base: copia la distribución de tus datos.",
+    "CTGAN": "Red generativa: captura relaciones complejas, pero entrena lento.",
+    "TVAE": "Autoencoder: rápido y estable, buena opción intermedia.",
+    "CopulaGAN": "Variante de CTGAN con copulas: más lenta, a veces más fiel.",
+}
+# Tipos de columna que SDV entiende. "pii" NO existe como sdtype.
+SDTYPES_CORREGIBLES = [
+    "numerical",
+    "categorical",
+    "datetime",
+    "boolean",
+    "id",
+    "email",
+    "first_name",
+    "last_name",
+    "phone_number",
+    "country_code",
+]
+TABLA_DEMO = "hoteles"
+
+# Código de SDV que se muestra al alumno (es el mismo que ejecuta la app).
+CODIGO_SDV = '''from sdv.metadata import Metadata
+from sdv.single_table import GaussianCopulaSynthesizer
+
+# 1) SDV mira los datos y deduce tipos y claves
+metadata = Metadata.detect_from_dataframes({"hoteles": df})
+
+# 2) El sintetizador aprende de los datos reales
+sintetizador = GaussianCopulaSynthesizer(metadata)
+sintetizador.fit({"hoteles": df})
+
+# 3) Se generan filas nuevas, no copias
+sintetico = sintetizador.sample(num_rows=500)["hoteles"]'''
+
+
+# ---------------------------------------------------------------- funciones puras
+def tabla_demo() -> pd.DataFrame:
+    """Datos de ejemplo: 200 hoteles inventados con semilla fija (reproducible)."""
+    rng = np.random.default_rng(42)
+    n = 200
+    return pd.DataFrame(
+        {
+            "hotel_id": [f"H-{i:04d}" for i in range(1, n + 1)],
+            "ciudad": rng.choice(["Madrid", "Bogotá", "CDMX", "Buenos Aires"], n),
+            "estrellas": rng.integers(1, 6, n),
+            "habitaciones": rng.integers(10, 400, n),
+            "precio_noche": np.round(rng.uniform(50, 450, n), 2),
+            "apertura": pd.to_datetime("2020-01-01")
+            + pd.to_timedelta(rng.integers(0, 2000, n), unit="D"),
+        }
+    )
+
+
+def leer_archivo(nombre: str, contenido: bytes) -> pd.DataFrame:
+    """Lee un CSV, un Excel (primera hoja) o un JSON y devuelve un DataFrame."""
+    sufijo = nombre.rsplit(".", 1)[-1].lower()
+    if sufijo == "csv":
+        for encoding in ("utf-8", "latin-1"):
+            try:
+                return pd.read_csv(io.BytesIO(contenido), encoding=encoding)
+            except UnicodeDecodeError:
+                continue
+        raise ValueError("No pude decodificar el CSV.")
+    if sufijo in ("xlsx", "xls"):
+        return pd.read_excel(io.BytesIO(contenido))
+    if sufijo == "json":
+        return pd.read_json(io.BytesIO(contenido))
+    raise ValueError(f"Formato no soportado: {nombre}")
+
+
+def detectar_metadata(df: pd.DataFrame, tabla: str) -> Metadata:
+    """SDV mira los datos y deduce el tipo (sdtype) de cada columna y sus claves."""
+    return Metadata.detect_from_dataframes({tabla: df})
+
+
+def nombre_tabla(archivo: str) -> str:
+    """Convierte el nombre del archivo en un nombre de tabla válido."""
+    limpio = re.sub(r"[^0-9a-zA-Z_]+", "_", Path(archivo).stem).strip("_").lower()
+    return limpio or "datos"
+
+
+def _cargar(df: pd.DataFrame, tabla: str) -> None:
+    """Guarda los datos en la sesión y detecta su metadata."""
+    st.session_state["df"] = df
+    st.session_state["tabla"] = tabla
+    st.session_state["sintetico"] = None
+    try:
+        st.session_state["metadata"] = detectar_metadata(df, tabla)
+    except Exception as exc:  # noqa: BLE001 - SDV puede rechazar los datos
+        st.session_state["metadata"] = None
+        st.error(f"No pude detectar la metadata: {exc}")
+
+
+# ---------------------------------------------------------------- estado
+ss = st.session_state
+ss.setdefault("df", None)
+ss.setdefault("tabla", None)
+ss.setdefault("metadata", None)
+ss.setdefault("sintetico", None)
+
+# ---------------------------------------------------------------- cabecera
+st.title("StreamlitSDV", icon=":material/database:")
+st.caption(
+    "Aprende a generar datos sintéticos con [SDV](https://docs.sdv.dev/sdv) "
+    "en cuatro pasos. Todo lo que hace la app está en el código de cada paso."
+)
+
+# ---------------------------------------------------------------- paso 1
+with st.container(border=True):
+    st.badge("Paso 1", color="violet")
+    st.subheader("Tus datos", icon=":material/table_view:")
+    st.caption("Sube un archivo real o usa los datos de ejemplo.")
+
+    subido = st.file_uploader(
+        "Archivo CSV, Excel o JSON",
+        type=["csv", "xlsx", "xls", "json"],
+        key="archivo",
+        help="Un archivo = una tabla. En Excel se lee la primera hoja.",
+    )
+    if st.button("Usar datos de ejemplo", icon=":material/casino:", key="btn_demo"):
+        _cargar(tabla_demo(), TABLA_DEMO)
+
+    # Solo se relee si cambió el archivo (nombre y tamaño).
+    if subido is not None and ss.get("archivo_visto") != (subido.name, subido.size):
+        try:
+            df_subido = leer_archivo(subido.name, subido.getvalue())
+        except Exception as exc:  # noqa: BLE001 - archivo del usuario
+            st.error(f"No pude leer el archivo: {exc}")
+        else:
+            ss["archivo_visto"] = (subido.name, subido.size)
+            _cargar(df_subido, nombre_tabla(subido.name))
+
+    if ss.df is not None:
+        st.dataframe(
+            ss.df.head(10),
+            alt="Primeras diez filas de los datos reales",
+        )
+        st.caption(
+            f"{ss.tabla}: {ss.df.shape[0]} filas x {ss.df.shape[1]} columnas."
+        )
+
+# ---------------------------------------------------------------- paso 2
+with st.container(border=True):
+    st.badge("Paso 2", color="violet")
+    st.subheader("Metadata detectada por SDV", icon=":material/account_tree:")
+    st.caption(
+        "La metadata dice qué tipo tiene cada columna. SDV la deduce solo, "
+        "pero puedes corregir una columna mal clasificada."
+    )
+    st.code(CODIGO_SDV, language="python")
+
+    if ss.df is not None and ss.metadata is None:
+        # Estado sembrado a mano (tests) o detección previa fallida.
+        try:
+            ss.metadata = detectar_metadata(ss.df, ss.tabla or "datos")
+        except Exception as exc:  # noqa: BLE001
+            st.error(f"No pude detectar la metadata: {exc}")
+
+    if ss.metadata is not None:
+        columna, tipo = st.columns(2)
+        elegida = columna.selectbox("Columna", list(ss.df.columns), key="sel_columna")
+        nuevo_tipo = tipo.selectbox("Nuevo tipo", SDTYPES_CORREGIBLES, key="sel_sdtype")
+        if st.button("Aplicar tipo", key="btn_aplicar"):
+            try:
+                ss.metadata.update_column(
+                    column_name=elegida, sdtype=nuevo_tipo, table_name=ss.tabla
+                )
+                st.success(f"`{elegida}` ahora es `{nuevo_tipo}`.")
+            except Exception as exc:  # noqa: BLE001
+                st.error(f"No pude cambiar el tipo: {exc}")
+        st.json(ss.metadata.to_dict())
+    else:
+        st.info("Carga datos en el paso 1 para ver la metadata.")
+
+# Sin datos no hay nada que entrenar: se detiene aquí.
+if ss.df is None:
+    st.stop()
