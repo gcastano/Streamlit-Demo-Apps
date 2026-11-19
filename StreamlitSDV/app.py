@@ -1,7 +1,7 @@
 """StreamlitSDV — app didáctica para explicar cómo usar SDV (Synthetic Data Vault).
 
-Cuatro pasos: tus datos -> metadata que detecta SDV -> entrenar y generar -> evaluar.
-En cada paso se muestra el código de SDV que se está ejecutando por detrás.
+Cuatro pasos: datos -> metadata -> entrenar y generar -> evaluar. En cada paso
+se muestra el código de SDV que se ejecuta por detrás.
 """
 import io
 import re
@@ -11,52 +11,31 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 from sdv.metadata import Metadata
-from sdv.single_table import (
-    CTGANSynthesizer,
-    CopulaGANSynthesizer,
-    GaussianCopulaSynthesizer,
-    TVAESynthesizer,
-)
+from sdv.single_table import (CTGANSynthesizer, CopulaGANSynthesizer,
+                              GaussianCopulaSynthesizer, TVAESynthesizer)
 
-# ---------------------------------------------------------------- página
-st.set_page_config(
-    page_title="StreamlitSDV",
-    page_icon=":material/database:",
-    layout="wide",
-)
+st.set_page_config(page_title="StreamlitSDV", page_icon=":material/database:",
+                   layout="wide")
 
 # ---------------------------------------------------------------- configuración
 # Nombre que ve el usuario -> clase del sintetizador de SDV.
-MODELOS = {
-    "Gaussian Copula": GaussianCopulaSynthesizer,
-    "CTGAN": CTGANSynthesizer,
-    "TVAE": TVAESynthesizer,
-    "CopulaGAN": CopulaGANSynthesizer,
-}
+MODELOS = {"Gaussian Copula": GaussianCopulaSynthesizer, "CTGAN": CTGANSynthesizer,
+           "TVAE": TVAESynthesizer, "CopulaGAN": CopulaGANSynthesizer}
 # Estos tres son redes neuronales: tardan más y aceptan "epochs".
 MODELOS_GENERATIVOS = {"CTGAN", "TVAE", "CopulaGAN"}
 DESCRIPCIONES = {
     "Gaussian Copula": "Rápido y buena base: copia la distribución de tus datos.",
-    "CTGAN": "Red generativa: captura relaciones complejas, pero entrena lento.",
+    "CTGAN": "Red generativa: captura relaciones complejas, entrena lento.",
     "TVAE": "Autoencoder: rápido y estable, buena opción intermedia.",
     "CopulaGAN": "Variante de CTGAN con copulas: más lenta, a veces más fiel.",
 }
-# Tipos de columna que SDV entiende. "pii" NO existe como sdtype.
-SDTYPES_CORREGIBLES = [
-    "numerical",
-    "categorical",
-    "datetime",
-    "boolean",
-    "id",
-    "email",
-    "first_name",
-    "last_name",
-    "phone_number",
-    "country_code",
-]
+# Tipos de columna que SDV entiende. Ojo: "pii" NO existe como sdtype.
+SDTYPES_CORREGIBLES = ["numerical", "categorical", "datetime", "boolean", "id",
+                       "email", "first_name", "last_name", "phone_number",
+                       "country_code"]
 TABLA_DEMO = "hoteles"
 
-# Código de SDV que se muestra al alumno (es el mismo que ejecuta la app).
+# Es el mismo código que ejecuta la app: el alumno puede copiarlo y probarlo.
 CODIGO_SDV = '''from sdv.metadata import Metadata
 from sdv.single_table import GaussianCopulaSynthesizer
 
@@ -71,22 +50,20 @@ sintetizador.fit({"hoteles": df})
 sintetico = sintetizador.sample(num_rows=500)["hoteles"]'''
 
 
-# ---------------------------------------------------------------- funciones puras
+# ---------------------------------------------------------------- funciones
 def tabla_demo() -> pd.DataFrame:
     """Datos de ejemplo: 200 hoteles inventados con semilla fija (reproducible)."""
     rng = np.random.default_rng(42)
     n = 200
-    return pd.DataFrame(
-        {
-            "hotel_id": [f"H-{i:04d}" for i in range(1, n + 1)],
-            "ciudad": rng.choice(["Madrid", "Bogotá", "CDMX", "Buenos Aires"], n),
-            "estrellas": rng.integers(1, 6, n),
-            "habitaciones": rng.integers(10, 400, n),
-            "precio_noche": np.round(rng.uniform(50, 450, n), 2),
-            "apertura": pd.to_datetime("2020-01-01")
-            + pd.to_timedelta(rng.integers(0, 2000, n), unit="D"),
-        }
-    )
+    return pd.DataFrame({
+        "hotel_id": [f"H-{i:04d}" for i in range(1, n + 1)],
+        "ciudad": rng.choice(["Madrid", "Bogotá", "CDMX", "Buenos Aires"], n),
+        "estrellas": rng.integers(1, 6, n),
+        "habitaciones": rng.integers(10, 400, n),
+        "precio_noche": np.round(rng.uniform(50, 450, n), 2),
+        "apertura": pd.to_datetime("2020-01-01")
+        + pd.to_timedelta(rng.integers(0, 2000, n), unit="D"),
+    })
 
 
 def leer_archivo(nombre: str, contenido: bytes) -> pd.DataFrame:
@@ -111,25 +88,30 @@ def detectar_metadata(df: pd.DataFrame, tabla: str) -> Metadata:
     return Metadata.detect_from_dataframes({tabla: df})
 
 
-def nombre_tabla(archivo: str) -> str:
-    """Convierte el nombre del archivo en un nombre de tabla válido."""
-    limpio = re.sub(r"[^0-9a-zA-Z_]+", "_", Path(archivo).stem).strip("_").lower()
-    return limpio or "datos"
+def entrenar(df: pd.DataFrame, metadata: Metadata, tabla: str, modelo: str,
+             filas: int, epocas: int = 15) -> pd.DataFrame:
+    """Entrena el sintetizador elegido y devuelve las filas sintéticas."""
+    if modelo in MODELOS_GENERATIVOS:
+        sintetizador = MODELOS[modelo](metadata, epochs=epocas, verbose=False,
+                                       locales=["es_ES"])
+    else:
+        sintetizador = MODELOS[modelo](metadata, locales=["es_ES"])
+    sintetizador.fit({tabla: df})
+    salida = sintetizador.sample(num_rows=filas)
+    # Con una tabla, SDV devuelve {tabla: DataFrame} o un DataFrame.
+    return salida[tabla] if isinstance(salida, dict) else salida
 
 
 def tabla_medias(real: pd.DataFrame, sintetico: pd.DataFrame) -> pd.DataFrame:
     """Media de cada columna numérica: datos reales frente a sintéticos."""
-    comunes = [
-        col for col in real.select_dtypes("number").columns if col in sintetico.columns
-    ]
+    comunes = [c for c in real.select_dtypes("number").columns
+               if c in sintetico.columns]
     if not comunes:
         return pd.DataFrame()
-    return pd.DataFrame(
-        {
-            "real": real[comunes].mean(numeric_only=True).astype(float),
-            "sintetico": sintetico[comunes].mean(numeric_only=True).astype(float),
-        }
-    )
+    return pd.DataFrame({
+        "real": real[comunes].mean(numeric_only=True).astype(float),
+        "sintetico": sintetico[comunes].mean(numeric_only=True).astype(float),
+    })
 
 
 def correlacion(medias: pd.DataFrame) -> float | None:
@@ -144,9 +126,8 @@ def distribucion(real: pd.Series, sintetico: pd.Series, top: int = 10) -> pd.Dat
     """Porcentaje de los valores más frecuentes en real y en sintético."""
     real_pct = real.astype(str).value_counts(normalize=True).head(top) * 100
     sint_pct = sintetico.astype(str).value_counts(normalize=True).head(top) * 100
-    tabla = pd.concat(
-        [real_pct.rename("real_%"), sint_pct.rename("sintetico_%")], axis=1
-    ).fillna(0.0)
+    tabla = pd.concat([real_pct.rename("real_%"), sint_pct.rename("sintetico_%")],
+                      axis=1).fillna(0.0)
     tabla.index.name = "valor"
     tabla = tabla.reset_index()
     tabla["valor"] = tabla["valor"].astype(str)
@@ -155,25 +136,10 @@ def distribucion(real: pd.Series, sintetico: pd.Series, top: int = 10) -> pd.Dat
     return tabla
 
 
-def entrenar(
-    df: pd.DataFrame,
-    metadata: Metadata,
-    tabla: str,
-    modelo: str,
-    filas: int,
-    epocas: int = 15,
-) -> pd.DataFrame:
-    """Entrena el sintetizador elegido y devuelve las filas sintéticas."""
-    if modelo in MODELOS_GENERATIVOS:
-        sintetizador = MODELOS[modelo](
-            metadata, epochs=epocas, verbose=False, locales=["es_ES"]
-        )
-    else:
-        sintetizador = MODELOS[modelo](metadata, locales=["es_ES"])
-    sintetizador.fit({tabla: df})
-    salida = sintetizador.sample(num_rows=filas)
-    # Con una tabla, SDV devuelve {tabla: DataFrame} o un DataFrame.
-    return salida[tabla] if isinstance(salida, dict) else salida
+def nombre_tabla(archivo: str) -> str:
+    """Convierte el nombre del archivo en un nombre de tabla válido."""
+    limpio = re.sub(r"[^0-9a-zA-Z_]+", "_", Path(archivo).stem).strip("_").lower()
+    return limpio or "datos"
 
 
 def _cargar(df: pd.DataFrame, tabla: str) -> None:
@@ -197,23 +163,18 @@ ss.setdefault("sintetico", None)
 
 # ---------------------------------------------------------------- cabecera
 st.title("StreamlitSDV", icon=":material/database:")
-st.caption(
-    "Aprende a generar datos sintéticos con [SDV](https://docs.sdv.dev/sdv) "
-    "en cuatro pasos. Todo lo que hace la app está en el código de cada paso."
-)
+st.caption("Aprende a generar datos sintéticos con [SDV](https://docs.sdv.dev/sdv) "
+           "en cuatro pasos. Todo lo que hace la app está en el código de cada paso.")
 
-# ---------------------------------------------------------------- paso 1
+# ---------------------------------------------------------------- paso 1: datos
 with st.container(border=True):
     st.badge("Paso 1", color="violet")
     st.subheader("Tus datos", icon=":material/table_view:")
     st.caption("Sube un archivo real o usa los datos de ejemplo.")
 
-    subido = st.file_uploader(
-        "Archivo CSV, Excel o JSON",
-        type=["csv", "xlsx", "xls", "json"],
-        key="archivo",
-        help="Un archivo = una tabla. En Excel se lee la primera hoja.",
-    )
+    subido = st.file_uploader("Archivo CSV, Excel o JSON",
+                              type=["csv", "xlsx", "xls", "json"], key="archivo",
+                              help="Un archivo = una tabla. En Excel se lee la primera hoja.")
     if st.button("Usar datos de ejemplo", icon=":material/casino:", key="btn_demo"):
         _cargar(tabla_demo(), TABLA_DEMO)
 
@@ -228,22 +189,15 @@ with st.container(border=True):
             _cargar(df_subido, nombre_tabla(subido.name))
 
     if ss.df is not None:
-        st.dataframe(
-            ss.df.head(10),
-            alt="Primeras diez filas de los datos reales",
-        )
-        st.caption(
-            f"{ss.tabla}: {ss.df.shape[0]} filas x {ss.df.shape[1]} columnas."
-        )
+        st.dataframe(ss.df.head(10), alt="Primeras diez filas de los datos reales")
+        st.caption(f"{ss.tabla}: {ss.df.shape[0]} filas x {ss.df.shape[1]} columnas.")
 
-# ---------------------------------------------------------------- paso 2
+# ---------------------------------------------------------------- paso 2: metadata
 with st.container(border=True):
     st.badge("Paso 2", color="violet")
     st.subheader("Metadata detectada por SDV", icon=":material/account_tree:")
-    st.caption(
-        "La metadata dice qué tipo tiene cada columna. SDV la deduce solo, "
-        "pero puedes corregir una columna mal clasificada."
-    )
+    st.caption("La metadata dice qué tipo tiene cada columna. SDV la deduce solo, "
+               "pero puedes corregir una columna mal clasificada.")
     st.code(CODIGO_SDV, language="python")
 
     if ss.df is not None and ss.metadata is None:
@@ -259,9 +213,8 @@ with st.container(border=True):
         nuevo_tipo = tipo.selectbox("Nuevo tipo", SDTYPES_CORREGIBLES, key="sel_sdtype")
         if st.button("Aplicar tipo", key="btn_aplicar"):
             try:
-                ss.metadata.update_column(
-                    column_name=elegida, sdtype=nuevo_tipo, table_name=ss.tabla
-                )
+                ss.metadata.update_column(column_name=elegida, sdtype=nuevo_tipo,
+                                          table_name=ss.tabla)
                 st.success(f"`{elegida}` ahora es `{nuevo_tipo}`.")
             except Exception as exc:  # noqa: BLE001
                 st.error(f"No pude cambiar el tipo: {exc}")
@@ -269,66 +222,42 @@ with st.container(border=True):
     else:
         st.info("Carga datos en el paso 1 para ver la metadata.")
 
-# Sin datos no hay nada que entrenar: se detiene aquí.
-if ss.df is None:
+if ss.df is None:  # sin datos no hay nada que entrenar
     st.stop()
 
-# ---------------------------------------------------------------- paso 3
+# ---------------------------------------------------------------- paso 3: generar
 with st.container(border=True):
     st.badge("Paso 3", color="violet")
     st.subheader("Entrenar y generar", icon=":material/tune:")
-    st.caption(
-        "El sintetizador aprende la distribución de tus datos y genera filas "
-        "nuevas con `fit` y `sample`."
-    )
+    st.caption("El sintetizador aprende la distribución de tus datos y genera "
+               "filas nuevas con `fit` y `sample`.")
 
     # Las redes neuronales aceptan épocas; la copula gaussiana no.
-    modelo = st.selectbox(
-        "Algoritmo",
-        list(MODELOS),
-        key="sel_modelo",
-        help="Gaussian Copula es el más rápido para empezar.",
-    )
+    modelo = st.selectbox("Algoritmo", list(MODELOS), key="sel_modelo",
+                          help="Gaussian Copula es el más rápido para empezar.")
     epocas = 15
     if modelo in MODELOS_GENERATIVOS:
-        epocas = st.slider(
-            "Épocas de entrenamiento",
-            min_value=1,
-            max_value=100,
-            value=15,
-            key="slider_epocas",
-            help="Cuántas vueltas da la red neuronal. Más épocas, más tiempo.",
-        )
-
-    filas = st.number_input(
-        "Filas sintéticas",
-        min_value=10,
-        max_value=100_000,
-        value=500,
-        step=50,
-        key="num_filas",
-    )
+        epocas = st.slider("Épocas de entrenamiento", min_value=1, max_value=100,
+                           value=15, key="slider_epocas",
+                           help="Cuántas vueltas da la red. Más épocas, más tiempo.")
+    filas = st.number_input("Filas sintéticas", min_value=10, max_value=100_000,
+                            value=500, step=50, key="num_filas")
     st.caption(DESCRIPCIONES[modelo])
 
-    if st.button(
-        "Entrenar y generar",
-        type="primary",
-        icon=":material/play_arrow:",
-        key="btn_entrenar",
-    ):
+    if st.button("Entrenar y generar", type="primary",
+                 icon=":material/play_arrow:", key="btn_entrenar"):
         if ss.metadata is None:
             st.error("No pude generar los datos: no hay metadata válida.")
         else:
             try:
                 with st.spinner("Entrenando el sintetizador…"):
-                    ss.sintetico = entrenar(
-                        ss.df, ss.metadata, ss.tabla, modelo, int(filas), int(epocas)
-                    )
-            except Exception as exc:  # noqa: BLE001 - SDV puede fallar con pocos datos
+                    ss.sintetico = entrenar(ss.df, ss.metadata, ss.tabla, modelo,
+                                            int(filas), int(epocas))
+            except Exception as exc:  # noqa: BLE001 - SDV falla con pocos datos
                 ss.sintetico = None
                 st.error(f"No pude generar los datos: {exc}")
 
-# ---------------------------------------------------------------- paso 4
+# ---------------------------------------------------------------- paso 4: evaluar
 with st.container(border=True):
     st.badge("Paso 4", color="violet")
     st.subheader("Evaluación", icon=":material/insights:")
@@ -342,73 +271,41 @@ with st.container(border=True):
         parecido = correlacion(medias)
 
         c1, c2, c3 = st.columns(3)
-        c1.metric(
-            "Filas reales", len(real), icon=":material/table_rows:", border=True
-        )
-        c2.metric(
-            "Filas sintéticas",
-            len(sintetico),
-            icon=":material/auto_awesome:",
-            border=True,
-        )
-        c3.metric(
-            "Correlación de medias",
-            f"{parecido:.3f}" if parecido is not None else "—",
-            icon=":material/timeline:",
-            border=True,
-            help="Cuanto más cerca de 1, más se parecen las medias. Necesita 2+ columnas numéricas.",
-        )
+        c1.metric("Filas reales", len(real), icon=":material/table_rows:", border=True)
+        c2.metric("Filas sintéticas", len(sintetico),
+                  icon=":material/auto_awesome:", border=True)
+        c3.metric("Correlación de medias", "—" if parecido is None else f"{parecido:.3f}",
+                  icon=":material/timeline:", border=True,
+                  help="Cerca de 1 = medias parecidas. Necesita 2+ columnas numéricas.")
 
         if not medias.empty:
-            st.dataframe(
-                medias, alt="Medias reales frente a sintéticas por columna numérica"
-            )
+            st.dataframe(medias, alt="Medias reales frente a sintéticas")
 
         # Solo columnas de texto/fecha: se comparan como categorías.
-        categoricas = [
-            col
-            for col in real.columns
-            if col in sintetico.columns
-            and not pd.api.types.is_numeric_dtype(real[col])
-            and not pd.api.types.is_datetime64_any_dtype(real[col])
-        ]
+        categoricas = [c for c in real.columns if c in sintetico.columns
+                       and not pd.api.types.is_numeric_dtype(real[c])
+                       and not pd.api.types.is_datetime64_any_dtype(real[c])]
         if categoricas:
-            columna = st.selectbox(
-                "Columna categórica", categoricas, key="sel_categoria"
-            )
-            dist = distribucion(real[columna], sintetico[columna])
-            st.bar_chart(
-                dist,
-                x="valor",
-                y=["real_%", "sintetico_%"],
-                alt="Porcentaje de cada valor: real frente a sintético",
-            )
+            columna = st.selectbox("Columna categórica", categoricas,
+                                   key="sel_categoria")
+            st.bar_chart(distribucion(real[columna], sintetico[columna]),
+                         x="valor", y=["real_%", "sintetico_%"],
+                         alt="Porcentaje de cada valor: real frente a sintético")
 
-        st.dataframe(
-            sintetico.head(10), alt="Primeras diez filas de los datos sintéticos"
-        )
-        st.download_button(
-            "Descargar CSV",
-            sintetico.to_csv(index=False).encode("utf-8"),
-            file_name="sintetico.csv",
-            mime="text/csv",
-            icon=":material/download:",
-        )
+        st.dataframe(sintetico.head(10), alt="Primeras filas sintéticas")
+        st.download_button("Descargar CSV",
+                           sintetico.to_csv(index=False).encode("utf-8"),
+                           file_name="sintetico.csv", mime="text/csv",
+                           icon=":material/download:")
 
 # ---------------------------------------------------------------- cierre
 with st.expander("¿Qué hace SDV por dentro?", icon=":material/lightbulb:"):
-    st.markdown(
-        """
-1. **Metadata**: SDV lee tus datos y decide el tipo de cada columna
-   (`numerical`, `categorical`, `datetime`, `id`…) y qué columnas son claves.
-2. **Sintetizador**: eliges un algoritmo. Aprende la distribución conjunta
-   de tus columnas, no los registros concretos.
-3. **`fit`**: el entrenamiento. Guarda esa distribución en el objeto
-   sintetizador.
-4. **`sample`**: genera filas nuevas. Nunca devuelve copias exactas de tus
-   datos reales.
-        """
-    )
-    st.caption(
-        "Documentación oficial: https://docs.sdv.dev/sdv"
-    )
+    st.markdown("""
+1. **Metadata**: SDV decide el tipo de cada columna (`numerical`, `categorical`,
+   `datetime`, `id`…) y qué columnas son claves.
+2. **Sintetizador**: aprende la distribución conjunta de tus columnas, no los
+   registros concretos.
+3. **`fit`**: el entrenamiento. Guarda esa distribución en el objeto sintetizador.
+4. **`sample`**: genera filas nuevas. Nunca devuelve copias exactas de tus datos.
+""")
+    st.caption("Documentación oficial: https://docs.sdv.dev/sdv")
