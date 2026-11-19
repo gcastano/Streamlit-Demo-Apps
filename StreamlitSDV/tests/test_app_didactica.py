@@ -74,3 +74,35 @@ def test_dataset_vacio_muestra_error_sin_traceback():
     at.run()
     assert not at.exception
     assert any("No pude generar" in e.value for e in at.error)
+
+
+def test_paso_4_muestra_metricas_y_descarga():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    _el(at.button, "btn_entrenar").click()
+    at.run()
+    assert not at.exception
+    assert len(at.metric) == 3
+    assert len(at.download_button) == 1
+
+
+def test_sin_datos_no_hay_evaluacion():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    assert not at.exception
+    assert len(at.metric) == 0
+    assert at.session_state["sintetico"] is None
+
+
+def test_nulos_en_columna_numerica_no_rompen_metricas():
+    df = pd.DataFrame(
+        {"precio": [1.0, 2.0, float("nan"), 4.0] * 50, "ciudad": ["a", "b"] * 100}
+    )
+    at = AppTest.from_file(str(APP), default_timeout=180)
+    at.session_state["df"] = df
+    at.session_state["tabla"] = "datos"
+    at.run()
+    _el(at.button, "btn_entrenar").click()
+    at.run()
+    assert not at.exception
+    assert len(at.metric) == 3

@@ -117,6 +117,44 @@ def nombre_tabla(archivo: str) -> str:
     return limpio or "datos"
 
 
+def tabla_medias(real: pd.DataFrame, sintetico: pd.DataFrame) -> pd.DataFrame:
+    """Media de cada columna numérica: datos reales frente a sintéticos."""
+    comunes = [
+        col for col in real.select_dtypes("number").columns if col in sintetico.columns
+    ]
+    if not comunes:
+        return pd.DataFrame()
+    return pd.DataFrame(
+        {
+            "real": real[comunes].mean(numeric_only=True).astype(float),
+            "sintetico": sintetico[comunes].mean(numeric_only=True).astype(float),
+        }
+    )
+
+
+def correlacion(medias: pd.DataFrame) -> float | None:
+    """Correlación entre las medias reales y las sintéticas (1 = muy parecido)."""
+    if medias.empty or len(medias) < 2:
+        return None
+    valor = medias["real"].corr(medias["sintetico"])
+    return None if pd.isna(valor) else float(valor)
+
+
+def distribucion(real: pd.Series, sintetico: pd.Series, top: int = 10) -> pd.DataFrame:
+    """Porcentaje de los valores más frecuentes en real y en sintético."""
+    real_pct = real.astype(str).value_counts(normalize=True).head(top) * 100
+    sint_pct = sintetico.astype(str).value_counts(normalize=True).head(top) * 100
+    tabla = pd.concat(
+        [real_pct.rename("real_%"), sint_pct.rename("sintetico_%")], axis=1
+    ).fillna(0.0)
+    tabla.index.name = "valor"
+    tabla = tabla.reset_index()
+    tabla["valor"] = tabla["valor"].astype(str)
+    tabla["real_%"] = tabla["real_%"].astype(float)
+    tabla["sintetico_%"] = tabla["sintetico_%"].astype(float)
+    return tabla
+
+
 def entrenar(
     df: pd.DataFrame,
     metadata: Metadata,
@@ -289,3 +327,88 @@ with st.container(border=True):
             except Exception as exc:  # noqa: BLE001 - SDV puede fallar con pocos datos
                 ss.sintetico = None
                 st.error(f"No pude generar los datos: {exc}")
+
+# ---------------------------------------------------------------- paso 4
+with st.container(border=True):
+    st.badge("Paso 4", color="violet")
+    st.subheader("Evaluación", icon=":material/insights:")
+    st.caption("Compara los datos reales con los sintéticos antes de usarlos.")
+
+    if ss.sintetico is None:
+        st.info("Genera datos en el paso 3 para ver la comparación.")
+    else:
+        real, sintetico = ss.df, ss.sintetico
+        medias = tabla_medias(real, sintetico)
+        parecido = correlacion(medias)
+
+        c1, c2, c3 = st.columns(3)
+        c1.metric(
+            "Filas reales", len(real), icon=":material/table_rows:", border=True
+        )
+        c2.metric(
+            "Filas sintéticas",
+            len(sintetico),
+            icon=":material/auto_awesome:",
+            border=True,
+        )
+        c3.metric(
+            "Correlación de medias",
+            f"{parecido:.3f}" if parecido is not None else "—",
+            icon=":material/timeline:",
+            border=True,
+            help="Cuanto más cerca de 1, más se parecen las medias. Necesita 2+ columnas numéricas.",
+        )
+
+        if not medias.empty:
+            st.dataframe(
+                medias, alt="Medias reales frente a sintéticas por columna numérica"
+            )
+
+        # Solo columnas de texto/fecha: se comparan como categorías.
+        categoricas = [
+            col
+            for col in real.columns
+            if col in sintetico.columns
+            and not pd.api.types.is_numeric_dtype(real[col])
+            and not pd.api.types.is_datetime64_any_dtype(real[col])
+        ]
+        if categoricas:
+            columna = st.selectbox(
+                "Columna categórica", categoricas, key="sel_categoria"
+            )
+            dist = distribucion(real[columna], sintetico[columna])
+            st.bar_chart(
+                dist,
+                x="valor",
+                y=["real_%", "sintetico_%"],
+                alt="Porcentaje de cada valor: real frente a sintético",
+            )
+
+        st.dataframe(
+            sintetico.head(10), alt="Primeras diez filas de los datos sintéticos"
+        )
+        st.download_button(
+            "Descargar CSV",
+            sintetico.to_csv(index=False).encode("utf-8"),
+            file_name="sintetico.csv",
+            mime="text/csv",
+            icon=":material/download:",
+        )
+
+# ---------------------------------------------------------------- cierre
+with st.expander("¿Qué hace SDV por dentro?", icon=":material/lightbulb:"):
+    st.markdown(
+        """
+1. **Metadata**: SDV lee tus datos y decide el tipo de cada columna
+   (`numerical`, `categorical`, `datetime`, `id`…) y qué columnas son claves.
+2. **Sintetizador**: eliges un algoritmo. Aprende la distribución conjunta
+   de tus columnas, no los registros concretos.
+3. **`fit`**: el entrenamiento. Guarda esa distribución en el objeto
+   sintetizador.
+4. **`sample`**: genera filas nuevas. Nunca devuelve copias exactas de tus
+   datos reales.
+        """
+    )
+    st.caption(
+        "Documentación oficial: https://docs.sdv.dev/sdv"
+    )
