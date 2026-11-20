@@ -30,9 +30,9 @@ DESCRIPCIONES = {
     "CopulaGAN": "Variante de CTGAN con copulas: más lenta, a veces más fiel.",
 }
 # Tipos de columna que SDV entiende. Ojo: "pii" NO existe como sdtype.
-SDTYPES_CORREGIBLES = ["numerical", "categorical", "datetime", "boolean", "id",
-                       "email", "first_name", "last_name", "phone_number",
-                       "country_code"]
+SDTYPES_CORREGIBLES = ["numerical", "categorical", "ordinal", "datetime", "boolean",
+                       "id", "unknown", "email", "first_name", "last_name",
+                       "phone_number", "country_code"]
 TABLA_DEMO = "hoteles"
 
 # Es el mismo código que ejecuta la app: el alumno puede copiarlo y probarlo.
@@ -137,9 +137,118 @@ def distribucion(real: pd.Series, sintetico: pd.Series, top: int = 10) -> pd.Dat
 
 
 def nombre_tabla(archivo: str) -> str:
-    """Convierte el nombre del archivo en un nombre de tabla válido."""
+    """Convierte el nombre de archivo en un nombre de tabla válido."""
     limpio = re.sub(r"[^0-9a-zA-Z_]+", "_", Path(archivo).stem).strip("_").lower()
     return limpio or "datos"
+
+
+def _texto(valor) -> str:
+    return "" if pd.isna(valor) else str(valor).strip()
+
+
+def _numero(valor) -> float | None:
+    """Convierte a float aceptando coma decimal. Devuelve None si está vacío."""
+    limpio = _texto(valor).replace(",", ".")
+    return float(limpio) if limpio else None
+
+
+def _si(valor) -> bool:
+    return bool(valor) if pd.notna(valor) else False
+
+
+def filas_metadata(metadata: Metadata, tabla: str) -> pd.DataFrame:
+    """Convierte la metadata en una tabla editable: una fila por columna."""
+    datos = metadata.to_dict()["tables"][tabla]
+    claves = datos.get("primary_key") or []
+    claves = [claves] if isinstance(claves, str) else claves
+    filas = []
+    for nombre, info in datos["columns"].items():
+        filas.append({
+            "columna": nombre,
+            "tipo": info["sdtype"],
+            "clave_primaria": nombre in claves,
+            "nulos": bool(info.get("range_is_nullable", False)),
+            "formato": info.get("datetime_format") or info.get("regex_format") or "",
+            "decimales": info.get("decimal_places"),
+            "minimo": "" if "range_min" not in info else str(info["range_min"]),
+            "maximo": "" if "range_max" not in info else str(info["range_max"]),
+            "valores": ", ".join(str(v) for v in info.get("range_values", [])),
+            "alta_cardinalidad": bool(info.get("high_cardinality", False)),
+            "pii": bool(info.get("pii", False)),
+        })
+    tabla_filas = pd.DataFrame(filas)
+    # NumberColumn necesita una columna numérica, aunque tenga nulos.
+    tabla_filas["decimales"] = pd.to_numeric(tabla_filas["decimales"], errors="coerce")
+    return tabla_filas
+
+
+def aplicar_filas(metadata: Metadata, tabla: str, filas: pd.DataFrame) -> list[str]:
+    """Vuelca la tabla editada en la metadata. Devuelve los errores legibles."""
+    errores = []
+    actuales = metadata.to_dict()["tables"][tabla]["columns"]
+    for _, fila in filas.iterrows():
+        columna = str(fila["columna"])
+        tipo = _texto(fila["tipo"])
+        cambio_tipo = actuales.get(columna, {}).get("sdtype") != tipo
+        kwargs = {"sdtype": tipo, "range_is_nullable": _si(fila["nulos"])}
+
+        # Al cambiar de tipo no se arrastran los parámetros del tipo anterior:
+        # un `minimo` numérico no es una fecha válida.
+        if not cambio_tipo:
+            if tipo == "numerical":
+                try:
+                    minimo, maximo = _numero(fila["minimo"]), _numero(fila["maximo"])
+                except ValueError:
+                    errores.append(f"`{columna}`: `minimo` y `maximo` deben ser números.")
+                    continue
+                for clave, valor in (("range_min", minimo), ("range_max", maximo)):
+                    if valor is not None:
+                        kwargs[clave] = valor
+                if pd.notna(fila["decimales"]):
+                    kwargs["decimal_places"] = int(fila["decimales"])
+            elif tipo == "datetime":
+                formato = _texto(fila["formato"])
+                if formato:
+                    kwargs["datetime_format"] = formato
+                for clave, celda in (("range_min", "minimo"), ("range_max", "maximo")):
+                    valor = _texto(fila[celda])
+                    if valor:
+                        kwargs[clave] = valor
+            elif tipo in ("categorical", "ordinal"):
+                texto = _texto(fila["valores"])
+                previos = actuales.get(columna, {}).get("range_values", [])
+                if previos and texto == ", ".join(str(v) for v in previos):
+                    # Sin cambios: se conservan los tipos originales (p. ej. ordinales int).
+                    kwargs["range_values"] = previos
+                else:
+                    valores = [v.strip() for v in texto.split(",") if v.strip()]
+                    if valores:
+                        kwargs["range_values"] = valores
+                kwargs["high_cardinality"] = _si(fila["alta_cardinalidad"])
+            elif tipo == "id":
+                formato = _texto(fila["formato"])
+                if formato:
+                    kwargs["regex_format"] = formato
+            elif tipo == "unknown":
+                kwargs["pii"] = _si(fila["pii"])
+
+        try:
+            metadata.update_column(column_name=columna, table_name=tabla, **kwargs)
+        except Exception as exc:  # noqa: BLE001 - SDV valida cada columna
+            errores.append(f"`{columna}`: {exc}")
+
+    marcadas = [f["columna"] for _, f in filas.iterrows() if _si(f["clave_primaria"])]
+    actual = metadata.to_dict()["tables"][tabla].get("primary_key")
+    try:
+        if len(marcadas) > 1:
+            errores.append("Solo puede haber una clave primaria.")
+        elif marcadas and actual != marcadas[0]:
+            metadata.set_primary_key(marcadas[0], table_name=tabla)
+        elif not marcadas and actual:
+            metadata.remove_primary_key(table_name=tabla)
+    except Exception as exc:  # noqa: BLE001 - p. ej. una columna que no es id
+        errores.append(f"Clave primaria: {exc}")
+    return errores
 
 
 def _cargar(df: pd.DataFrame, tabla: str) -> None:
@@ -196,8 +305,8 @@ with st.container(border=True):
 with st.container(border=True):
     st.badge("Paso 2", color="violet")
     st.subheader("Metadata detectada por SDV", icon=":material/account_tree:")
-    st.caption("La metadata dice qué tipo tiene cada columna. SDV la deduce solo, "
-               "pero puedes corregir una columna mal clasificada.")
+    st.caption("La metadata dice qué tipo tiene cada columna. Edita la tabla y el "
+               "JSON y los pasos siguientes se actualizan al instante.")
     st.code(CODIGO_SDV, language="python")
 
     if ss.df is not None and ss.metadata is None:
@@ -207,20 +316,49 @@ with st.container(border=True):
         except Exception as exc:  # noqa: BLE001
             st.error(f"No pude detectar la metadata: {exc}")
 
-    if ss.metadata is not None:
-        columna, tipo = st.columns(2)
-        elegida = columna.selectbox("Columna", list(ss.df.columns), key="sel_columna")
-        nuevo_tipo = tipo.selectbox("Nuevo tipo", SDTYPES_CORREGIBLES, key="sel_sdtype")
-        if st.button("Aplicar tipo", key="btn_aplicar"):
-            try:
-                ss.metadata.update_column(column_name=elegida, sdtype=nuevo_tipo,
-                                          table_name=ss.tabla)
-                st.success(f"`{elegida}` ahora es `{nuevo_tipo}`.")
-            except Exception as exc:  # noqa: BLE001
-                st.error(f"No pude cambiar el tipo: {exc}")
-        st.json(ss.metadata.to_dict())
-    else:
+    if ss.metadata is None:
         st.info("Carga datos en el paso 1 para ver la metadata.")
+    else:
+        pestana_editor, pestana_json = st.tabs(["Metadata editable", "JSON"])
+        with pestana_editor:
+            filas = st.data_editor(
+                filas_metadata(ss.metadata, ss.tabla),
+                key="editor_metadata",
+                hide_index=True,
+                num_rows="fixed",
+                disabled=["columna"],
+                alt="Metadata editable: una fila por columna",
+                column_config={
+                    "columna": st.column_config.TextColumn(
+                        "Columna", help="Nombre de la columna en tus datos."),
+                    "tipo": st.column_config.SelectboxColumn(
+                        "Tipo", options=SDTYPES_CORREGIBLES, required=True,
+                        help="sdtype que SDV usará para esta columna."),
+                    "clave_primaria": st.column_config.CheckboxColumn(
+                        "Clave primaria", help="Solo una por tabla; debe ser de tipo id."),
+                    "nulos": st.column_config.CheckboxColumn(
+                        "Nulos", help="range_is_nullable: si el rango admite nulos."),
+                    "formato": st.column_config.TextColumn(
+                        "Formato", help="datetime: %Y-%m-%d. id: una regex. Vacío = SDV decide."),
+                    "decimales": st.column_config.NumberColumn(
+                        "Decimales", min_value=0, step=1, format="%d",
+                        help="Solo numerical: decimal_places."),
+                    "minimo": st.column_config.TextColumn(
+                        "Mínimo", help="range_min. Solo numerical y datetime. Vacío = SDV decide."),
+                    "maximo": st.column_config.TextColumn(
+                        "Máximo", help="range_max. Solo numerical y datetime. Vacío = SDV decide."),
+                    "valores": st.column_config.TextColumn(
+                        "Valores", help="range_values separados por comas. Solo categorical y ordinal."),
+                    "alta_cardinalidad": st.column_config.CheckboxColumn(
+                        "Alta cardinalidad", help="high_cardinality. Solo categorical y ordinal."),
+                    "pii": st.column_config.CheckboxColumn(
+                        "PII", help="Solo si el tipo es unknown: SDV anonimiza los datos."),
+                },
+            )
+            for error in aplicar_filas(ss.metadata, ss.tabla, filas):
+                st.error(error)
+        with pestana_json:
+            st.json(ss.metadata.to_dict())
 
 if ss.df is None:  # sin datos no hay nada que entrenar
     st.stop()

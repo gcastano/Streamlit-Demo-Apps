@@ -1,6 +1,8 @@
 """Tests de humo de la app didáctica (Streamlit 1.65 + SDV 2.x)."""
+import json
 import tomllib
 from pathlib import Path
+from unittest.mock import patch
 
 import pandas as pd
 from streamlit.testing.v1 import AppTest
@@ -48,19 +50,6 @@ def test_paso_1_demo_carga_datos_y_metadata():
     assert len(at.session_state["df"]) == 200
     assert at.session_state["tabla"] == "hoteles"
     assert at.session_state["metadata"] is not None
-
-
-def test_corrector_de_tipo_actualiza_sdtype():
-    at = AppTest.from_file(str(APP), default_timeout=180).run()
-    _el(at.button, "btn_demo").click()
-    at.run()
-    _el(at.selectbox, "sel_columna").set_value("estrellas")
-    _el(at.selectbox, "sel_sdtype").set_value("categorical")
-    _el(at.button, "btn_aplicar").click()
-    at.run()
-    assert not at.exception
-    columnas = at.session_state["metadata"].to_dict()["tables"]["hoteles"]["columns"]
-    assert columnas["estrellas"]["sdtype"] == "categorical"
 
 
 def test_paso_3_entrena_y_genera_filas_exactas():
@@ -138,3 +127,103 @@ def test_nulos_en_columna_numerica_no_rompen_metricas():
     at.run()
     assert not at.exception
     assert len(at.metric) == 3
+
+
+def _editor(**cambios):
+    """Falso st.data_editor: aplica cambios por nombre de columna y devuelve la tabla."""
+    def falso(data, **kwargs):
+        tabla = data.copy()
+        for nombre, valores in cambios.items():
+            fila = tabla.index[tabla["columna"] == nombre][0]
+            for campo, valor in valores.items():
+                tabla.loc[fila, campo] = valor
+        return tabla
+    return patch("streamlit.data_editor", side_effect=falso)
+
+
+def test_editor_precarga_la_metadata():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    vistas = {}
+
+    def capturar(data, **kwargs):
+        vistas["filas"] = data
+        return data
+
+    with patch("streamlit.data_editor", side_effect=capturar):
+        at.run()
+    filas = vistas["filas"].set_index("columna")
+    assert list(filas.index) == [
+        "hotel_id", "ciudad", "estrellas", "habitaciones", "precio_noche", "apertura",
+    ]
+    assert filas.loc["habitaciones", "tipo"] == "numerical"
+    assert filas.loc["habitaciones", "decimales"] == 0
+    assert filas.loc["estrellas", "tipo"] == "ordinal"
+    assert filas.loc["apertura", "tipo"] == "datetime"
+    assert bool(filas.loc["hotel_id", "clave_primaria"]) is True
+
+
+def test_editor_cambia_tipo_y_json():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    with _editor(estrellas={"tipo": "datetime"}):
+        at.run()
+    assert not at.exception
+    columna = at.session_state["metadata"].to_dict()["tables"]["hoteles"]["columns"]["estrellas"]
+    assert columna["sdtype"] == "datetime"
+    assert "range_min" not in columna
+    assert json.loads(at.json[0].value)["tables"]["hoteles"]["columns"]["estrellas"]["sdtype"] == "datetime"
+
+
+def test_editor_desmarca_la_clave_primaria():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    with _editor(hotel_id={"clave_primaria": False}):
+        at.run()
+    assert not at.exception
+    assert at.session_state["metadata"].to_dict()["tables"]["hoteles"].get("primary_key") is None
+
+
+def test_editor_dos_claves_primarias_muestran_error():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    with _editor(hotel_id={"clave_primaria": True}, estrellas={"clave_primaria": True}):
+        at.run()
+    assert not at.exception
+    assert any("Solo puede haber una clave primaria" in e.value for e in at.error)
+    assert at.session_state["metadata"].to_dict()["tables"]["hoteles"]["primary_key"] == "hotel_id"
+
+
+def test_editor_rango_invalido_muestra_error():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    antes = at.session_state["metadata"].to_dict()["tables"]["hoteles"]["columns"]["habitaciones"]
+    with _editor(habitaciones={"minimo": "500", "maximo": "1"}):
+        at.run()
+    assert not at.exception
+    assert any("habitaciones" in e.value for e in at.error)
+    columna = at.session_state["metadata"].to_dict()["tables"]["hoteles"]["columns"]["habitaciones"]
+    assert columna["range_min"] == antes["range_min"]
+
+
+def test_editor_acepta_coma_decimal():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    with _editor(habitaciones={"minimo": "10,5"}):
+        at.run()
+    assert not at.exception
+    columna = at.session_state["metadata"].to_dict()["tables"]["hoteles"]["columns"]["habitaciones"]
+    assert columna["range_min"] == 10.5
+
+
+def test_sin_datos_no_hay_pestanas():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    assert not at.exception
+    assert len(at.tabs) == 0
+    assert any("Carga datos" in i.value for i in at.info)
