@@ -95,13 +95,22 @@ comas y se recortan espacios.
   clave primaria: una marcada → `set_primary_key`; ninguna y había una →
   `remove_primary_key`; más de una → error y no se toca.
 
+Si el `tipo` de una fila cambia respecto al que tenía en la metadata, esa fila
+se aplica **solo con el `sdtype` y `range_is_nullable`**: los parámetros del
+tipo anterior (rangos, formato, decimales, valores) no se arrastran al nuevo,
+porque chocarían con él (p. ej. `minimo = "1"` al pasar una columna numérica a
+datetime). En la siguiente pasada, ya con la tabla limpia, el usuario los
+ajusta si quiere.
+
 En cada pasada: `filas = st.data_editor(...)`; `errores = aplicar_filas(...)`;
 `st.error` por error; y el JSON se escribe después, así que muestra el
 resultado. Si no hay datos, el paso 2 mantiene el `st.info` actual y no hay
 pestañas.
 
-**Reinicio.** `_cargar` borra `st.session_state["editor_metadata"]` para que un
-dataset nuevo no arrastre ediciones.
+**Reinicio.** `_cargar` incrementa `version_editor` y la tabla se crea con la
+clave `editor_metadata_{version_editor}`, así que un dataset nuevo estrena
+widget y no hereda ediciones del anterior. La clave versionada, en vez de
+borrar la fija, es lo que se puede comprobar desde `AppTest`.
 
 ## Tests
 
