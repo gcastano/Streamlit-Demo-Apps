@@ -22,7 +22,9 @@ Para la versión completa: `streamlit run app_avanzada.py`.
 ## Flujo de SDV que ilustra la app
 
 1. **Metadata**: `Metadata.detect_from_dataframes` deduce el `sdtype` de cada
-   columna y las claves.
+   columna y las claves. En el paso 2 puedes editarla en una tabla —tipo,
+   clave primaria, nulos, formato, decimales, rangos, valores, alta
+   cardinalidad y PII— y el JSON y los pasos siguientes cambian al instante.
 2. **Sintetizador**: `GaussianCopulaSynthesizer`, `CTGANSynthesizer`,
    `TVAESynthesizer` o `CopulaGANSynthesizer` (una tabla).
 3. **`fit`**: el sintetizador aprende la distribución de tus datos reales.
@@ -62,6 +64,8 @@ pytest tests/ -q
 
 La app didáctica se prueba con `streamlit.testing.v1.AppTest`: carga los datos
 demo, entrena un sintetizador y comprueba el resultado sin abrir navegador.
+Como `AppTest` no puede pulsar celdas de `st.data_editor`, los tests del editor
+parchean `streamlit.data_editor` y devuelven la tabla ya editada.
 
 ## Notas
 

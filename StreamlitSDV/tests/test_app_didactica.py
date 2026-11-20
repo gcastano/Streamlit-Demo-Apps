@@ -227,3 +227,20 @@ def test_sin_datos_no_hay_pestanas():
     assert not at.exception
     assert len(at.tabs) == 0
     assert any("Carga datos" in i.value for i in at.info)
+
+
+def test_cargar_datos_nuevos_reinicia_el_editor():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    claves = []
+
+    def capturar(data, **kwargs):
+        claves.append(kwargs.get("key"))
+        return data
+
+    with patch("streamlit.data_editor", side_effect=capturar):
+        _el(at.button, "btn_demo").click()
+        at.run()
+        assert claves[-1] == "editor_metadata_1"
+        _el(at.button, "btn_demo").click()
+        at.run()
+        assert claves[-1] == "editor_metadata_2"

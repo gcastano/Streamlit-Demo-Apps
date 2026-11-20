@@ -256,6 +256,8 @@ def _cargar(df: pd.DataFrame, tabla: str) -> None:
     st.session_state["df"] = df
     st.session_state["tabla"] = tabla
     st.session_state["sintetico"] = None
+    # Clave nueva para el editor: así no hereda las ediciones del dataset anterior.
+    st.session_state["version_editor"] = st.session_state.get("version_editor", 0) + 1
     try:
         st.session_state["metadata"] = detectar_metadata(df, tabla)
     except Exception as exc:  # noqa: BLE001 - SDV puede rechazar los datos
@@ -269,6 +271,7 @@ ss.setdefault("df", None)
 ss.setdefault("tabla", None)
 ss.setdefault("metadata", None)
 ss.setdefault("sintetico", None)
+ss.setdefault("version_editor", 0)
 
 # ---------------------------------------------------------------- cabecera
 st.title("StreamlitSDV", icon=":material/database:")
@@ -323,7 +326,7 @@ with st.container(border=True):
         with pestana_editor:
             filas = st.data_editor(
                 filas_metadata(ss.metadata, ss.tabla),
-                key="editor_metadata",
+                key=f"editor_metadata_{ss.version_editor}",
                 hide_index=True,
                 num_rows="fixed",
                 disabled=["columna"],
