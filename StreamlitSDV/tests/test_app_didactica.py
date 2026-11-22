@@ -289,3 +289,34 @@ def test_popup_ayuda_muestra_tipos_y_formatos():
     at.run()
     assert not at.exception
     assert len(at.dataframe) >= 2
+
+
+def _app_module():
+    """Importa app.py en modo bare para leer sus constantes puras."""
+    import importlib
+    import sys
+
+    sys.path.insert(0, str(RAIZ))
+    return importlib.import_module("app")
+
+
+def test_constantes_ayuda_cubren_el_selector():
+    app = _app_module()
+    assert [f["tipo"] for f in app.AYUDA_SDTYPES] == app.SDTYPES_CORREGIBLES
+
+
+def test_formatos_de_ayuda_son_validos():
+    """Cada ejemplo de la ayuda debe cumplir su formato real."""
+    import re
+    from datetime import datetime
+
+    app = _app_module()
+    filas = {f["columna"]: f for f in app.AYUDA_FORMATOS}
+    fechas = filas["Formato · datetime"]
+    for formato, ejemplo in zip(fechas["formatos"].split(" · "),
+                                fechas["ejemplo"].split(" · ")):
+        datetime.strptime(ejemplo, formato)
+    ids = filas["Formato · id"]
+    patrones = [p.removeprefix("regex: ") for p in ids["formatos"].split(" · ")]
+    for patron, ejemplo in zip(patrones, ids["ejemplo"].split(" · ")):
+        assert re.fullmatch(patron, ejemplo), (patron, ejemplo)

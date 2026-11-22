@@ -97,7 +97,7 @@ En `app.py`, debajo de `SDTYPES_CORREGIBLES`, añadir `AYUDA_SDTYPES` (12 filas 
 - `email`, `first_name`, `last_name`, `phone_number`, `country_code`: PII; sin formato; ejemplo y nota de Faker.
 
 `AYUDA_FORMATOS` debe incluir, como mínimo:
-`datetime_format` con `%Y-%m-%d`, `%d/%m/%Y` y `%Y-%m-%d %H:%M:%S`; `regex_format` con `C-[0-9]{4}`, `[0-9]{4}`, `[A-Z]{2}-[0-9]{4}` y UUID; mínimo/máximo y decimales de `numerical`; valores separados por comas de `categorical`/`ordinal`; y PII con «Faker genera valores nuevos».
+`datetime_format` con `%Y-%m-%d`, `%d/%m/%Y` y `%Y-%m-%d %H:%M:%S`; `regex_format` con `C-[0-9]{4}`, `[0-9]{4}`, `[A-Z]{2}-[0-9]{4}` y el regex UUID explícito `[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}`; mínimo/máximo y decimales de `numerical`; valores separados por comas de `categorical`/`ordinal`; y PII con «Faker genera valores nuevos».
 
 - [ ] **Step 4: Implementar el modal y el botón**
 

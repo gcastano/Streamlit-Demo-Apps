@@ -79,7 +79,8 @@ AYUDA_FORMATOS = [
      "formatos": "%Y-%m-%d · %d/%m/%Y · %Y-%m-%d %H:%M:%S",
      "ejemplo": "2026-11-22 · 22/11/2026 · 2026-11-22 14:30:00"},
     {"columna": "Formato · id",
-     "formatos": "regex: C-[0-9]{4} · [0-9]{4} · [A-Z]{2}-[0-9]{4} · UUID",
+     "formatos": "regex: C-[0-9]{4} · [0-9]{4} · [A-Z]{2}-[0-9]{4} · "
+                 "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
      "ejemplo": "C-0001 · 0001 · AB-1234 · 550e8400-e29b-41d4-a716-446655440000"},
     {"columna": "Mínimo / máximo · numerical",
      "formatos": "números; la app acepta coma decimal",
