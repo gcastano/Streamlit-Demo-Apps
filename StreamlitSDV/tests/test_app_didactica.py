@@ -58,8 +58,10 @@ def test_paso_3_entrena_y_genera_filas_exactas():
     at = AppTest.from_file(str(APP), default_timeout=180).run()
     _el(at.button, "btn_demo").click()
     at.run()
-    _el(at.number_input, "num_filas").set_value(500)
     _el(at.button, "btn_entrenar").click()
+    at.run()
+    _el(at.number_input, "num_filas").set_value(500)
+    _el(at.button, "btn_generar").click()
     at.run()
     assert not at.exception
     assert len(at.session_state["sintetico"]) == 500
@@ -71,8 +73,10 @@ def test_tvae_entrena_y_genera():
     at.run()
     _el(at.selectbox, "sel_modelo").set_value("TVAE")
     at.run()
-    _el(at.number_input, "num_filas").set_value(50)
     _el(at.button, "btn_entrenar").click()
+    at.run()
+    _el(at.number_input, "num_filas").set_value(50)
+    _el(at.button, "btn_generar").click()
     at.run()
     assert not at.exception
     assert at.session_state["sintetico"] is not None, [e.value for e in at.error]
@@ -96,7 +100,7 @@ def test_dataset_vacio_muestra_error_sin_traceback():
     _el(at.button, "btn_entrenar").click()
     at.run()
     assert not at.exception
-    assert any("No pude generar" in e.value for e in at.error)
+    assert any("No pude entrenar" in e.value for e in at.error)
 
 
 def test_paso_4_muestra_metricas_y_descarga():
@@ -104,6 +108,8 @@ def test_paso_4_muestra_metricas_y_descarga():
     _el(at.button, "btn_demo").click()
     at.run()
     _el(at.button, "btn_entrenar").click()
+    at.run()
+    _el(at.button, "btn_generar").click()
     at.run()
     assert not at.exception
     assert len(at.metric) == 3
@@ -140,6 +146,8 @@ def test_nulos_en_columna_numerica_no_rompen_metricas():
     at.session_state["tabla"] = "datos"
     at.run()
     _el(at.button, "btn_entrenar").click()
+    at.run()
+    _el(at.button, "btn_generar").click()
     at.run()
     assert not at.exception
     assert len(at.metric) == 3
