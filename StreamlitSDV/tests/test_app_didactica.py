@@ -320,3 +320,36 @@ def test_formatos_de_ayuda_son_validos():
     patrones = [p.removeprefix("regex: ") for p in ids["formatos"].split(" · ")]
     for patron, ejemplo in zip(patrones, ids["ejemplo"].split(" · ")):
         assert re.fullmatch(patron, ejemplo), (patron, ejemplo)
+
+
+def test_boton_ayuda_algoritmos_existe_con_datos():
+    """El botón de ayuda de algoritmos solo existe en el paso 3 (con datos)."""
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    assert not at.exception
+    # Paso 3 es visible solo con datos; el botón debería estar ahí.
+    assert any(b.key == "btn_ayuda_algoritmos" for b in at.button)
+
+
+def test_popup_ayuda_algoritmos_muestra_4_y_epocas_y_hma():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_demo").click()
+    at.run()
+    _el(at.button, "btn_ayuda_algoritmos").click()
+    at.run()
+    assert not at.exception
+    # Solo el dataframe del dialog (el último renderizado)
+    texto_df = " ".join(str(v) for v in at.dataframe[-1].value.to_numpy().ravel())
+    # También buscar en captions del dialog
+    texto_captions = " ".join(str(c.value) for c in at.caption)
+    texto = texto_df + " " + texto_captions
+    for modelo in ["Gaussian Copula", "CTGAN", "TVAE", "CopulaGAN"]:
+        assert modelo in texto
+    assert "época" in texto.lower() or "epoca" in texto.lower()
+    assert "HMA" in texto or "hma" in texto.lower()
+
+
+def test_constantes_ayuda_algoritmos_cubren_modelos():
+    app = _app_module()
+    assert [f["algoritmo"] for f in app.AYUDA_ALGORITMOS] == list(app.MODELOS)

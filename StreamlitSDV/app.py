@@ -96,6 +96,42 @@ AYUDA_FORMATOS = [
      "ejemplo": "ana@ejemplo.com"},
 ]
 
+# Contenido del popup de ayuda de algoritmos (paso 3).
+AYUDA_ALGORITMOS = [
+    {"algoritmo": "Gaussian Copula",
+     "qué_hace": "Ajusta cópulas gaussianas a las marginales",
+     "cuándo_usarlo": "Primera prueba; rápido y buena base",
+     "coste": "Segundos"},
+    {"algoritmo": "CTGAN",
+     "qué_hace": "Red generativa adversaria condicional",
+     "cuándo_usarlo": "Relaciones no lineales complejas",
+     "coste": "Minutos (usa épocas)"},
+    {"algoritmo": "TVAE",
+     "qué_hace": "Autoencoder variacional tabular",
+     "cuándo_usarlo": "Equilibrio velocidad/fidelidad",
+     "coste": "Segundos-minutos (usa épocas)"},
+    {"algoritmo": "CopulaGAN",
+     "qué_hace": "CTGAN con capa de cópulas",
+     "cuándo_usarlo": "Más fiel que CTGAN, más lento",
+     "coste": "Minutos (usa épocas)"},
+]
+
+@st.dialog("Algoritmos de SDV", width="large", icon=":material/tune:")
+def mostrar_ayuda_algoritmos() -> None:
+    """Popup con los algoritmos disponibles y recomendaciones."""
+    st.caption("Cuatro sintetizadores para una tabla. Elige por tiempo y fidelidad.")
+    st.dataframe(pd.DataFrame(AYUDA_ALGORITMOS).rename(columns={
+        "algoritmo": "Algoritmo",
+        "qué_hace": "Qué hace",
+        "cuándo_usarlo": "Cuándo usarlo",
+        "coste": "Coste"
+    }), hide_index=True, alt="Algoritmos de SDV")
+    st.caption("Épocas: una vuelta completa a los datos. Más épocas = más tiempo, "
+               "no siempre mejor. Empieza con 15.")
+    st.caption("Esta app entrena una sola tabla. Para varias relacionadas, "
+               "HMA en app_avanzada.py.")
+
+
 # Es el mismo código que ejecuta la app: el alumno puede copiarlo y probarlo.
 CODIGO_SDV = '''from sdv.metadata import Metadata
 from sdv.single_table import GaussianCopulaSynthesizer
@@ -474,6 +510,9 @@ with st.container(border=True):
     # Las redes neuronales aceptan épocas; la copula gaussiana no.
     modelo = st.selectbox("Algoritmo", MODELOS, key="sel_modelo",
                           help="Gaussian Copula es el más rápido para empezar.")
+    if st.button("Ayuda: algoritmos", icon=":material/help:",
+                 key="btn_ayuda_algoritmos"):
+        mostrar_ayuda_algoritmos()
     epocas = 15
     if modelo in MODELOS_GENERATIVOS:
         epocas = st.slider("Épocas de entrenamiento", min_value=1, max_value=100,
