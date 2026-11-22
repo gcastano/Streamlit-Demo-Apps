@@ -411,9 +411,7 @@ st.caption("Aprende a generar datos sintéticos con [SDV](https://docs.sdv.dev/s
            "en cuatro pasos. Todo lo que hace la app está en el código de cada paso.")
 
 # ---------------------------------------------------------------- paso 1: datos
-with st.container(border=True):
-    st.badge("Paso 1", color="violet")
-    st.subheader("Tus datos", icon=":material/table_view:")
+with st.expander("Paso 1: Tus datos", expanded=True, icon=":material/table_view:"):
     st.caption("Sube un archivo real o usa los datos de ejemplo.")
 
     subido = st.file_uploader("Archivo CSV, Excel o JSON",
@@ -437,9 +435,7 @@ with st.container(border=True):
         st.caption(f"{ss.tabla}: {ss.df.shape[0]} filas x {ss.df.shape[1]} columnas.")
 
 # ---------------------------------------------------------------- paso 2: metadata
-with st.container(border=True):
-    st.badge("Paso 2", color="violet")
-    st.subheader("Metadata detectada por SDV", icon=":material/account_tree:")
+with st.expander("Paso 2: Metadata", expanded=ss.df is not None, icon=":material/account_tree:"):
     st.caption("La metadata dice qué tipo tiene cada columna. Edita la tabla y el "
                "JSON y los pasos siguientes se actualizan al instante.")
     if st.button("Ayuda: tipos y formatos", icon=":material/help:",
@@ -502,9 +498,7 @@ if ss.df is None:  # sin datos no hay nada que entrenar
     st.stop()
 
 # ---------------------------------------------------------------- paso 3: entrenar y generar
-with st.container(border=True):
-    st.badge("Paso 3", color="violet")
-    st.subheader("Entrenar y generar", icon=":material/tune:")
+with st.expander("Paso 3: Entrenar y generar", expanded=ss.df is not None, icon=":material/tune:"):
     st.caption("El sintetizador aprende la distribución de tus datos con `fit` "
                "y luego genera filas nuevas con `sample`.")
 
@@ -562,9 +556,7 @@ with st.container(border=True):
                     st.error(f"No pude generar: {exc}")
 
 # ---------------------------------------------------------------- paso 4: evaluar
-with st.container(border=True):
-    st.badge("Paso 4", color="violet")
-    st.subheader("Evaluación", icon=":material/insights:")
+with st.expander("Paso 4: Evaluación", expanded=ss.sintetico is not None, icon=":material/insights:"):
     st.caption("Compara los datos reales con los sintéticos antes de usarlos.")
 
     if ss.sintetico is None:
