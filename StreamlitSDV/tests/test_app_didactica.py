@@ -1,5 +1,7 @@
 """Tests de humo de la app didáctica (Streamlit 1.65 + SDV 2.x)."""
 import json
+import subprocess
+import sys
 import tomllib
 from pathlib import Path
 from unittest.mock import patch
@@ -113,6 +115,20 @@ def test_sin_datos_no_hay_evaluacion():
     assert not at.exception
     assert len(at.metric) == 0
     assert at.session_state["sintetico"] is None
+
+
+def test_arranque_no_importa_sdv():
+    """El primer pintado no espera a torch: SDV se importa recién al usarlo."""
+    codigo = (
+        "import sys\n"
+        "from streamlit.testing.v1 import AppTest\n"
+        f"AppTest.from_file({str(APP)!r}, default_timeout=180).run()\n"
+        "print('SDV_IMPORTADO' if 'sdv' in sys.modules else 'SDV_DIFERIDO')\n"
+    )
+    salida = subprocess.run([sys.executable, "-c", codigo], cwd=str(RAIZ),
+                            capture_output=True, text=True, timeout=300)
+    assert salida.returncode == 0, salida.stderr
+    assert "SDV_DIFERIDO" in salida.stdout, salida.stdout
 
 
 def test_nulos_en_columna_numerica_no_rompen_metricas():

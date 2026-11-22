@@ -3,6 +3,8 @@
 Cuatro pasos: datos -> metadata -> entrenar y generar -> evaluar. En cada paso
 se muestra el código de SDV que se ejecuta por detrás.
 """
+from __future__ import annotations
+
 import io
 import re
 from pathlib import Path
@@ -10,17 +12,14 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import streamlit as st
-from sdv.metadata import Metadata
-from sdv.single_table import (CTGANSynthesizer, CopulaGANSynthesizer,
-                              GaussianCopulaSynthesizer, TVAESynthesizer)
 
 st.set_page_config(page_title="StreamlitSDV", page_icon=":material/database:",
                    layout="wide")
 
 # ---------------------------------------------------------------- configuración
-# Nombre que ve el usuario -> clase del sintetizador de SDV.
-MODELOS = {"Gaussian Copula": GaussianCopulaSynthesizer, "CTGAN": CTGANSynthesizer,
-           "TVAE": TVAESynthesizer, "CopulaGAN": CopulaGANSynthesizer}
+# Nombres que ve el usuario. Las clases de SDV se importan en el primer uso
+# (ver _sdv): arrastran torch y en frío tardan varios segundos.
+MODELOS = ("Gaussian Copula", "CTGAN", "TVAE", "CopulaGAN")
 # Estos tres son redes neuronales: tardan más y aceptan "epochs".
 MODELOS_GENERATIVOS = {"CTGAN", "TVAE", "CopulaGAN"}
 DESCRIPCIONES = {
@@ -51,6 +50,24 @@ sintetico = sintetizador.sample(num_rows=500)["hoteles"]'''
 
 
 # ---------------------------------------------------------------- funciones
+@st.cache_resource(show_spinner="Cargando SDV…")
+def _sdv():
+    """Importa SDV una sola vez, cuando de verdad se necesita.
+
+    `import sdv` arrastra torch y en frío tarda varios segundos. Si se importa
+    al principio del script, el navegador se queda en blanco hasta que termina.
+    """
+    from sdv.metadata import Metadata
+    from sdv.single_table import (CTGANSynthesizer, CopulaGANSynthesizer,
+                                  GaussianCopulaSynthesizer, TVAESynthesizer)
+    return Metadata, {
+        "Gaussian Copula": GaussianCopulaSynthesizer,
+        "CTGAN": CTGANSynthesizer,
+        "TVAE": TVAESynthesizer,
+        "CopulaGAN": CopulaGANSynthesizer,
+    }
+
+
 def tabla_demo() -> pd.DataFrame:
     """Datos de ejemplo: 200 hoteles inventados con semilla fija (reproducible)."""
     rng = np.random.default_rng(42)
@@ -85,6 +102,7 @@ def leer_archivo(nombre: str, contenido: bytes) -> pd.DataFrame:
 
 def detectar_metadata(df: pd.DataFrame, tabla: str) -> Metadata:
     """SDV mira los datos y deduce el tipo (sdtype) de cada columna y sus claves."""
+    Metadata, _ = _sdv()
     return Metadata.detect_from_dataframes({tabla: df})
 
 
@@ -95,7 +113,8 @@ def entrenar(df: pd.DataFrame, metadata: Metadata, tabla: str, modelo: str,
     # TVAE no acepta `locales` en SDV 2.2 (los demás sí lo usan para los sdtypes PII).
     if modelo != "TVAE":
         kwargs["locales"] = ["es_ES"]
-    sintetizador = MODELOS[modelo](metadata, **kwargs)
+    _, modelos = _sdv()
+    sintetizador = modelos[modelo](metadata, **kwargs)
     sintetizador.fit({tabla: df})
     salida = sintetizador.sample(num_rows=filas)
     # Con una tabla, SDV devuelve {tabla: DataFrame} o un DataFrame.
@@ -374,7 +393,7 @@ with st.container(border=True):
                "filas nuevas con `fit` y `sample`.")
 
     # Las redes neuronales aceptan épocas; la copula gaussiana no.
-    modelo = st.selectbox("Algoritmo", list(MODELOS), key="sel_modelo",
+    modelo = st.selectbox("Algoritmo", MODELOS, key="sel_modelo",
                           help="Gaussian Copula es el más rápido para empezar.")
     epocas = 15
     if modelo in MODELOS_GENERATIVOS:
