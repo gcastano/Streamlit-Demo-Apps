@@ -34,6 +34,67 @@ SDTYPES_CORREGIBLES = ["numerical", "categorical", "ordinal", "datetime", "boole
                        "phone_number", "country_code"]
 TABLA_DEMO = "hoteles"
 
+# Contenido del popup de ayuda. Son datos puros para poder testearlos sin abrir
+# el modal; una fila por sdtype del selector, en el mismo orden.
+AYUDA_SDTYPES = [
+    {"tipo": "numerical", "espera": "Números enteros o decimales",
+     "parametros": "range_min, range_max, decimal_places",
+     "ejemplo": "precio entre 0 y 450 con 2 decimales"},
+    {"tipo": "categorical", "espera": "Texto repetido en categorías",
+     "parametros": "range_values, high_cardinality",
+     "ejemplo": "web, app, agencia"},
+    {"tipo": "ordinal", "espera": "Categorías con un orden natural",
+     "parametros": "range_values, high_cardinality",
+     "ejemplo": "1 a 5 estrellas"},
+    {"tipo": "datetime", "espera": "Fechas u horas",
+     "parametros": "datetime_format, range_min, range_max",
+     "ejemplo": "2026-11-22"},
+    {"tipo": "boolean", "espera": "Verdadero o falso",
+     "parametros": "ninguno",
+     "ejemplo": "True / False"},
+    {"tipo": "id", "espera": "Identificador único (PK o FK)",
+     "parametros": "regex_format",
+     "ejemplo": "C-0001"},
+    {"tipo": "unknown", "espera": "Texto libre sin tipo claro",
+     "parametros": "pii (anonimizar)",
+     "ejemplo": "notas, comentarios"},
+    {"tipo": "email", "espera": "Correo electrónico (PII)",
+     "parametros": "sin formato: Faker genera uno nuevo",
+     "ejemplo": "ana@ejemplo.com"},
+    {"tipo": "first_name", "espera": "Nombre de pila (PII)",
+     "parametros": "sin formato: Faker genera uno nuevo",
+     "ejemplo": "Ana"},
+    {"tipo": "last_name", "espera": "Apellido (PII)",
+     "parametros": "sin formato: Faker genera uno nuevo",
+     "ejemplo": "García"},
+    {"tipo": "phone_number", "espera": "Teléfono (PII)",
+     "parametros": "sin formato: Faker genera uno nuevo",
+     "ejemplo": "+34 600 123 456"},
+    {"tipo": "country_code", "espera": "Código ISO de país (PII)",
+     "parametros": "sin formato: Faker genera uno nuevo",
+     "ejemplo": "ES"},
+]
+AYUDA_FORMATOS = [
+    {"columna": "Formato · datetime",
+     "formatos": "%Y-%m-%d · %d/%m/%Y · %Y-%m-%d %H:%M:%S",
+     "ejemplo": "2026-11-22 · 22/11/2026 · 2026-11-22 14:30:00"},
+    {"columna": "Formato · id",
+     "formatos": "regex: C-[0-9]{4} · [0-9]{4} · [A-Z]{2}-[0-9]{4} · UUID",
+     "ejemplo": "C-0001 · 0001 · AB-1234 · 550e8400-e29b-41d4-a716-446655440000"},
+    {"columna": "Mínimo / máximo · numerical",
+     "formatos": "números; la app acepta coma decimal",
+     "ejemplo": "0 y 450"},
+    {"columna": "Decimales · numerical",
+     "formatos": "entero mayor o igual que 0",
+     "ejemplo": "2"},
+    {"columna": "Valores · categorical / ordinal",
+     "formatos": "separados por comas; vacío = SDV aprende de los datos",
+     "ejemplo": "web, app, agencia"},
+    {"columna": "PII · email, first_name, last_name, phone_number, country_code",
+     "formatos": "sin formato: Faker genera valores nuevos",
+     "ejemplo": "ana@ejemplo.com"},
+]
+
 # Es el mismo código que ejecuta la app: el alumno puede copiarlo y probarlo.
 CODIGO_SDV = '''from sdv.metadata import Metadata
 from sdv.single_table import GaussianCopulaSynthesizer
@@ -292,6 +353,20 @@ ss.setdefault("metadata", None)
 ss.setdefault("sintetico", None)
 ss.setdefault("version_editor", 0)
 
+
+@st.dialog("Tipos de datos de SDV", width="large", icon=":material/menu_book:")
+def mostrar_ayuda() -> None:
+    """Popup con los sdtypes y los formatos que acepta cada columna."""
+    st.caption("El `sdtype` decide cómo SDV aprende y genera cada columna. "
+               "Los parámetros de la tabla solo aplican al tipo indicado.")
+    st.dataframe(pd.DataFrame(AYUDA_SDTYPES), hide_index=True,
+                 alt="Tipos de datos de SDV y sus parámetros")
+    st.subheader("Formatos permitidos")
+    st.dataframe(pd.DataFrame(AYUDA_FORMATOS), hide_index=True,
+                 alt="Formatos permitidos por columna")
+    st.caption("Documentación oficial: https://docs.sdv.dev/sdv")
+
+
 # ---------------------------------------------------------------- cabecera
 st.title("StreamlitSDV", icon=":material/database:")
 st.caption("Aprende a generar datos sintéticos con [SDV](https://docs.sdv.dev/sdv) "
@@ -329,6 +404,9 @@ with st.container(border=True):
     st.subheader("Metadata detectada por SDV", icon=":material/account_tree:")
     st.caption("La metadata dice qué tipo tiene cada columna. Edita la tabla y el "
                "JSON y los pasos siguientes se actualizan al instante.")
+    if st.button("Ayuda: tipos y formatos", icon=":material/help:",
+                 key="btn_ayuda_sdtypes"):
+        mostrar_ayuda()
     st.code(CODIGO_SDV, language="python")
 
     if ss.df is not None and ss.metadata is None:

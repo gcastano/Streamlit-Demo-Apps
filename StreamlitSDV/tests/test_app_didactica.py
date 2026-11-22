@@ -260,3 +260,32 @@ def test_cargar_datos_nuevos_reinicia_el_editor():
         _el(at.button, "btn_demo").click()
         at.run()
         assert claves[-1] == "editor_metadata_2"
+
+
+def test_boton_ayuda_sdtypes_existe():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    assert not at.exception
+    assert any(b.key == "btn_ayuda_sdtypes" for b in at.button)
+
+
+def test_popup_ayuda_muestra_tipos_y_formatos():
+    at = AppTest.from_file(str(APP), default_timeout=180).run()
+    _el(at.button, "btn_ayuda_sdtypes").click()
+    at.run()
+    assert not at.exception
+    tablas = [df.value for df in at.dataframe]
+    tipos = next(t for t in tablas if "tipo" in t.columns)
+    assert list(tipos["tipo"]) == [
+        "numerical", "categorical", "ordinal", "datetime", "boolean", "id",
+        "unknown", "email", "first_name", "last_name", "phone_number",
+        "country_code",
+    ]
+    texto = " ".join(str(v) for t in tablas for v in t.to_numpy().ravel())
+    assert "%Y-%m-%d" in texto
+    assert "C-[0-9]{4}" in texto
+    assert "Faker" in texto
+    # Cerrar y reabrir: el modal se repinta sin errores.
+    _el(at.button, "btn_ayuda_sdtypes").click()
+    at.run()
+    assert not at.exception
+    assert len(at.dataframe) >= 2
