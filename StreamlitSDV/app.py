@@ -2,17 +2,38 @@
 
 Cuatro pasos: datos -> metadata -> entrenar y generar -> evaluar. En cada paso
 se muestra el código de SDV que se ejecuta por detrás.
+
+==============================================================================
+GUÍA DE INSTALACIÓN DE LIBRERÍAS (pip install):
+------------------------------------------------------------------------------
+Para ejecutar este script necesitas instalar las siguientes dependencias:
+
+    pip install streamlit pandas numpy sdv openpyxl
+
+Explicación de cada librería utilizada:
+- `streamlit`: Framework para construir aplicaciones web interactivas en Python
+               enfocadas en Ciencia de Datos y Machine Learning sin escribir HTML/JS/CSS.
+- `pandas`: Manipulación y análisis de estructuras de datos tabulares (DataFrames).
+- `numpy`: Cálculo numérico optimizado y generación de números pseudoaleatorios.
+- `sdv` (Synthetic Data Vault): Ecosistema para modelar y sintetizar datos tabulares
+               usando técnicas estadísticas y de Deep Learning (Copulas, CTGAN, TVAE).
+- `openpyxl`: Motor complementario que permite a pandas leer y procesar archivos Excel (.xlsx).
+- `io`, `re`, `pathlib`: Módulos integrados en la librería estándar de Python (no requieren instalación).
+==============================================================================
 """
 from __future__ import annotations
 
-import io
-import re
-from pathlib import Path
+# Librerías de la biblioteca estándar de Python (no requieren 'pip install')
+import io  # Manejo de flujos de entrada/salida en memoria (BytesIO para leer buffers de archivos)
+import re  # Operaciones con expresiones regulares para limpieza de cadenas
+from pathlib import Path  # Manejo orientado a objetos de rutas de archivos
 
-import numpy as np
-import pandas as pd
-import streamlit as st
+# Librerías externas (requieren 'pip install')
+import numpy as np  # Álgebra lineal y generación de números aleatorios
+import pandas as pd  # Manipulación estructurada de tablas de datos (DataFrames)
+import streamlit as st  # Creación de interfaces web interactivas
 
+# Configuración inicial de la página en Streamlit (título en pestaña, ícono y ancho completo)
 st.set_page_config(page_title="StreamlitSDV", page_icon=":material/database:",
                    layout="wide")
 
@@ -118,8 +139,13 @@ AYUDA_ALGORITMOS = [
 
 @st.dialog("Algoritmos de SDV", width="large", icon=":material/tune:")
 def mostrar_ayuda_algoritmos() -> None:
-    """Popup con los algoritmos disponibles y recomendaciones."""
+    """Muestra un modal informativo en Streamlit sobre los algoritmos de SDV.
+
+    Explica las características, casos de uso recomendados y costo computacional
+    de cada sintetizador tabular disponible.
+    """
     st.caption("Cuatro sintetizadores para una tabla. Elige por tiempo y fidelidad.")
+    # Transformación pandas: conversión de lista de diccionarios a DataFrame y renombrado de columnas
     st.dataframe(pd.DataFrame(AYUDA_ALGORITMOS).rename(columns={
         "algoritmo": "Algoritmo",
         "qué_hace": "Qué hace",
@@ -150,10 +176,13 @@ sintetico = sintetizador.sample(num_rows=500)["hoteles"]'''
 # ---------------------------------------------------------------- funciones
 @st.cache_resource(show_spinner="Cargando SDV…")
 def _sdv():
-    """Importa SDV una sola vez, cuando de verdad se necesita.
+    """Carga de forma diferida (lazy load) y en caché las librerías de SDV.
 
-    `import sdv` arrastra torch y en frío tarda varios segundos. Si se importa
-    al principio del script, el navegador se queda en blanco hasta que termina.
+    Importa PyTorch y SDV solo cuando es necesario para evitar bloquear la carga
+    inicial de la interfaz web en Streamlit.
+
+    Returns:
+        tuple: (Metadata, dict con las clases de sintetizadores disponibles).
     """
     from sdv.metadata import Metadata
     from sdv.single_table import (CTGANSynthesizer, CopulaGANSynthesizer,
@@ -167,24 +196,50 @@ def _sdv():
 
 
 def tabla_demo() -> pd.DataFrame:
-    """Datos de ejemplo: 200 hoteles inventados con semilla fija (reproducible)."""
+    """Genera un DataFrame de ejemplo sintético con 200 filas sobre hoteles.
+
+    Aplica transformaciones de pandas y numpy para simular identificadores,
+    categorías, calificaciones enteras, precios continuos y fechas dinámicas.
+
+    Returns:
+        pd.DataFrame: Conjunto de datos reproducibles con tipos mixtos.
+    """
+    # Generador de números aleatorios con semilla fija (42) para asegurar reproducibilidad
     rng = np.random.default_rng(42)
     n = 200
+    # Construcción del DataFrame mediante un diccionario de columnas
     return pd.DataFrame({
         "hotel_id": [f"H-{i:04d}" for i in range(1, n + 1)],
         "ciudad": rng.choice(["Madrid", "Bogotá", "CDMX", "Buenos Aires"], n),
         "estrellas": rng.integers(1, 6, n),
         "habitaciones": rng.integers(10, 400, n),
+        # np.round redondea los valores flotantes a dos cifras decimales
         "precio_noche": np.round(rng.uniform(50, 450, n), 2),
+        # Transformación pandas: conversión a tipo fecha y suma de desplazamientos temporales (Timedelta)
         "apertura": pd.to_datetime("2020-01-01")
         + pd.to_timedelta(rng.integers(0, 2000, n), unit="D"),
     })
 
 
 def leer_archivo(nombre: str, contenido: bytes) -> pd.DataFrame:
-    """Lee un CSV, un Excel (primera hoja) o un JSON y devuelve un DataFrame."""
+    """Lee el contenido binario de un archivo subido y lo convierte a DataFrame.
+
+    Soporta formatos CSV (probando codificaciones UTF-8 y Latin-1), Excel (XLSX, XLS)
+    y JSON a través de buffers de memoria `io.BytesIO`.
+
+    Args:
+        nombre: Nombre original del archivo con su extensión.
+        contenido: Cadena binaria de bytes con los datos del archivo.
+
+    Returns:
+        pd.DataFrame: Datos cargados en memoria.
+
+    Raises:
+        ValueError: Si la codificación del CSV falla o si el formato no está soportado.
+    """
     sufijo = nombre.rsplit(".", 1)[-1].lower()
     if sufijo == "csv":
+        # Transformación pandas: intento de lectura con diferentes encodings para evitar errores de decodificación
         for encoding in ("utf-8", "latin-1"):
             try:
                 return pd.read_csv(io.BytesIO(contenido), encoding=encoding)
@@ -192,21 +247,46 @@ def leer_archivo(nombre: str, contenido: bytes) -> pd.DataFrame:
                 continue
         raise ValueError("No pude decodificar el CSV.")
     if sufijo in ("xlsx", "xls"):
+        # Transformación pandas: lectura de archivos de hoja de cálculo usando openpyxl por debajo
         return pd.read_excel(io.BytesIO(contenido))
     if sufijo == "json":
+        # Transformación pandas: parsing de estructura JSON en un DataFrame tabular
         return pd.read_json(io.BytesIO(contenido))
     raise ValueError(f"Formato no soportado: {nombre}")
 
 
 def detectar_metadata(df: pd.DataFrame, tabla: str) -> Metadata:
-    """SDV mira los datos y deduce el tipo (sdtype) de cada columna y sus claves."""
+    """Infiere y genera el esquema de metadata de SDV a partir de un DataFrame.
+
+    Analiza automáticamente los tipos estadísticos (sdtypes), claves primarias
+    y restricciones de las columnas.
+
+    Args:
+        df: DataFrame de pandas a inspeccionar.
+        tabla: Nombre representativo asignado a la tabla.
+
+    Returns:
+        Metadata: Objeto de metadatos de SDV configurado.
+    """
     Metadata, _ = _sdv()
     return Metadata.detect_from_dataframes({tabla: df})
 
 
 def entrenar(df: pd.DataFrame, metadata: Metadata, tabla: str, modelo: str,
              filas: int, epocas: int = 15) -> pd.DataFrame:
-    """Entrena el sintetizador elegido y devuelve las filas sintéticas."""
+    """Entrena un modelo sintetizador seleccionado y genera nuevas filas artificiales.
+
+    Args:
+        df: Datos originales de entrenamiento.
+        metadata: Definición de tipos y restricciones del esquema.
+        tabla: Nombre de la tabla en el diccionario de datos.
+        modelo: Nombre del algoritmo seleccionado (Gaussian Copula, CTGAN, TVAE, etc.).
+        filas: Cantidad de nuevas filas sintéticas a generar.
+        epocas: Número de épocas para modelos basados en redes neuronales.
+
+    Returns:
+        pd.DataFrame: Nuevos datos sintéticos muestreados.
+    """
     kwargs = {"epochs": epocas, "verbose": False} if modelo in MODELOS_GENERATIVOS else {}
     # TVAE no acepta `locales` en SDV 2.2 (los demás sí lo usan para los sdtypes PII).
     if modelo != "TVAE":
@@ -220,11 +300,21 @@ def entrenar(df: pd.DataFrame, metadata: Metadata, tabla: str, modelo: str,
 
 
 def tabla_medias(real: pd.DataFrame, sintetico: pd.DataFrame) -> pd.DataFrame:
-    """Media de cada columna numérica: datos reales frente a sintéticos."""
+    """Calcula y compara la media de cada columna numérica entre datos reales y sintéticos.
+
+    Args:
+        real: DataFrame con datos originales.
+        sintetico: DataFrame con datos generados por SDV.
+
+    Returns:
+        pd.DataFrame: Tabla con columnas 'real' y 'sintetico' conteniendo las medias calculadas.
+    """
+    # Transformación pandas: filtrar únicamente columnas con tipos numéricos presentes en ambos DataFrames
     comunes = [c for c in real.select_dtypes("number").columns
                if c in sintetico.columns]
     if not comunes:
         return pd.DataFrame()
+    # Transformación pandas: cálculo de la media aritmética por columna forzando conversión a float
     return pd.DataFrame({
         "real": real[comunes].mean(numeric_only=True).astype(float),
         "sintetico": sintetico[comunes].mean(numeric_only=True).astype(float),
@@ -232,20 +322,40 @@ def tabla_medias(real: pd.DataFrame, sintetico: pd.DataFrame) -> pd.DataFrame:
 
 
 def correlacion(medias: pd.DataFrame) -> float | None:
-    """Correlación entre las medias reales y las sintéticas (1 = muy parecido)."""
+    """Calcula el coeficiente de correlación de Pearson entre las medias reales y sintéticas.
+
+    Args:
+        medias: DataFrame generado por `tabla_medias` con columnas 'real' y 'sintetico'.
+
+    Returns:
+        float | None: Coeficiente de correlación (entre -1 y 1) o None si no hay suficientes columnas.
+    """
     if medias.empty or len(medias) < 2:
         return None
+    # Transformación pandas: método .corr() entre dos series numéricas
     valor = medias["real"].corr(medias["sintetico"])
     return None if pd.isna(valor) else float(valor)
 
 
 def distribucion(real: pd.Series, sintetico: pd.Series, top: int = 10) -> pd.DataFrame:
-    """Porcentaje de los valores más frecuentes en real y en sintético."""
+    """Compara las frecuencias relativas porcentuales de los valores más comunes de una columna.
+
+    Args:
+        real: Serie de pandas de la columna original.
+        sintetico: Serie de pandas de la columna sintética generada.
+        top: Número máximo de categorías más frecuentes a comparar.
+
+    Returns:
+        pd.DataFrame: Tabla con los porcentajes de aparición ('real_%' y 'sintetico_%') ordenados.
+    """
+    # Transformación pandas: value_counts(normalize=True) obtiene frecuencias relativas (multiplicadas por 100 para %)
     real_pct = real.astype(str).value_counts(normalize=True).head(top) * 100
     sint_pct = sintetico.astype(str).value_counts(normalize=True).head(top) * 100
+    # Transformación pandas: unir horizontalmente (axis=1), rellenar categorías ausentes con 0.0 y limpiar índice
     tabla = pd.concat([real_pct.rename("real_%"), sint_pct.rename("sintetico_%")],
                       axis=1).fillna(0.0)
     tabla.index.name = "valor"
+    # reset_index convierte el índice categórico en una columna regular del DataFrame
     tabla = tabla.reset_index()
     tabla["valor"] = tabla["valor"].astype(str)
     tabla["real_%"] = tabla["real_%"].astype(float)
@@ -254,27 +364,65 @@ def distribucion(real: pd.Series, sintetico: pd.Series, top: int = 10) -> pd.Dat
 
 
 def nombre_tabla(archivo: str) -> str:
-    """Convierte el nombre de archivo en un nombre de tabla válido."""
+    """Convierte el nombre de un archivo en un identificador limpio apto para tablas.
+
+    Args:
+        archivo: Ruta o nombre del archivo subido.
+
+    Returns:
+        str: Nombre saneado sin caracteres especiales en minúsculas.
+    """
     limpio = re.sub(r"[^0-9a-zA-Z_]+", "_", Path(archivo).stem).strip("_").lower()
     return limpio or "datos"
 
 
 def _texto(valor) -> str:
+    """Convierte un valor de celda a cadena limpia, retornando texto vacío si es nulo.
+
+    Args:
+        valor: Cualquier elemento o celda de un DataFrame.
+
+    Returns:
+        str: Cadena sin espacios laterales o cadena vacía si es NaN/None.
+    """
     return "" if pd.isna(valor) else str(valor).strip()
 
 
 def _numero(valor) -> float | None:
-    """Convierte a float aceptando coma decimal. Devuelve None si está vacío."""
+    """Convierte una cadena o número a float, admitiendo formato con coma decimal.
+
+    Args:
+        valor: Valor numérico o representación en texto.
+
+    Returns:
+        float | None: Número decimal procesado o None si el campo está vacío.
+    """
     limpio = _texto(valor).replace(",", ".")
     return float(limpio) if limpio else None
 
 
 def _si(valor) -> bool:
+    """Determina si un valor representa un booleano verdadero asegurando control de nulos.
+
+    Args:
+        valor: Booleano, valor numérico o nulo.
+
+    Returns:
+        bool: True si es equivalente a verdadero y no es nulo, False en caso contrario.
+    """
     return bool(valor) if pd.notna(valor) else False
 
 
 def filas_metadata(metadata: Metadata, tabla: str) -> pd.DataFrame:
-    """Convierte la metadata en una tabla editable: una fila por columna."""
+    """Extrae el diccionario de metadata de SDV y lo convierte en un DataFrame editable.
+
+    Args:
+        metadata: Instancia del objeto Metadata de SDV.
+        tabla: Nombre de la tabla a inspeccionar dentro de la metadata.
+
+    Returns:
+        pd.DataFrame: Tabla estructurada con las propiedades configurables de cada columna.
+    """
     datos = metadata.to_dict()["tables"][tabla]
     claves = datos.get("primary_key") or []
     claves = [claves] if isinstance(claves, str) else claves
@@ -294,15 +442,28 @@ def filas_metadata(metadata: Metadata, tabla: str) -> pd.DataFrame:
             "pii": bool(info.get("pii", False)),
         })
     tabla_filas = pd.DataFrame(filas)
-    # NumberColumn necesita una columna numérica, aunque tenga nulos.
+    # Transformación pandas: coerción a numérico (NumberColumn en Streamlit requiere tipo numérico)
     tabla_filas["decimales"] = pd.to_numeric(tabla_filas["decimales"], errors="coerce")
     return tabla_filas
 
 
 def aplicar_filas(metadata: Metadata, tabla: str, filas: pd.DataFrame) -> list[str]:
-    """Vuelca la tabla editada en la metadata. Devuelve los errores legibles."""
+    """Actualiza la metadata de SDV aplicando los cambios realizados en el DataFrame editable.
+
+    Valida tipos numéricos, rangos mínimos/máximos, expresiones regulares para IDs,
+    valores categóricos y claves primarias.
+
+    Args:
+        metadata: Objeto Metadata a modificar en memoria.
+        tabla: Nombre de la tabla a modificar.
+        filas: DataFrame editado por el usuario con las nuevas configuraciones.
+
+    Returns:
+        list[str]: Lista con mensajes de error descriptivos si falló alguna validación.
+    """
     errores = []
     actuales = metadata.to_dict()["tables"][tabla]["columns"]
+    # Iteración fila por fila sobre el DataFrame editado
     for _, fila in filas.iterrows():
         columna = str(fila["columna"])
         tipo = _texto(fila["tipo"])
@@ -354,6 +515,7 @@ def aplicar_filas(metadata: Metadata, tabla: str, filas: pd.DataFrame) -> list[s
         except Exception as exc:  # noqa: BLE001 - SDV valida cada columna
             errores.append(f"`{columna}`: {exc}")
 
+    # Validación y asignación de Primary Key en el esquema
     marcadas = [f["columna"] for _, f in filas.iterrows() if _si(f["clave_primaria"])]
     actual = metadata.to_dict()["tables"][tabla].get("primary_key")
     try:
@@ -369,7 +531,12 @@ def aplicar_filas(metadata: Metadata, tabla: str, filas: pd.DataFrame) -> list[s
 
 
 def _cargar(df: pd.DataFrame, tabla: str) -> None:
-    """Guarda los datos en la sesión y detecta su metadata."""
+    """Almacena el DataFrame en `st.session_state` e inicializa su detección de metadata.
+
+    Args:
+        df: DataFrame de datos cargado por el usuario o demo.
+        tabla: Nombre representativo de la tabla cargada.
+    """
     st.session_state["df"] = df
     st.session_state["tabla"] = tabla
     st.session_state["sintetico"] = None
@@ -383,6 +550,7 @@ def _cargar(df: pd.DataFrame, tabla: str) -> None:
 
 
 # ---------------------------------------------------------------- estado
+# Inicialización de variables de estado global de la aplicación (st.session_state)
 ss = st.session_state
 ss.setdefault("df", None)
 ss.setdefault("tabla", None)
@@ -394,7 +562,7 @@ ss.setdefault("version_editor", 0)
 
 @st.dialog("Tipos de datos de SDV", width="large", icon=":material/menu_book:")
 def mostrar_ayuda() -> None:
-    """Popup con los sdtypes y los formatos que acepta cada columna."""
+    """Muestra un modal con la guía de tipos de datos estadísticos (sdtypes) y formatos."""
     st.caption("El `sdtype` decide cómo SDV aprende y genera cada columna. "
                "Los parámetros de la tabla solo aplican al tipo indicado.")
     st.dataframe(pd.DataFrame(AYUDA_SDTYPES), hide_index=True,
@@ -414,6 +582,7 @@ st.caption("Aprende a generar datos sintéticos con [SDV](https://docs.sdv.dev/s
 with st.expander("Paso 1: Tus datos", expanded=True, icon=":material/table_view:"):
     st.caption("Sube un archivo real o usa los datos de ejemplo.")
 
+    # Componente de carga de archivos (Streamlit File Uploader)
     subido = st.file_uploader("Archivo CSV, Excel o JSON",
                               type=["csv", "xlsx", "xls", "json"], key="archivo",
                               help="Un archivo = una tabla. En Excel se lee la primera hoja.")
@@ -431,6 +600,7 @@ with st.expander("Paso 1: Tus datos", expanded=True, icon=":material/table_view:
             _cargar(df_subido, nombre_tabla(subido.name))
 
     if ss.df is not None:
+        # Transformación pandas: ss.df.head(10) muestra únicamente los primeros 10 registros
         st.dataframe(ss.df.head(10), alt="Primeras diez filas de los datos reales")
         st.caption(f"{ss.tabla}: {ss.df.shape[0]} filas x {ss.df.shape[1]} columnas.")
 
@@ -455,6 +625,7 @@ with st.expander("Paso 2: Metadata", expanded=ss.df is not None, icon=":material
     else:
         pestana_editor, pestana_json = st.tabs(["Metadata editable", "JSON"])
         with pestana_editor:
+            # Editor interactivo de Streamlit integrado con la metadata de SDV
             filas = st.data_editor(
                 filas_metadata(ss.metadata, ss.tabla),
                 key=f"editor_metadata_{ss.version_editor}",
@@ -577,18 +748,21 @@ with st.expander("Paso 4: Evaluación", expanded=ss.sintetico is not None, icon=
         if not medias.empty:
             st.dataframe(medias, alt="Medias reales frente a sintéticas")
 
-        # Solo columnas de texto/fecha: se comparan como categorías.
+        # Transformación pandas: discriminación de tipos con `is_numeric_dtype` e `is_datetime64_any_dtype`
+        # para aislar únicamente variables de texto/categorías discretas
         categoricas = [c for c in real.columns if c in sintetico.columns
                        and not pd.api.types.is_numeric_dtype(real[c])
                        and not pd.api.types.is_datetime64_any_dtype(real[c])]
         if categoricas:
             columna = st.selectbox("Columna categórica", categoricas,
                                    key="sel_categoria")
+            # Gráfico de barras comparativo de distribuciones reales vs sintéticas
             st.bar_chart(distribucion(real[columna], sintetico[columna]),
                          x="valor", y=["real_%", "sintetico_%"],
                          alt="Porcentaje de cada valor: real frente a sintético")
 
         st.dataframe(sintetico.head(10), alt="Primeras filas sintéticas")
+        # Transformación pandas: exportación del DataFrame a bytes CSV usando codificación UTF-8
         st.download_button("Descargar CSV",
                            sintetico.to_csv(index=False).encode("utf-8"),
                            file_name="sintetico.csv", mime="text/csv",
