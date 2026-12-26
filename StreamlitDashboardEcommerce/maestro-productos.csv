@@ -1,0 +1,7 @@
+sku,nombre,categoria,precio_lista_usd,cogs_unitario_usd,fecha_alta,estado
+SKU-001,Camiseta Premium,Ropa,29.00,9.50,2024-10-01,Activo
+SKU-002,Tennis Running,Deportes,89.00,42.00,2024-10-01,Activo
+SKU-003,Mochila Urbana,Accesorios,59.00,22.00,2024-10-01,Activo
+SKU-004,Botella Termica,Accesorios,24.00,7.50,2024-10-01,Activo
+SKU-005,Sudadera Fleece,Ropa,49.00,16.00,2025-03-15,Activo
+SKU-006,Audifonos BT,Electronica,79.00,34.00,2025-06-01,Activo

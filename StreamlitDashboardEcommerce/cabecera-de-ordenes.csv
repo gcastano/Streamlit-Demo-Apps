@@ -1,0 +1,2509 @@
+order_id,fecha,customer_id,canal,metodo_pago,estado,costo_envio_usd,fee_pago_usd
+ORD-00001,2025-11-06,C-0001,Organico,Tarjeta,Completada,7,4.58
+ORD-00002,2025-11-07,C-0002,Mercado Libre,Mercado Pago,Completada,7,7.15
+ORD-00003,2025-11-24,C-0003,Organico,Tarjeta,Completada,12,2.29
+ORD-00004,2025-11-28,C-0004,Organico,Tarjeta,Completada,11,0.70
+ORD-00005,2025-11-25,C-0004,Paid Search,Nequi,Completada,6,1.71
+ORD-00006,2025-11-04,C-0005,Email,Tarjeta,Completada,12,1.28
+ORD-00007,2025-11-18,C-0002,Email,PSE,Completada,6,1.97
+ORD-00008,2025-11-13,C-0006,Email,Tarjeta,Completada,9,1.68
+ORD-00009,2025-11-10,C-0006,Meta Ads,PSE,Completada,8,2.84
+ORD-00010,2025-11-30,C-0007,Email,PSE,Completada,6,2.58
+ORD-00011,2025-11-20,C-0007,Organico,PSE,Completada,9,1.71
+ORD-00012,2025-11-17,C-0005,Paid Search,Tarjeta,Completada,9,2.58
+ORD-00013,2025-11-06,C-0008,Email,Tarjeta,Completada,9,1.33
+ORD-00014,2025-11-02,C-0009,Email,Tarjeta,Completada,8,1.54
+ORD-00015,2025-11-06,C-0010,Meta Ads,Nequi,Completada,8,0.61
+ORD-00016,2025-11-01,C-0011,Organico,Contraentrega,Completada,6,2.41
+ORD-00017,2025-11-23,C-0012,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-00018,2025-11-25,C-0013,Meta Ads,Nequi,Completada,10,2.06
+ORD-00019,2025-11-15,C-0011,Meta Ads,Nequi,Completada,9,1.54
+ORD-00020,2025-11-20,C-0014,Mercado Libre,Mercado Pago,Completada,7,4.84
+ORD-00021,2025-11-02,C-0008,Paid Search,Tarjeta,Devuelta,10,2.32
+ORD-00022,2025-11-16,C-0015,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-00023,2025-11-17,C-0016,Meta Ads,Tarjeta,Completada,7,2.12
+ORD-00024,2025-11-20,C-0010,Email,Tarjeta,Completada,9,1.22
+ORD-00025,2025-11-06,C-0016,Organico,PSE,Devuelta,7,1.57
+ORD-00026,2025-11-06,C-0017,Mercado Libre,Mercado Pago,Completada,12,4.62
+ORD-00027,2025-11-17,C-0018,Email,Tarjeta,Completada,8,2.09
+ORD-00028,2025-11-25,C-0016,Mercado Libre,Mercado Pago,Completada,7,16.39
+ORD-00029,2025-11-28,C-0019,Meta Ads,Tarjeta,Completada,10,3.92
+ORD-00030,2025-11-23,C-0020,Organico,Tarjeta,Completada,8,0.73
+ORD-00031,2025-11-08,C-0016,Organico,Nequi,Completada,9,2.15
+ORD-00032,2025-11-12,C-0017,Paid Search,Tarjeta,Completada,8,2.32
+ORD-00033,2025-11-16,C-0014,Meta Ads,Nequi,Completada,7,1.57
+ORD-00034,2025-11-18,C-0021,Mercado Libre,Mercado Pago,Completada,10,3.19
+ORD-00035,2025-11-13,C-0022,Organico,Nequi,Completada,10,0.70
+ORD-00036,2025-11-26,C-0023,Meta Ads,Tarjeta,Completada,7,0.61
+ORD-00037,2025-11-10,C-0024,Organico,PSE,Completada,10,2.29
+ORD-00038,2025-11-12,C-0025,Organico,Tarjeta,Completada,9,0.73
+ORD-00039,2025-11-25,C-0026,Mercado Libre,Mercado Pago,Completada,8,2.64
+ORD-00040,2025-11-23,C-0027,Paid Search,Contraentrega,Devuelta,8,1.22
+ORD-00041,2025-11-27,C-0006,Mercado Libre,Mercado Pago,Completada,11,8.14
+ORD-00042,2025-11-30,C-0028,Mercado Libre,Mercado Pago,Completada,8,3.19
+ORD-00043,2025-11-28,C-0029,Organico,Tarjeta,Completada,11,2.29
+ORD-00044,2025-11-29,C-0025,Organico,Tarjeta,Completada,8,1.16
+ORD-00045,2025-11-14,C-0030,Paid Search,PSE,Completada,6,1.60
+ORD-00046,2025-11-20,C-0031,Meta Ads,PSE,Completada,9,2.00
+ORD-00047,2025-11-25,C-0032,Paid Search,Tarjeta,Completada,6,1.71
+ORD-00048,2025-11-28,C-0033,Meta Ads,Contraentrega,Devuelta,12,2.29
+ORD-00049,2025-11-22,C-0034,Paid Search,PSE,Devuelta,7,1.22
+ORD-00050,2025-11-17,C-0010,Paid Search,Contraentrega,Completada,10,1.16
+ORD-00051,2025-11-18,C-0029,Meta Ads,Tarjeta,Completada,6,1.25
+ORD-00052,2025-11-17,C-0006,Paid Search,Nequi,Devuelta,8,2.58
+ORD-00053,2025-11-09,C-0035,Meta Ads,PSE,Completada,10,1.71
+ORD-00054,2025-11-26,C-0036,Mercado Libre,Mercado Pago,Completada,7,8.25
+ORD-00055,2025-11-20,C-0037,Paid Search,Tarjeta,Completada,11,0.84
+ORD-00056,2025-11-14,C-0032,Organico,Nequi,Completada,11,2.58
+ORD-00057,2025-11-29,C-0038,Meta Ads,Tarjeta,Devuelta,7,2.18
+ORD-00058,2025-11-29,C-0039,Email,Contraentrega,Completada,11,1.25
+ORD-00059,2025-11-24,C-0040,Organico,Nequi,Completada,11,0.81
+ORD-00060,2025-11-16,C-0013,Mercado Libre,Mercado Pago,Completada,12,4.62
+ORD-00061,2025-11-28,C-0026,Mercado Libre,Mercado Pago,Completada,11,5.39
+ORD-00062,2025-11-17,C-0041,Paid Search,Tarjeta,Completada,6,2.58
+ORD-00063,2025-11-10,C-0042,Organico,Tarjeta,Completada,10,2.29
+ORD-00064,2025-11-18,C-0043,Meta Ads,Tarjeta,Completada,11,0.61
+ORD-00065,2025-11-16,C-0044,Organico,Nequi,Completada,12,0.70
+ORD-00066,2025-11-04,C-0045,Mercado Libre,Mercado Pago,Completada,7,3.08
+ORD-00067,2025-11-17,C-0046,Organico,Tarjeta,Completada,12,2.00
+ORD-00068,2025-11-12,C-0047,Meta Ads,PSE,Devuelta,6,0.61
+ORD-00069,2025-11-23,C-0015,Paid Search,Tarjeta,Completada,12,1.68
+ORD-00070,2025-11-09,C-0048,Organico,Tarjeta,Completada,8,2.29
+ORD-00071,2025-11-06,C-0049,Meta Ads,PSE,Devuelta,9,1.19
+ORD-00072,2025-11-26,C-0050,Meta Ads,Tarjeta,Completada,7,2.23
+ORD-00073,2025-11-04,C-0036,Paid Search,Nequi,Completada,6,2.38
+ORD-00074,2025-11-25,C-0051,Mercado Libre,Mercado Pago,Devuelta,8,7.81
+ORD-00075,2025-11-19,C-0024,Organico,Tarjeta,Completada,6,0.81
+ORD-00076,2025-11-07,C-0052,Paid Search,Nequi,Completada,6,1.42
+ORD-00077,2025-11-19,C-0053,Meta Ads,Tarjeta,Completada,9,0.78
+ORD-00078,2025-11-26,C-0048,Email,Contraentrega,Devuelta,11,2.58
+ORD-00079,2025-11-12,C-0030,Organico,Nequi,Completada,9,2.09
+ORD-00080,2025-11-02,C-0054,Meta Ads,Tarjeta,Completada,8,1.39
+ORD-00081,2025-11-05,C-0037,Mercado Libre,Mercado Pago,Completada,6,12.98
+ORD-00082,2025-11-12,C-0055,Organico,Tarjeta,Completada,7,2.44
+ORD-00083,2025-11-29,C-0056,Meta Ads,Tarjeta,Completada,8,0.67
+ORD-00084,2025-11-23,C-0057,Meta Ads,Tarjeta,Completada,8,0.58
+ORD-00085,2025-11-08,C-0058,Organico,Nequi,Completada,10,2.29
+ORD-00086,2025-11-23,C-0010,Paid Search,Tarjeta,Devuelta,11,0.84
+ORD-00087,2025-11-28,C-0003,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-00088,2025-11-26,C-0059,Meta Ads,Nequi,Completada,11,2.44
+ORD-00089,2025-11-12,C-0060,Organico,Contraentrega,Completada,10,2.41
+ORD-00090,2025-11-07,C-0057,Organico,PSE,Devuelta,12,1.68
+ORD-00091,2025-11-21,C-0061,Paid Search,Tarjeta,Completada,6,3.42
+ORD-00092,2025-11-26,C-0062,Meta Ads,PSE,Completada,6,0.64
+ORD-00093,2025-11-07,C-0045,Organico,PSE,Completada,11,1.28
+ORD-00094,2025-11-16,C-0063,Meta Ads,PSE,Devuelta,6,4.58
+ORD-00095,2025-11-04,C-0064,Mercado Libre,Mercado Pago,Completada,11,4.73
+ORD-00096,2025-11-30,C-0052,Organico,Tarjeta,Completada,9,1.25
+ORD-00097,2025-11-04,C-0065,Meta Ads,Tarjeta,Completada,7,1.42
+ORD-00098,2025-11-25,C-0026,Meta Ads,Nequi,Devuelta,10,1.42
+ORD-00099,2025-11-15,C-0066,Organico,Tarjeta,Completada,12,1.39
+ORD-00100,2025-11-17,C-0067,Email,Tarjeta,Completada,11,3.42
+ORD-00101,2025-11-12,C-0068,Paid Search,Tarjeta,Completada,12,0.70
+ORD-00102,2025-11-04,C-0069,Meta Ads,PSE,Completada,6,1.42
+ORD-00103,2025-11-13,C-0070,Meta Ads,Contraentrega,Completada,6,1.71
+ORD-00104,2025-11-27,C-0059,Organico,Tarjeta,Completada,8,2.84
+ORD-00105,2025-11-17,C-0071,Organico,Tarjeta,Completada,10,1.22
+ORD-00106,2025-11-08,C-0017,Meta Ads,Tarjeta,Completada,9,1.25
+ORD-00107,2025-11-04,C-0005,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-00108,2025-11-18,C-0072,Paid Search,PSE,Completada,11,2.58
+ORD-00109,2025-11-22,C-0073,Organico,Tarjeta,Completada,9,0.84
+ORD-00110,2025-11-08,C-0057,Organico,Nequi,Completada,12,2.84
+ORD-00111,2025-11-17,C-0074,Organico,PSE,Completada,9,1.33
+ORD-00112,2025-11-22,C-0075,Meta Ads,Tarjeta,Completada,8,2.18
+ORD-00113,2025-11-13,C-0022,Organico,Tarjeta,Completada,7,0.64
+ORD-00114,2025-11-22,C-0076,Mercado Libre,Mercado Pago,Completada,12,2.86
+ORD-00115,2025-11-13,C-0077,Meta Ads,Tarjeta,Completada,11,0.84
+ORD-00116,2025-11-22,C-0056,Paid Search,Nequi,Devuelta,10,4.44
+ORD-00117,2025-11-27,C-0078,Meta Ads,Tarjeta,Completada,12,0.84
+ORD-00118,2025-11-21,C-0079,Mercado Libre,Mercado Pago,Devuelta,8,8.69
+ORD-00119,2025-11-30,C-0080,Organico,Tarjeta,Completada,10,2.44
+ORD-00120,2025-11-15,C-0004,Paid Search,Tarjeta,Completada,9,1.57
+ORD-00121,2025-11-23,C-0081,Organico,Tarjeta,Completada,8,1.97
+ORD-00122,2025-11-06,C-0082,Mercado Libre,Mercado Pago,Completada,8,7.70
+ORD-00123,2025-11-21,C-0083,Mercado Libre,Mercado Pago,Completada,7,5.83
+ORD-00124,2025-11-17,C-0011,Email,PSE,Completada,9,2.18
+ORD-00125,2025-11-21,C-0084,Mercado Libre,Mercado Pago,Completada,10,10.78
+ORD-00126,2025-11-25,C-0085,Paid Search,Nequi,Completada,11,0.75
+ORD-00127,2025-11-07,C-0086,Organico,Nequi,Completada,9,2.18
+ORD-00128,2025-11-01,C-0087,Organico,Nequi,Completada,10,1.62
+ORD-00129,2025-11-26,C-0088,Paid Search,Tarjeta,Completada,9,1.42
+ORD-00130,2025-11-17,C-0089,Paid Search,Tarjeta,Devuelta,9,1.94
+ORD-00131,2025-11-22,C-0031,Meta Ads,Nequi,Completada,8,2.06
+ORD-00132,2025-11-23,C-0017,Meta Ads,Tarjeta,Completada,11,1.89
+ORD-00133,2025-11-30,C-0090,Organico,Contraentrega,Devuelta,9,1.71
+ORD-00134,2025-11-12,C-0013,Email,Nequi,Completada,6,1.68
+ORD-00135,2025-11-02,C-0091,Meta Ads,Tarjeta,Completada,10,0.84
+ORD-00136,2025-11-09,C-0092,Mercado Libre,Mercado Pago,Completada,11,2.75
+ORD-00137,2025-11-09,C-0093,Organico,PSE,Completada,6,0.84
+ORD-00138,2025-11-28,C-0094,Organico,Tarjeta,Completada,6,1.31
+ORD-00139,2025-11-06,C-0095,Meta Ads,Tarjeta,Completada,8,0.61
+ORD-00140,2025-11-25,C-0092,Paid Search,Nequi,Completada,8,1.42
+ORD-00141,2025-11-24,C-0096,Paid Search,PSE,Devuelta,9,4.64
+ORD-00142,2025-11-11,C-0097,Paid Search,Tarjeta,Completada,7,1.86
+ORD-00143,2025-11-29,C-0098,Email,Contraentrega,Completada,9,1.42
+ORD-00144,2025-11-11,C-0088,Meta Ads,PSE,Completada,9,0.78
+ORD-00145,2025-11-13,C-0099,Meta Ads,Tarjeta,Completada,9,1.28
+ORD-00146,2025-11-21,C-0042,Email,Tarjeta,Completada,12,0.61
+ORD-00147,2025-11-29,C-0049,Organico,PSE,Completada,10,1.42
+ORD-00148,2025-11-12,C-0100,Organico,Tarjeta,Completada,8,3.42
+ORD-00149,2025-11-05,C-0037,Meta Ads,Tarjeta,Completada,12,3.74
+ORD-00150,2025-11-03,C-0101,Paid Search,Tarjeta,Completada,8,1.48
+ORD-00151,2025-11-06,C-0102,Paid Search,Tarjeta,Completada,11,1.42
+ORD-00152,2025-11-13,C-0103,Meta Ads,Tarjeta,Completada,9,2.84
+ORD-00153,2025-11-10,C-0064,Mercado Libre,Mercado Pago,Completada,11,6.49
+ORD-00154,2025-11-20,C-0104,Organico,PSE,Completada,7,2.44
+ORD-00155,2025-11-22,C-0102,Mercado Libre,Mercado Pago,Completada,12,16.17
+ORD-00156,2025-11-09,C-0105,Organico,Tarjeta,Completada,9,1.42
+ORD-00157,2025-11-10,C-0106,Meta Ads,Tarjeta,Completada,12,2.29
+ORD-00158,2025-11-03,C-0012,Mercado Libre,Mercado Pago,Completada,12,8.03
+ORD-00159,2025-11-21,C-0107,Organico,Nequi,Completada,8,5.16
+ORD-00160,2025-11-07,C-0108,Organico,Tarjeta,Completada,12,0.73
+ORD-00161,2025-11-22,C-0105,Meta Ads,Nequi,Completada,11,1.71
+ORD-00162,2025-11-17,C-0109,Email,PSE,Completada,10,2.58
+ORD-00163,2025-11-09,C-0110,Mercado Libre,Mercado Pago,Completada,9,17.38
+ORD-00164,2025-11-01,C-0111,Meta Ads,Tarjeta,Devuelta,12,0.70
+ORD-00165,2025-11-14,C-0107,Paid Search,Nequi,Completada,7,1.54
+ORD-00166,2025-11-04,C-0079,Organico,Tarjeta,Devuelta,9,1.68
+ORD-00167,2025-11-01,C-0112,Paid Search,Nequi,Completada,7,1.42
+ORD-00168,2025-11-02,C-0113,Organico,Tarjeta,Completada,12,3.16
+ORD-00169,2025-11-04,C-0023,Organico,PSE,Devuelta,6,0.84
+ORD-00170,2025-11-28,C-0070,Organico,PSE,Completada,11,2.47
+ORD-00171,2025-11-07,C-0052,Meta Ads,Tarjeta,Completada,12,2.12
+ORD-00172,2025-11-03,C-0085,Meta Ads,Tarjeta,Completada,9,1.97
+ORD-00173,2025-11-11,C-0114,Meta Ads,Nequi,Completada,9,4.79
+ORD-00174,2025-11-30,C-0017,Organico,PSE,Completada,9,1.39
+ORD-00175,2025-11-08,C-0115,Meta Ads,Tarjeta,Completada,11,0.70
+ORD-00176,2025-11-24,C-0116,Paid Search,Tarjeta,Completada,7,1.62
+ORD-00177,2025-11-08,C-0117,Paid Search,Tarjeta,Completada,12,2.15
+ORD-00178,2025-11-04,C-0114,Organico,Tarjeta,Completada,9,2.58
+ORD-00179,2025-11-24,C-0043,Paid Search,Contraentrega,Devuelta,12,2.35
+ORD-00180,2025-11-24,C-0081,Mercado Libre,Mercado Pago,Completada,10,8.14
+ORD-00181,2025-11-01,C-0019,Organico,Nequi,Completada,11,0.84
+ORD-00182,2025-11-24,C-0005,Organico,PSE,Completada,10,2.84
+ORD-00183,2025-11-14,C-0118,Meta Ads,Tarjeta,Completada,12,0.70
+ORD-00184,2025-11-10,C-0064,Paid Search,Tarjeta,Completada,6,1.28
+ORD-00185,2025-11-07,C-0020,Paid Search,Tarjeta,Completada,7,1.42
+ORD-00186,2025-11-01,C-0119,Organico,Tarjeta,Completada,7,2.58
+ORD-00187,2025-11-13,C-0073,Paid Search,Tarjeta,Completada,6,2.29
+ORD-00188,2025-11-15,C-0093,Paid Search,PSE,Completada,11,0.67
+ORD-00189,2025-11-23,C-0120,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-00190,2025-11-27,C-0121,Meta Ads,Tarjeta,Completada,7,3.80
+ORD-00191,2025-11-15,C-0114,Meta Ads,Tarjeta,Completada,8,0.73
+ORD-00192,2025-11-08,C-0122,Meta Ads,Nequi,Completada,8,1.28
+ORD-00193,2025-11-11,C-0123,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-00194,2025-11-30,C-0124,Mercado Libre,Mercado Pago,Devuelta,9,2.64
+ORD-00195,2025-11-19,C-0125,Organico,Nequi,Completada,12,2.29
+ORD-00196,2025-11-11,C-0126,Paid Search,Tarjeta,Devuelta,8,1.57
+ORD-00197,2025-11-26,C-0118,Mercado Libre,Mercado Pago,Devuelta,11,8.69
+ORD-00198,2025-11-13,C-0127,Email,PSE,Completada,12,1.33
+ORD-00199,2025-11-01,C-0082,Organico,Tarjeta,Completada,10,0.58
+ORD-00200,2025-11-20,C-0076,Meta Ads,Contraentrega,Completada,6,1.71
+ORD-00201,2025-11-15,C-0128,Organico,Tarjeta,Completada,10,2.81
+ORD-00202,2025-11-03,C-0129,Meta Ads,Nequi,Devuelta,10,0.84
+ORD-00203,2025-11-27,C-0130,Paid Search,PSE,Completada,12,2.29
+ORD-00204,2025-11-25,C-0131,Meta Ads,Tarjeta,Completada,8,2.15
+ORD-00205,2025-11-02,C-0121,Paid Search,Tarjeta,Completada,11,1.68
+ORD-00206,2025-11-11,C-0101,Meta Ads,Tarjeta,Completada,8,4.35
+ORD-00207,2025-11-22,C-0071,Organico,Tarjeta,Completada,9,2.29
+ORD-00208,2025-11-01,C-0132,Mercado Libre,Mercado Pago,Completada,6,16.28
+ORD-00209,2025-11-20,C-0133,Organico,Nequi,Completada,6,1.39
+ORD-00210,2025-11-23,C-0095,Organico,Tarjeta,Devuelta,11,2.09
+ORD-00211,2025-11-26,C-0024,Paid Search,Tarjeta,Completada,11,0.84
+ORD-00212,2025-11-30,C-0089,Paid Search,Nequi,Completada,10,2.35
+ORD-00213,2025-11-20,C-0134,Meta Ads,PSE,Completada,11,2.38
+ORD-00214,2025-11-30,C-0135,Mercado Libre,Mercado Pago,Completada,9,2.86
+ORD-00215,2025-11-11,C-0136,Paid Search,Tarjeta,Completada,9,5.16
+ORD-00216,2025-11-27,C-0010,Paid Search,Tarjeta,Completada,12,2.29
+ORD-00217,2025-11-27,C-0092,Meta Ads,PSE,Completada,10,2.29
+ORD-00218,2025-11-23,C-0137,Organico,Tarjeta,Completada,10,1.33
+ORD-00219,2025-11-08,C-0138,Paid Search,PSE,Completada,10,4.32
+ORD-00220,2025-11-13,C-0001,Meta Ads,Tarjeta,Completada,8,1.25
+ORD-00221,2025-11-23,C-0139,Organico,Tarjeta,Completada,9,1.42
+ORD-00222,2025-11-08,C-0140,Organico,Nequi,Completada,11,3.13
+ORD-00223,2025-11-30,C-0141,Mercado Libre,Mercado Pago,Completada,7,4.73
+ORD-00224,2025-11-05,C-0142,Meta Ads,Tarjeta,Devuelta,9,1.97
+ORD-00225,2025-11-06,C-0143,Mercado Libre,Mercado Pago,Completada,8,5.06
+ORD-00226,2025-11-08,C-0144,Meta Ads,PSE,Completada,12,1.42
+ORD-00227,2025-11-22,C-0107,Paid Search,Nequi,Completada,11,1.42
+ORD-00228,2025-11-04,C-0145,Meta Ads,Tarjeta,Completada,6,1.22
+ORD-00229,2025-11-01,C-0146,Paid Search,Tarjeta,Completada,9,2.26
+ORD-00230,2025-11-23,C-0147,Organico,Nequi,Completada,6,2.58
+ORD-00231,2025-11-06,C-0148,Mercado Libre,Mercado Pago,Completada,7,2.75
+ORD-00232,2025-11-29,C-0149,Meta Ads,Tarjeta,Completada,8,2.58
+ORD-00233,2025-11-04,C-0081,Meta Ads,Tarjeta,Completada,7,1.42
+ORD-00234,2025-11-11,C-0059,Paid Search,Tarjeta,Completada,12,2.84
+ORD-00235,2025-11-18,C-0150,Meta Ads,Tarjeta,Completada,7,0.75
+ORD-00236,2025-11-25,C-0151,Organico,Tarjeta,Completada,9,1.42
+ORD-00237,2025-11-17,C-0152,Meta Ads,Tarjeta,Completada,9,1.71
+ORD-00238,2025-11-03,C-0126,Email,Tarjeta,Devuelta,11,2.58
+ORD-00239,2025-11-28,C-0153,Paid Search,Nequi,Completada,11,3.42
+ORD-00240,2025-11-13,C-0132,Mercado Libre,Mercado Pago,Completada,9,8.69
+ORD-00241,2025-11-18,C-0154,Paid Search,Tarjeta,Completada,11,2.32
+ORD-00242,2025-11-07,C-0155,Meta Ads,Nequi,Completada,11,0.84
+ORD-00243,2025-11-22,C-0156,Mercado Libre,Mercado Pago,Devuelta,6,5.39
+ORD-00244,2025-11-22,C-0157,Organico,Tarjeta,Completada,8,2.29
+ORD-00245,2025-11-24,C-0158,Organico,Nequi,Completada,10,1.42
+ORD-00246,2025-11-05,C-0159,Meta Ads,Tarjeta,Completada,10,2.29
+ORD-00247,2025-11-05,C-0028,Meta Ads,PSE,Completada,7,2.58
+ORD-00248,2025-11-23,C-0160,Organico,Tarjeta,Completada,8,2.29
+ORD-00249,2025-11-28,C-0161,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-00250,2025-11-10,C-0162,Mercado Libre,Mercado Pago,Completada,10,5.06
+ORD-00251,2025-11-02,C-0163,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-00252,2025-11-05,C-0164,Mercado Libre,Mercado Pago,Devuelta,10,2.31
+ORD-00253,2025-11-12,C-0165,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-00254,2025-11-30,C-0166,Email,PSE,Completada,10,2.35
+ORD-00255,2025-11-07,C-0167,Organico,PSE,Completada,12,0.70
+ORD-00256,2025-11-08,C-0168,Organico,Tarjeta,Completada,12,5.16
+ORD-00257,2025-11-22,C-0169,Paid Search,Tarjeta,Completada,6,1.48
+ORD-00258,2025-11-28,C-0170,Organico,PSE,Completada,8,1.42
+ORD-00259,2025-11-13,C-0026,Mercado Libre,Mercado Pago,Completada,11,3.19
+ORD-00260,2025-11-10,C-0171,Meta Ads,Tarjeta,Completada,11,0.78
+ORD-00261,2025-11-27,C-0172,Organico,Tarjeta,Completada,10,2.58
+ORD-00262,2025-11-28,C-0173,Paid Search,Tarjeta,Devuelta,8,1.68
+ORD-00263,2025-11-27,C-0174,Paid Search,Nequi,Completada,7,2.18
+ORD-00264,2025-11-27,C-0175,Meta Ads,Nequi,Completada,12,2.58
+ORD-00265,2025-11-25,C-0015,Meta Ads,Nequi,Devuelta,9,1.71
+ORD-00266,2025-11-15,C-0109,Paid Search,PSE,Completada,9,1.39
+ORD-00267,2025-11-13,C-0176,Meta Ads,PSE,Devuelta,11,1.16
+ORD-00268,2025-11-23,C-0113,Meta Ads,Tarjeta,Completada,12,1.45
+ORD-00269,2025-11-17,C-0177,Organico,Tarjeta,Completada,7,3.42
+ORD-00270,2025-11-21,C-0006,Paid Search,Tarjeta,Completada,6,1.48
+ORD-00271,2025-11-05,C-0178,Meta Ads,PSE,Completada,11,4.47
+ORD-00272,2025-11-06,C-0179,Meta Ads,Tarjeta,Completada,12,2.58
+ORD-00273,2025-11-03,C-0180,Paid Search,Tarjeta,Completada,12,0.78
+ORD-00274,2025-11-18,C-0181,Organico,Tarjeta,Completada,6,2.61
+ORD-00275,2025-11-05,C-0090,Email,Tarjeta,Completada,10,2.20
+ORD-00276,2025-11-13,C-0182,Organico,Tarjeta,Completada,10,0.84
+ORD-00277,2025-11-29,C-0183,Meta Ads,PSE,Completada,6,0.67
+ORD-00278,2025-11-16,C-0184,Email,Tarjeta,Completada,9,1.71
+ORD-00279,2025-11-05,C-0005,Mercado Libre,Mercado Pago,Completada,11,2.64
+ORD-00280,2025-11-30,C-0185,Meta Ads,Contraentrega,Completada,6,0.64
+ORD-00281,2025-11-10,C-0186,Meta Ads,Nequi,Completada,7,0.84
+ORD-00282,2025-11-12,C-0097,Paid Search,PSE,Completada,10,1.71
+ORD-00283,2025-11-28,C-0115,Email,Tarjeta,Completada,8,0.70
+ORD-00284,2025-11-27,C-0187,Email,Contraentrega,Completada,6,3.42
+ORD-00285,2025-11-25,C-0188,Organico,Contraentrega,Devuelta,10,1.31
+ORD-00286,2025-11-27,C-0170,Meta Ads,Tarjeta,Completada,12,2.32
+ORD-00287,2025-11-08,C-0189,Meta Ads,Tarjeta,Completada,10,0.70
+ORD-00288,2025-11-27,C-0103,Organico,Tarjeta,Completada,8,2.58
+ORD-00289,2025-11-29,C-0008,Paid Search,Tarjeta,Completada,12,2.58
+ORD-00290,2025-11-14,C-0183,Organico,Tarjeta,Completada,7,2.03
+ORD-00291,2025-11-02,C-0190,Mercado Libre,Mercado Pago,Devuelta,10,6.05
+ORD-00292,2025-11-08,C-0191,Paid Search,Tarjeta,Completada,7,1.25
+ORD-00293,2025-11-13,C-0192,Meta Ads,Tarjeta,Devuelta,6,1.25
+ORD-00294,2025-11-18,C-0193,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-00295,2025-11-25,C-0194,Organico,Nequi,Completada,10,0.84
+ORD-00296,2025-11-02,C-0195,Organico,PSE,Completada,8,2.29
+ORD-00297,2025-11-01,C-0021,Paid Search,Tarjeta,Devuelta,8,4.58
+ORD-00298,2025-11-23,C-0196,Email,PSE,Completada,8,0.75
+ORD-00299,2025-11-30,C-0197,Paid Search,Tarjeta,Completada,7,0.73
+ORD-00300,2025-11-19,C-0144,Organico,Contraentrega,Completada,7,1.39
+ORD-00301,2025-11-07,C-0198,Organico,Nequi,Devuelta,8,1.22
+ORD-00302,2025-11-21,C-0199,Meta Ads,Tarjeta,Devuelta,9,3.07
+ORD-00303,2025-11-19,C-0200,Meta Ads,Tarjeta,Completada,11,0.73
+ORD-00304,2025-11-30,C-0173,Email,Tarjeta,Devuelta,12,1.28
+ORD-00305,2025-11-11,C-0201,Paid Search,PSE,Completada,10,1.16
+ORD-00306,2025-11-03,C-0043,Paid Search,Tarjeta,Completada,8,4.21
+ORD-00307,2025-11-23,C-0097,Paid Search,Nequi,Completada,8,1.54
+ORD-00308,2025-11-08,C-0202,Mercado Libre,Mercado Pago,Completada,11,6.49
+ORD-00309,2025-11-16,C-0203,Paid Search,Nequi,Completada,7,2.12
+ORD-00310,2025-11-13,C-0204,Meta Ads,PSE,Completada,7,1.97
+ORD-00311,2025-11-03,C-0205,Email,Tarjeta,Devuelta,11,4.35
+ORD-00312,2025-11-10,C-0206,Organico,Nequi,Completada,6,2.29
+ORD-00313,2025-11-27,C-0028,Paid Search,Nequi,Completada,11,2.29
+ORD-00314,2025-11-30,C-0189,Paid Search,PSE,Completada,6,0.73
+ORD-00315,2025-11-08,C-0207,Paid Search,Nequi,Devuelta,6,0.78
+ORD-00316,2025-11-04,C-0208,Meta Ads,Contraentrega,Devuelta,10,1.71
+ORD-00317,2025-11-05,C-0051,Mercado Libre,Mercado Pago,Completada,7,2.42
+ORD-00318,2025-11-03,C-0136,Mercado Libre,Mercado Pago,Completada,8,7.59
+ORD-00319,2025-11-27,C-0031,Organico,Nequi,Devuelta,12,2.09
+ORD-00320,2025-11-19,C-0209,Mercado Libre,Mercado Pago,Completada,12,2.20
+ORD-00321,2025-11-15,C-0039,Paid Search,Nequi,Completada,9,5.16
+ORD-00322,2025-11-15,C-0210,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-00323,2025-11-20,C-0211,Meta Ads,PSE,Completada,12,2.84
+ORD-00324,2025-11-28,C-0212,Paid Search,Contraentrega,Devuelta,10,0.84
+ORD-00325,2025-11-12,C-0191,Paid Search,Nequi,Completada,12,1.68
+ORD-00326,2025-11-24,C-0213,Meta Ads,Tarjeta,Completada,8,1.28
+ORD-00327,2025-11-12,C-0139,Email,PSE,Completada,10,0.84
+ORD-00328,2025-11-12,C-0214,Meta Ads,PSE,Devuelta,6,1.71
+ORD-00329,2025-11-30,C-0215,Mercado Libre,Mercado Pago,Devuelta,7,2.31
+ORD-00330,2025-11-27,C-0216,Organico,Nequi,Completada,7,2.15
+ORD-00331,2025-11-14,C-0217,Paid Search,Nequi,Completada,7,0.61
+ORD-00332,2025-11-29,C-0140,Mercado Libre,Mercado Pago,Completada,6,8.25
+ORD-00333,2025-11-04,C-0218,Meta Ads,PSE,Completada,12,2.44
+ORD-00334,2025-11-05,C-0219,Meta Ads,Tarjeta,Devuelta,9,2.29
+ORD-00335,2025-11-06,C-0157,Email,Tarjeta,Completada,9,2.44
+ORD-00336,2025-11-21,C-0220,Meta Ads,Tarjeta,Completada,11,1.19
+ORD-00337,2025-11-20,C-0221,Organico,Tarjeta,Completada,6,2.20
+ORD-00338,2025-11-07,C-0222,Mercado Libre,Mercado Pago,Completada,6,7.37
+ORD-00339,2025-11-15,C-0169,Meta Ads,Tarjeta,Completada,6,1.91
+ORD-00340,2025-11-13,C-0105,Meta Ads,Tarjeta,Completada,9,2.29
+ORD-00341,2025-11-19,C-0223,Meta Ads,Tarjeta,Completada,7,2.58
+ORD-00342,2025-11-12,C-0224,Meta Ads,Tarjeta,Completada,7,1.16
+ORD-00343,2025-11-19,C-0225,Meta Ads,Tarjeta,Completada,7,2.18
+ORD-00344,2025-11-09,C-0226,Mercado Libre,Mercado Pago,Completada,7,10.78
+ORD-00345,2025-11-05,C-0190,Organico,Tarjeta,Completada,12,1.68
+ORD-00346,2025-11-28,C-0227,Meta Ads,Tarjeta,Completada,12,2.12
+ORD-00347,2025-11-09,C-0023,Mercado Libre,Mercado Pago,Completada,8,9.79
+ORD-00348,2025-11-02,C-0211,Paid Search,Nequi,Completada,6,2.29
+ORD-00349,2025-11-21,C-0228,Paid Search,Tarjeta,Completada,11,2.20
+ORD-00350,2025-11-13,C-0229,Paid Search,Tarjeta,Completada,11,1.42
+ORD-00351,2025-11-16,C-0230,Paid Search,Nequi,Completada,10,2.84
+ORD-00352,2025-11-05,C-0231,Mercado Libre,Mercado Pago,Completada,10,5.39
+ORD-00353,2025-11-18,C-0232,Meta Ads,Tarjeta,Completada,8,2.12
+ORD-00354,2025-11-30,C-0233,Mercado Libre,Mercado Pago,Devuelta,10,8.69
+ORD-00355,2025-11-02,C-0234,Meta Ads,Tarjeta,Completada,12,0.61
+ORD-00356,2025-11-07,C-0235,Organico,Tarjeta,Completada,12,1.68
+ORD-00357,2025-11-22,C-0236,Email,PSE,Completada,9,2.15
+ORD-00358,2025-11-10,C-0237,Meta Ads,PSE,Completada,6,0.70
+ORD-00359,2025-11-12,C-0185,Meta Ads,Tarjeta,Completada,7,5.16
+ORD-00360,2025-11-10,C-0238,Paid Search,Tarjeta,Completada,9,1.25
+ORD-00361,2025-11-04,C-0239,Meta Ads,Tarjeta,Completada,12,0.73
+ORD-00362,2025-11-03,C-0164,Organico,Contraentrega,Completada,10,1.71
+ORD-00363,2025-11-12,C-0240,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-00364,2025-11-22,C-0041,Paid Search,PSE,Devuelta,9,0.70
+ORD-00365,2025-11-25,C-0241,Mercado Libre,Mercado Pago,Devuelta,9,5.39
+ORD-00366,2025-11-27,C-0242,Organico,Tarjeta,Completada,12,2.41
+ORD-00367,2025-11-08,C-0206,Paid Search,Tarjeta,Completada,12,1.28
+ORD-00368,2025-11-30,C-0216,Paid Search,Tarjeta,Completada,7,1.39
+ORD-00369,2025-11-20,C-0243,Mercado Libre,Mercado Pago,Completada,12,5.61
+ORD-00370,2025-11-14,C-0244,Organico,Tarjeta,Completada,10,1.42
+ORD-00371,2025-11-23,C-0199,Mercado Libre,Mercado Pago,Completada,9,5.06
+ORD-00372,2025-11-10,C-0172,Email,Contraentrega,Completada,8,2.58
+ORD-00373,2025-11-25,C-0245,Mercado Libre,Mercado Pago,Devuelta,11,2.97
+ORD-00374,2025-11-11,C-0246,Mercado Libre,Mercado Pago,Devuelta,9,3.08
+ORD-00375,2025-11-13,C-0184,Paid Search,Nequi,Completada,9,2.99
+ORD-00376,2025-11-14,C-0112,Paid Search,Tarjeta,Devuelta,12,1.36
+ORD-00377,2025-11-23,C-0049,Paid Search,Nequi,Devuelta,12,4.58
+ORD-00378,2025-11-20,C-0247,Organico,Tarjeta,Completada,8,2.64
+ORD-00379,2025-11-16,C-0248,Mercado Libre,Mercado Pago,Devuelta,10,12.98
+ORD-00380,2025-11-30,C-0176,Organico,Nequi,Completada,6,2.58
+ORD-00381,2025-11-11,C-0200,Mercado Libre,Mercado Pago,Devuelta,8,2.97
+ORD-00382,2025-11-11,C-0249,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-00383,2025-11-23,C-0250,Paid Search,Tarjeta,Completada,6,2.15
+ORD-00384,2025-11-16,C-0251,Mercado Libre,Mercado Pago,Completada,9,8.14
+ORD-00385,2025-11-13,C-0252,Mercado Libre,Mercado Pago,Completada,8,8.25
+ORD-00386,2025-11-05,C-0253,Mercado Libre,Mercado Pago,Devuelta,8,3.19
+ORD-00387,2025-11-15,C-0031,Organico,Tarjeta,Completada,7,1.71
+ORD-00388,2025-11-22,C-0254,Paid Search,PSE,Completada,11,0.67
+ORD-00389,2025-11-16,C-0255,Meta Ads,Tarjeta,Completada,8,1.91
+ORD-00390,2025-11-27,C-0039,Paid Search,Tarjeta,Completada,8,2.29
+ORD-00391,2025-11-28,C-0256,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-00392,2025-11-12,C-0257,Meta Ads,PSE,Completada,7,0.70
+ORD-00393,2025-11-24,C-0258,Meta Ads,Tarjeta,Completada,6,1.71
+ORD-00394,2025-11-25,C-0259,Organico,Tarjeta,Devuelta,9,1.71
+ORD-00395,2025-11-25,C-0224,Paid Search,Tarjeta,Completada,6,0.67
+ORD-00396,2025-11-29,C-0260,Meta Ads,Tarjeta,Completada,6,1.91
+ORD-00397,2025-11-09,C-0261,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-00398,2025-11-11,C-0262,Organico,Tarjeta,Completada,10,1.39
+ORD-00399,2025-11-13,C-0263,Paid Search,Tarjeta,Completada,8,1.71
+ORD-00400,2025-11-12,C-0020,Paid Search,Tarjeta,Completada,10,1.54
+ORD-00401,2025-11-07,C-0264,Meta Ads,PSE,Completada,9,0.78
+ORD-00402,2025-11-07,C-0265,Organico,Tarjeta,Completada,9,1.31
+ORD-00403,2025-11-01,C-0266,Paid Search,PSE,Completada,8,1.42
+ORD-00404,2025-11-02,C-0072,Paid Search,PSE,Completada,7,1.71
+ORD-00405,2025-11-26,C-0039,Paid Search,Tarjeta,Completada,9,0.78
+ORD-00406,2025-11-07,C-0267,Email,Tarjeta,Completada,12,1.42
+ORD-00407,2025-11-30,C-0002,Mercado Libre,Mercado Pago,Completada,11,6.49
+ORD-00408,2025-11-27,C-0268,Organico,Nequi,Completada,8,1.42
+ORD-00409,2025-11-03,C-0025,Paid Search,Tarjeta,Completada,6,2.84
+ORD-00410,2025-11-25,C-0269,Mercado Libre,Mercado Pago,Completada,10,19.58
+ORD-00411,2025-11-17,C-0270,Organico,PSE,Completada,10,1.42
+ORD-00412,2025-11-18,C-0253,Paid Search,Tarjeta,Devuelta,7,0.73
+ORD-00413,2025-11-12,C-0271,Organico,Tarjeta,Completada,6,2.18
+ORD-00414,2025-11-02,C-0272,Paid Search,PSE,Completada,9,1.42
+ORD-00415,2025-11-12,C-0273,Meta Ads,Contraentrega,Completada,9,1.42
+ORD-00416,2025-11-18,C-0274,Meta Ads,Tarjeta,Devuelta,7,4.81
+ORD-00417,2025-11-25,C-0275,Mercado Libre,Mercado Pago,Completada,11,2.64
+ORD-00418,2025-11-01,C-0276,Paid Search,Tarjeta,Completada,6,0.84
+ORD-00419,2025-11-28,C-0277,Organico,PSE,Completada,7,1.62
+ORD-00420,2025-11-04,C-0278,Organico,PSE,Completada,11,1.39
+ORD-00421,2025-11-17,C-0279,Organico,Tarjeta,Devuelta,12,1.57
+ORD-00422,2025-11-12,C-0280,Paid Search,PSE,Completada,6,1.71
+ORD-00423,2025-11-14,C-0128,Email,Tarjeta,Devuelta,10,0.84
+ORD-00424,2025-11-25,C-0281,Email,Nequi,Completada,11,1.42
+ORD-00425,2025-11-01,C-0282,Meta Ads,PSE,Completada,9,4.23
+ORD-00426,2025-11-25,C-0283,Organico,PSE,Completada,9,1.42
+ORD-00427,2025-11-28,C-0096,Meta Ads,Tarjeta,Completada,9,4.84
+ORD-00428,2025-11-24,C-0278,Paid Search,Tarjeta,Completada,11,0.73
+ORD-00429,2025-11-05,C-0262,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-00430,2025-11-29,C-0284,Organico,Tarjeta,Completada,9,0.67
+ORD-00431,2025-11-27,C-0104,Mercado Libre,Mercado Pago,Completada,12,8.69
+ORD-00432,2025-11-03,C-0266,Mercado Libre,Mercado Pago,Completada,10,8.91
+ORD-00433,2025-11-01,C-0285,Organico,Tarjeta,Completada,12,0.70
+ORD-00434,2025-11-17,C-0286,Meta Ads,Tarjeta,Completada,10,2.15
+ORD-00435,2025-11-25,C-0287,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-00436,2025-11-02,C-0288,Meta Ads,Tarjeta,Completada,6,1.71
+ORD-00437,2025-11-14,C-0283,Paid Search,PSE,Completada,11,1.42
+ORD-00438,2025-12-05,C-0289,Mercado Libre,Mercado Pago,Completada,12,3.19
+ORD-00439,2025-12-17,C-0218,Mercado Libre,Mercado Pago,Completada,7,7.26
+ORD-00440,2025-12-21,C-0046,Organico,Tarjeta,Completada,11,0.84
+ORD-00441,2025-12-20,C-0290,Organico,PSE,Completada,11,1.71
+ORD-00442,2025-12-08,C-0043,Mercado Libre,Mercado Pago,Devuelta,8,8.69
+ORD-00443,2025-12-12,C-0291,Meta Ads,Tarjeta,Devuelta,6,1.28
+ORD-00444,2025-12-09,C-0292,Meta Ads,Tarjeta,Completada,6,2.20
+ORD-00445,2025-12-13,C-0293,Paid Search,Tarjeta,Devuelta,8,0.84
+ORD-00446,2025-12-05,C-0294,Meta Ads,Tarjeta,Completada,8,1.42
+ORD-00447,2025-12-15,C-0207,Paid Search,Tarjeta,Completada,8,1.71
+ORD-00448,2025-12-20,C-0295,Meta Ads,Tarjeta,Completada,9,1.71
+ORD-00449,2025-12-16,C-0296,Organico,Tarjeta,Completada,12,4.58
+ORD-00450,2025-12-13,C-0128,Meta Ads,Tarjeta,Completada,11,2.32
+ORD-00451,2025-12-30,C-0297,Mercado Libre,Mercado Pago,Completada,7,8.69
+ORD-00452,2025-12-26,C-0298,Meta Ads,Contraentrega,Completada,6,1.28
+ORD-00453,2025-12-08,C-0299,Paid Search,Tarjeta,Completada,12,2.58
+ORD-00454,2025-12-13,C-0096,Meta Ads,Nequi,Completada,6,1.42
+ORD-00455,2025-12-02,C-0047,Mercado Libre,Mercado Pago,Completada,9,8.58
+ORD-00456,2025-12-10,C-0300,Organico,PSE,Devuelta,12,0.70
+ORD-00457,2025-12-02,C-0301,Paid Search,Contraentrega,Completada,12,2.29
+ORD-00458,2025-12-05,C-0302,Email,Tarjeta,Completada,12,0.75
+ORD-00459,2025-12-30,C-0045,Paid Search,Tarjeta,Completada,12,2.23
+ORD-00460,2025-12-23,C-0303,Mercado Libre,Mercado Pago,Completada,8,2.75
+ORD-00461,2025-12-15,C-0304,Meta Ads,Contraentrega,Completada,9,2.18
+ORD-00462,2025-12-09,C-0175,Organico,Nequi,Completada,12,1.71
+ORD-00463,2025-12-28,C-0186,Mercado Libre,Mercado Pago,Completada,9,2.86
+ORD-00464,2025-12-07,C-0305,Organico,Contraentrega,Completada,9,4.21
+ORD-00465,2025-12-13,C-0227,Paid Search,Tarjeta,Completada,8,5.16
+ORD-00466,2025-12-04,C-0306,Meta Ads,PSE,Completada,9,1.22
+ORD-00467,2025-12-12,C-0307,Meta Ads,Tarjeta,Completada,8,1.33
+ORD-00468,2025-12-13,C-0308,Meta Ads,Tarjeta,Devuelta,9,0.84
+ORD-00469,2025-12-18,C-0309,Meta Ads,Nequi,Completada,9,1.42
+ORD-00470,2025-12-30,C-0310,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-00471,2025-12-21,C-0298,Meta Ads,Nequi,Completada,6,1.71
+ORD-00472,2025-12-16,C-0260,Email,PSE,Completada,8,0.84
+ORD-00473,2025-12-21,C-0311,Organico,Tarjeta,Completada,9,0.61
+ORD-00474,2025-12-25,C-0312,Email,Contraentrega,Completada,8,1.91
+ORD-00475,2025-12-10,C-0313,Meta Ads,Tarjeta,Completada,12,0.67
+ORD-00476,2025-12-23,C-0314,Meta Ads,Tarjeta,Completada,10,2.29
+ORD-00477,2025-12-09,C-0315,Organico,Contraentrega,Devuelta,7,2.29
+ORD-00478,2025-12-24,C-0316,Meta Ads,Nequi,Completada,11,2.84
+ORD-00479,2025-12-24,C-0317,Paid Search,Tarjeta,Completada,7,0.70
+ORD-00480,2025-12-02,C-0318,Meta Ads,PSE,Completada,12,1.94
+ORD-00481,2025-12-26,C-0319,Organico,Tarjeta,Completada,11,2.58
+ORD-00482,2025-12-17,C-0289,Email,PSE,Completada,10,2.03
+ORD-00483,2025-12-03,C-0320,Paid Search,PSE,Devuelta,11,0.61
+ORD-00484,2025-12-15,C-0321,Organico,Nequi,Completada,7,1.71
+ORD-00485,2025-12-07,C-0322,Paid Search,Contraentrega,Completada,11,0.84
+ORD-00486,2025-12-06,C-0323,Paid Search,PSE,Completada,9,2.58
+ORD-00487,2025-12-09,C-0111,Meta Ads,Tarjeta,Devuelta,11,0.67
+ORD-00488,2025-12-19,C-0233,Mercado Libre,Mercado Pago,Completada,11,4.95
+ORD-00489,2025-12-17,C-0324,Email,PSE,Completada,11,1.39
+ORD-00490,2025-12-13,C-0325,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-00491,2025-12-22,C-0326,Paid Search,PSE,Completada,7,1.68
+ORD-00492,2025-12-24,C-0327,Mercado Libre,Mercado Pago,Completada,11,5.17
+ORD-00493,2025-12-08,C-0328,Email,Tarjeta,Completada,6,0.84
+ORD-00494,2025-12-10,C-0329,Paid Search,PSE,Completada,12,1.36
+ORD-00495,2025-12-31,C-0330,Meta Ads,Tarjeta,Completada,9,2.81
+ORD-00496,2025-12-11,C-0331,Meta Ads,PSE,Completada,12,1.36
+ORD-00497,2025-12-07,C-0008,Paid Search,Tarjeta,Completada,10,0.84
+ORD-00498,2025-12-09,C-0332,Meta Ads,Nequi,Completada,12,2.03
+ORD-00499,2025-12-10,C-0284,Paid Search,Tarjeta,Devuelta,7,2.70
+ORD-00500,2025-12-14,C-0333,Meta Ads,Tarjeta,Completada,12,1.71
+ORD-00501,2025-12-20,C-0112,Meta Ads,Tarjeta,Completada,9,1.86
+ORD-00502,2025-12-29,C-0333,Organico,Tarjeta,Completada,11,4.03
+ORD-00503,2025-12-29,C-0334,Mercado Libre,Mercado Pago,Completada,9,12.98
+ORD-00504,2025-12-21,C-0335,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-00505,2025-12-31,C-0336,Organico,Tarjeta,Completada,10,1.71
+ORD-00506,2025-12-17,C-0283,Paid Search,Tarjeta,Completada,7,2.58
+ORD-00507,2025-12-09,C-0337,Email,Tarjeta,Completada,9,2.58
+ORD-00508,2025-12-30,C-0338,Paid Search,Tarjeta,Completada,11,1.42
+ORD-00509,2025-12-07,C-0339,Email,Tarjeta,Devuelta,8,2.29
+ORD-00510,2025-12-14,C-0017,Paid Search,Tarjeta,Completada,9,1.39
+ORD-00511,2025-12-16,C-0340,Mercado Libre,Mercado Pago,Devuelta,9,5.50
+ORD-00512,2025-12-29,C-0341,Organico,Tarjeta,Completada,7,1.42
+ORD-00513,2025-12-07,C-0342,Mercado Libre,Mercado Pago,Devuelta,12,3.19
+ORD-00514,2025-12-18,C-0343,Paid Search,Tarjeta,Completada,9,0.84
+ORD-00515,2025-12-16,C-0021,Mercado Libre,Mercado Pago,Completada,11,5.83
+ORD-00516,2025-12-22,C-0323,Paid Search,Nequi,Completada,9,1.91
+ORD-00517,2025-12-07,C-0344,Organico,Tarjeta,Completada,11,1.68
+ORD-00518,2025-12-18,C-0345,Meta Ads,PSE,Devuelta,8,1.42
+ORD-00519,2025-12-11,C-0346,Mercado Libre,Mercado Pago,Completada,7,4.73
+ORD-00520,2025-12-27,C-0239,Organico,Nequi,Completada,6,5.16
+ORD-00521,2025-12-16,C-0305,Email,PSE,Completada,6,2.58
+ORD-00522,2025-12-16,C-0213,Paid Search,PSE,Devuelta,11,0.78
+ORD-00523,2025-12-24,C-0347,Meta Ads,PSE,Devuelta,9,0.78
+ORD-00524,2025-12-30,C-0290,Mercado Libre,Mercado Pago,Completada,12,9.35
+ORD-00525,2025-12-01,C-0044,Meta Ads,Tarjeta,Completada,6,1.42
+ORD-00526,2025-12-29,C-0348,Mercado Libre,Mercado Pago,Devuelta,9,3.19
+ORD-00527,2025-12-05,C-0241,Organico,Tarjeta,Completada,8,3.92
+ORD-00528,2025-12-13,C-0349,Meta Ads,PSE,Completada,7,2.41
+ORD-00529,2025-12-27,C-0137,Organico,Contraentrega,Completada,12,2.55
+ORD-00530,2025-12-20,C-0350,Organico,Tarjeta,Completada,10,1.71
+ORD-00531,2025-12-01,C-0351,Organico,Nequi,Devuelta,11,2.84
+ORD-00532,2025-12-29,C-0325,Paid Search,Nequi,Completada,12,1.42
+ORD-00533,2025-12-09,C-0352,Organico,PSE,Completada,6,1.42
+ORD-00534,2025-12-01,C-0077,Paid Search,Tarjeta,Devuelta,8,2.29
+ORD-00535,2025-12-17,C-0170,Paid Search,Tarjeta,Completada,9,2.29
+ORD-00536,2025-12-05,C-0209,Organico,Tarjeta,Devuelta,9,1.60
+ORD-00537,2025-12-06,C-0353,Mercado Libre,Mercado Pago,Devuelta,7,9.35
+ORD-00538,2025-12-19,C-0354,Paid Search,Tarjeta,Completada,10,2.44
+ORD-00539,2025-12-29,C-0286,Paid Search,Contraentrega,Completada,8,1.42
+ORD-00540,2025-12-14,C-0355,Email,Contraentrega,Completada,9,1.39
+ORD-00541,2025-12-30,C-0314,Mercado Libre,Mercado Pago,Completada,9,10.78
+ORD-00542,2025-12-21,C-0356,Meta Ads,Tarjeta,Devuelta,8,0.84
+ORD-00543,2025-12-30,C-0322,Organico,Tarjeta,Completada,9,2.70
+ORD-00544,2025-12-31,C-0357,Meta Ads,Tarjeta,Completada,12,0.75
+ORD-00545,2025-12-21,C-0358,Organico,Tarjeta,Completada,11,1.16
+ORD-00546,2025-12-22,C-0359,Mercado Libre,Mercado Pago,Completada,11,2.97
+ORD-00547,2025-12-30,C-0360,Meta Ads,Nequi,Completada,9,2.29
+ORD-00548,2025-12-11,C-0069,Email,Tarjeta,Completada,6,1.86
+ORD-00549,2025-12-21,C-0361,Organico,Tarjeta,Completada,8,0.75
+ORD-00550,2025-12-11,C-0362,Mercado Libre,Mercado Pago,Devuelta,11,9.24
+ORD-00551,2025-12-31,C-0363,Meta Ads,Tarjeta,Completada,12,2.84
+ORD-00552,2025-12-24,C-0364,Meta Ads,PSE,Completada,6,2.41
+ORD-00553,2025-12-03,C-0365,Paid Search,Tarjeta,Completada,6,1.57
+ORD-00554,2025-12-19,C-0366,Organico,Tarjeta,Completada,9,2.29
+ORD-00555,2025-12-21,C-0292,Organico,PSE,Completada,6,2.32
+ORD-00556,2025-12-09,C-0367,Organico,Tarjeta,Devuelta,11,0.70
+ORD-00557,2025-12-16,C-0294,Meta Ads,Contraentrega,Devuelta,6,0.78
+ORD-00558,2025-12-24,C-0368,Email,Tarjeta,Devuelta,10,0.70
+ORD-00559,2025-12-18,C-0189,Organico,Tarjeta,Completada,11,2.29
+ORD-00560,2025-12-24,C-0369,Paid Search,Nequi,Completada,7,2.29
+ORD-00561,2025-12-26,C-0370,Mercado Libre,Mercado Pago,Completada,10,9.79
+ORD-00562,2025-12-18,C-0371,Email,Tarjeta,Completada,6,2.29
+ORD-00563,2025-12-24,C-0160,Meta Ads,Tarjeta,Completada,8,1.45
+ORD-00564,2025-12-11,C-0372,Mercado Libre,Mercado Pago,Completada,7,2.64
+ORD-00565,2025-12-15,C-0373,Meta Ads,Tarjeta,Completada,9,0.70
+ORD-00566,2025-12-24,C-0374,Mercado Libre,Mercado Pago,Completada,10,8.69
+ORD-00567,2025-12-23,C-0375,Email,Tarjeta,Completada,7,1.71
+ORD-00568,2025-12-07,C-0257,Organico,Contraentrega,Completada,10,1.36
+ORD-00569,2025-12-15,C-0302,Paid Search,Tarjeta,Devuelta,12,2.58
+ORD-00570,2025-12-31,C-0054,Email,Tarjeta,Completada,8,1.42
+ORD-00571,2025-12-11,C-0150,Organico,Nequi,Completada,6,2.84
+ORD-00572,2025-12-03,C-0304,Organico,Tarjeta,Devuelta,12,1.71
+ORD-00573,2025-12-25,C-0011,Organico,Tarjeta,Completada,10,1.42
+ORD-00574,2025-12-07,C-0376,Paid Search,Contraentrega,Completada,8,1.25
+ORD-00575,2025-12-04,C-0033,Mercado Libre,Mercado Pago,Completada,7,12.98
+ORD-00576,2025-12-11,C-0377,Mercado Libre,Mercado Pago,Completada,12,4.62
+ORD-00577,2025-12-20,C-0378,Meta Ads,Contraentrega,Completada,6,1.71
+ORD-00578,2025-12-13,C-0236,Paid Search,PSE,Completada,7,0.75
+ORD-00579,2025-12-27,C-0162,Meta Ads,Tarjeta,Completada,8,0.61
+ORD-00580,2025-12-30,C-0379,Paid Search,Tarjeta,Completada,11,2.09
+ORD-00581,2025-12-05,C-0112,Meta Ads,Tarjeta,Completada,12,1.39
+ORD-00582,2025-12-13,C-0380,Email,Nequi,Completada,11,4.67
+ORD-00583,2025-12-21,C-0381,Meta Ads,Tarjeta,Completada,8,1.68
+ORD-00584,2025-12-01,C-0041,Paid Search,Tarjeta,Devuelta,9,2.58
+ORD-00585,2025-12-28,C-0382,Meta Ads,Tarjeta,Devuelta,9,0.73
+ORD-00586,2025-12-18,C-0383,Organico,Tarjeta,Devuelta,7,3.42
+ORD-00587,2025-12-17,C-0384,Mercado Libre,Mercado Pago,Completada,7,19.58
+ORD-00588,2025-12-04,C-0027,Organico,PSE,Completada,12,1.33
+ORD-00589,2025-12-10,C-0136,Organico,Tarjeta,Devuelta,7,2.84
+ORD-00590,2025-12-22,C-0231,Mercado Libre,Mercado Pago,Completada,11,6.38
+ORD-00591,2025-12-02,C-0385,Paid Search,Tarjeta,Completada,11,3.71
+ORD-00592,2025-12-24,C-0114,Meta Ads,Contraentrega,Completada,9,0.75
+ORD-00593,2025-12-01,C-0081,Mercado Libre,Mercado Pago,Completada,12,2.75
+ORD-00594,2025-12-06,C-0386,Paid Search,Tarjeta,Completada,9,0.70
+ORD-00595,2025-12-20,C-0387,Email,Nequi,Completada,12,1.57
+ORD-00596,2025-12-14,C-0388,Organico,Nequi,Completada,10,1.42
+ORD-00597,2025-12-18,C-0140,Meta Ads,Tarjeta,Completada,8,0.70
+ORD-00598,2025-12-31,C-0315,Paid Search,Tarjeta,Completada,8,1.71
+ORD-00599,2025-12-03,C-0225,Meta Ads,Contraentrega,Completada,8,1.25
+ORD-00600,2025-12-13,C-0389,Meta Ads,Tarjeta,Completada,12,1.71
+ORD-00601,2025-12-21,C-0101,Meta Ads,PSE,Completada,10,1.31
+ORD-00602,2025-12-07,C-0234,Organico,Tarjeta,Completada,11,1.51
+ORD-00603,2025-12-29,C-0076,Organico,Nequi,Completada,7,1.68
+ORD-00604,2025-12-30,C-0390,Meta Ads,Nequi,Devuelta,8,2.58
+ORD-00605,2025-12-09,C-0121,Organico,Tarjeta,Completada,8,2.58
+ORD-00606,2025-12-10,C-0391,Meta Ads,Tarjeta,Completada,8,1.19
+ORD-00607,2025-12-06,C-0392,Meta Ads,Tarjeta,Completada,8,0.67
+ORD-00608,2025-12-13,C-0393,Mercado Libre,Mercado Pago,Devuelta,9,2.75
+ORD-00609,2025-12-27,C-0394,Email,Tarjeta,Completada,9,2.58
+ORD-00610,2025-12-16,C-0395,Paid Search,PSE,Completada,9,2.03
+ORD-00611,2025-12-12,C-0396,Meta Ads,Tarjeta,Completada,11,0.84
+ORD-00612,2025-12-12,C-0207,Paid Search,PSE,Completada,10,1.42
+ORD-00613,2025-12-17,C-0397,Organico,Contraentrega,Completada,10,1.31
+ORD-00614,2025-12-22,C-0398,Mercado Libre,Mercado Pago,Devuelta,10,5.72
+ORD-00615,2025-12-23,C-0399,Paid Search,PSE,Devuelta,6,1.16
+ORD-00616,2025-12-08,C-0400,Organico,Nequi,Completada,9,1.42
+ORD-00617,2025-12-17,C-0401,Paid Search,Tarjeta,Completada,6,0.70
+ORD-00618,2025-12-10,C-0402,Mercado Libre,Mercado Pago,Completada,11,7.59
+ORD-00619,2025-12-02,C-0403,Organico,Contraentrega,Completada,12,2.29
+ORD-00620,2025-12-28,C-0070,Meta Ads,Tarjeta,Devuelta,12,0.75
+ORD-00621,2025-12-11,C-0404,Organico,Tarjeta,Completada,6,0.61
+ORD-00622,2025-12-03,C-0405,Paid Search,Tarjeta,Completada,10,1.62
+ORD-00623,2025-12-18,C-0406,Organico,Tarjeta,Completada,9,1.25
+ORD-00624,2025-12-25,C-0407,Email,Contraentrega,Completada,7,0.70
+ORD-00625,2025-12-19,C-0408,Organico,Tarjeta,Completada,6,0.73
+ORD-00626,2025-12-02,C-0409,Organico,Nequi,Completada,7,0.67
+ORD-00627,2025-12-08,C-0410,Meta Ads,Tarjeta,Completada,7,1.91
+ORD-00628,2025-12-20,C-0411,Mercado Libre,Mercado Pago,Devuelta,7,8.80
+ORD-00629,2025-12-21,C-0179,Paid Search,Tarjeta,Completada,10,1.54
+ORD-00630,2025-12-11,C-0412,Paid Search,PSE,Completada,12,2.58
+ORD-00631,2025-12-30,C-0413,Paid Search,PSE,Completada,11,1.68
+ORD-00632,2025-12-03,C-0414,Organico,Nequi,Completada,11,2.29
+ORD-00633,2025-12-16,C-0415,Organico,Contraentrega,Completada,6,1.62
+ORD-00634,2025-12-04,C-0416,Meta Ads,Nequi,Completada,8,1.39
+ORD-00635,2025-12-29,C-0417,Meta Ads,Tarjeta,Completada,8,0.84
+ORD-00636,2025-12-15,C-0418,Paid Search,Tarjeta,Completada,7,2.29
+ORD-00637,2025-12-30,C-0419,Organico,PSE,Completada,11,0.70
+ORD-00638,2025-12-04,C-0420,Paid Search,Tarjeta,Completada,12,2.58
+ORD-00639,2025-12-30,C-0421,Meta Ads,PSE,Completada,12,0.84
+ORD-00640,2025-12-06,C-0210,Paid Search,Tarjeta,Completada,7,0.70
+ORD-00641,2025-12-29,C-0422,Meta Ads,Tarjeta,Completada,11,1.54
+ORD-00642,2025-12-21,C-0423,Meta Ads,PSE,Completada,8,2.35
+ORD-00643,2025-12-01,C-0424,Organico,Tarjeta,Completada,8,1.36
+ORD-00644,2025-12-10,C-0425,Meta Ads,Nequi,Completada,8,1.71
+ORD-00645,2025-12-10,C-0426,Paid Search,Tarjeta,Completada,10,1.71
+ORD-00646,2025-12-01,C-0427,Mercado Libre,Mercado Pago,Completada,10,2.64
+ORD-00647,2025-12-28,C-0315,Meta Ads,Tarjeta,Completada,11,2.84
+ORD-00648,2025-12-18,C-0428,Organico,Tarjeta,Completada,6,2.38
+ORD-00649,2025-12-04,C-0429,Mercado Libre,Mercado Pago,Completada,7,8.69
+ORD-00650,2025-12-09,C-0305,Mercado Libre,Mercado Pago,Devuelta,6,8.80
+ORD-00651,2025-12-04,C-0430,Paid Search,Tarjeta,Completada,10,3.77
+ORD-00652,2025-12-17,C-0431,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-00653,2025-12-05,C-0432,Meta Ads,PSE,Completada,6,4.58
+ORD-00654,2025-12-08,C-0433,Meta Ads,Tarjeta,Devuelta,8,0.61
+ORD-00655,2025-12-05,C-0293,Paid Search,PSE,Completada,11,1.28
+ORD-00656,2025-12-27,C-0084,Meta Ads,PSE,Completada,9,1.94
+ORD-00657,2025-12-12,C-0183,Email,Tarjeta,Completada,10,2.29
+ORD-00658,2025-12-07,C-0434,Meta Ads,Tarjeta,Devuelta,12,2.96
+ORD-00659,2025-12-02,C-0435,Organico,PSE,Completada,9,0.70
+ORD-00660,2025-12-07,C-0436,Organico,Tarjeta,Completada,8,1.62
+ORD-00661,2025-12-09,C-0024,Paid Search,Tarjeta,Completada,6,4.58
+ORD-00662,2025-12-06,C-0437,Organico,Tarjeta,Completada,12,1.42
+ORD-00663,2025-12-07,C-0438,Organico,Tarjeta,Devuelta,6,0.78
+ORD-00664,2025-12-03,C-0336,Paid Search,Tarjeta,Devuelta,12,4.58
+ORD-00665,2025-12-21,C-0416,Mercado Libre,Mercado Pago,Completada,6,15.73
+ORD-00666,2025-12-25,C-0439,Meta Ads,Nequi,Completada,8,2.18
+ORD-00667,2025-12-21,C-0324,Paid Search,Tarjeta,Completada,7,0.81
+ORD-00668,2025-12-17,C-0016,Mercado Libre,Mercado Pago,Completada,12,4.51
+ORD-00669,2025-12-27,C-0400,Mercado Libre,Mercado Pago,Completada,11,5.39
+ORD-00670,2025-12-12,C-0024,Mercado Libre,Mercado Pago,Completada,8,6.49
+ORD-00671,2025-12-09,C-0366,Organico,PSE,Completada,9,4.09
+ORD-00672,2025-12-27,C-0440,Paid Search,PSE,Completada,12,1.91
+ORD-00673,2025-12-17,C-0441,Mercado Libre,Mercado Pago,Completada,9,11.44
+ORD-00674,2025-12-29,C-0319,Meta Ads,Tarjeta,Completada,10,5.16
+ORD-00675,2025-12-04,C-0442,Mercado Libre,Mercado Pago,Devuelta,11,5.72
+ORD-00676,2025-12-30,C-0443,Paid Search,Tarjeta,Completada,6,3.42
+ORD-00677,2025-12-15,C-0197,Paid Search,Tarjeta,Devuelta,6,2.18
+ORD-00678,2025-12-27,C-0444,Email,Tarjeta,Completada,7,1.33
+ORD-00679,2025-12-19,C-0146,Paid Search,Nequi,Completada,6,1.42
+ORD-00680,2025-12-24,C-0371,Paid Search,Tarjeta,Completada,11,0.84
+ORD-00681,2025-12-08,C-0445,Organico,Tarjeta,Completada,12,1.22
+ORD-00682,2025-12-12,C-0289,Meta Ads,Nequi,Completada,10,2.12
+ORD-00683,2025-12-18,C-0446,Organico,Contraentrega,Completada,12,1.71
+ORD-00684,2025-12-02,C-0447,Paid Search,Nequi,Completada,7,1.31
+ORD-00685,2025-12-03,C-0156,Mercado Libre,Mercado Pago,Completada,12,2.86
+ORD-00686,2025-12-08,C-0069,Organico,PSE,Completada,6,0.64
+ORD-00687,2025-12-13,C-0246,Meta Ads,PSE,Completada,7,4.58
+ORD-00688,2025-12-26,C-0448,Mercado Libre,Mercado Pago,Completada,8,10.78
+ORD-00689,2025-12-06,C-0449,Paid Search,Nequi,Completada,12,0.84
+ORD-00690,2025-12-17,C-0177,Email,Tarjeta,Completada,9,2.29
+ORD-00691,2025-12-12,C-0450,Paid Search,Tarjeta,Completada,7,1.22
+ORD-00692,2025-12-13,C-0451,Meta Ads,Tarjeta,Completada,9,1.39
+ORD-00693,2025-12-03,C-0452,Meta Ads,Tarjeta,Devuelta,12,2.58
+ORD-00694,2025-12-14,C-0395,Organico,Tarjeta,Devuelta,9,1.25
+ORD-00695,2025-12-20,C-0113,Mercado Libre,Mercado Pago,Completada,7,2.42
+ORD-00696,2025-12-10,C-0025,Paid Search,PSE,Completada,6,1.71
+ORD-00697,2025-12-06,C-0453,Paid Search,Tarjeta,Completada,8,0.75
+ORD-00698,2025-12-21,C-0134,Meta Ads,PSE,Completada,12,5.16
+ORD-00699,2025-12-05,C-0454,Organico,Tarjeta,Completada,9,1.42
+ORD-00700,2025-12-30,C-0455,Paid Search,Tarjeta,Completada,6,5.16
+ORD-00701,2025-12-05,C-0456,Mercado Libre,Mercado Pago,Devuelta,12,8.69
+ORD-00702,2025-12-20,C-0457,Meta Ads,PSE,Devuelta,6,0.58
+ORD-00703,2025-12-15,C-0458,Paid Search,Tarjeta,Completada,10,2.29
+ORD-00704,2025-12-05,C-0459,Organico,Nequi,Completada,11,1.57
+ORD-00705,2025-12-25,C-0460,Meta Ads,Tarjeta,Devuelta,7,1.42
+ORD-00706,2025-12-30,C-0414,Paid Search,PSE,Completada,9,1.60
+ORD-00707,2025-12-15,C-0314,Mercado Libre,Mercado Pago,Devuelta,6,16.28
+ORD-00708,2025-12-30,C-0461,Organico,Nequi,Completada,9,1.68
+ORD-00709,2025-12-03,C-0462,Meta Ads,Nequi,Devuelta,6,2.29
+ORD-00710,2025-12-20,C-0463,Email,Tarjeta,Completada,8,1.25
+ORD-00711,2025-12-21,C-0464,Paid Search,Contraentrega,Completada,6,1.71
+ORD-00712,2025-12-23,C-0465,Paid Search,Tarjeta,Devuelta,6,1.42
+ORD-00713,2025-12-03,C-0466,Meta Ads,Nequi,Completada,8,1.45
+ORD-00714,2025-12-17,C-0467,Organico,Tarjeta,Completada,7,1.60
+ORD-00715,2025-12-17,C-0387,Organico,Tarjeta,Devuelta,10,1.22
+ORD-00716,2025-12-28,C-0468,Mercado Libre,Mercado Pago,Completada,8,2.86
+ORD-00717,2025-12-31,C-0096,Email,Nequi,Completada,6,2.29
+ORD-00718,2025-12-12,C-0469,Organico,Tarjeta,Completada,12,1.42
+ORD-00719,2025-12-20,C-0470,Paid Search,PSE,Completada,6,1.28
+ORD-00720,2025-12-15,C-0471,Email,Contraentrega,Completada,10,2.58
+ORD-00721,2025-12-18,C-0139,Organico,Tarjeta,Completada,8,0.73
+ORD-00722,2025-12-04,C-0472,Paid Search,Tarjeta,Completada,8,2.29
+ORD-00723,2025-12-12,C-0472,Meta Ads,Tarjeta,Devuelta,12,2.58
+ORD-00724,2025-12-16,C-0473,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-00725,2025-12-20,C-0093,Organico,PSE,Devuelta,7,1.57
+ORD-00726,2025-12-30,C-0474,Email,PSE,Completada,8,1.71
+ORD-00727,2025-12-10,C-0336,Meta Ads,Tarjeta,Completada,10,1.71
+ORD-00728,2025-12-18,C-0475,Meta Ads,Tarjeta,Completada,10,0.84
+ORD-00729,2025-12-21,C-0476,Paid Search,Tarjeta,Completada,11,1.28
+ORD-00730,2025-12-18,C-0477,Organico,Tarjeta,Devuelta,6,1.71
+ORD-00731,2025-12-26,C-0160,Organico,Tarjeta,Completada,7,1.89
+ORD-00732,2025-12-01,C-0203,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-00733,2025-12-26,C-0094,Organico,Tarjeta,Devuelta,7,2.58
+ORD-00734,2025-12-17,C-0478,Email,Tarjeta,Completada,10,2.29
+ORD-00735,2025-12-20,C-0479,Organico,PSE,Completada,10,2.03
+ORD-00736,2025-12-07,C-0480,Mercado Libre,Mercado Pago,Completada,10,5.39
+ORD-00737,2025-12-15,C-0481,Organico,Nequi,Completada,10,1.71
+ORD-00738,2025-12-11,C-0082,Meta Ads,Contraentrega,Devuelta,9,2.29
+ORD-00739,2025-12-15,C-0482,Meta Ads,Tarjeta,Devuelta,6,1.33
+ORD-00740,2025-12-02,C-0483,Paid Search,Tarjeta,Completada,7,1.68
+ORD-00741,2025-12-13,C-0484,Mercado Libre,Mercado Pago,Completada,7,6.49
+ORD-00742,2025-12-10,C-0475,Paid Search,PSE,Completada,11,4.58
+ORD-00743,2025-12-27,C-0485,Meta Ads,Tarjeta,Devuelta,9,1.71
+ORD-00744,2025-12-19,C-0486,Meta Ads,Contraentrega,Completada,8,1.19
+ORD-00745,2025-12-09,C-0487,Meta Ads,Nequi,Completada,9,0.84
+ORD-00746,2025-12-31,C-0488,Paid Search,Tarjeta,Completada,12,1.48
+ORD-00747,2025-12-04,C-0489,Meta Ads,PSE,Completada,11,2.29
+ORD-00748,2025-12-28,C-0490,Organico,PSE,Completada,7,0.70
+ORD-00749,2025-12-09,C-0491,Organico,Tarjeta,Completada,8,1.71
+ORD-00750,2025-12-17,C-0351,Organico,Tarjeta,Devuelta,12,2.29
+ORD-00751,2025-12-03,C-0456,Paid Search,Tarjeta,Completada,11,2.29
+ORD-00752,2025-12-13,C-0492,Mercado Libre,Mercado Pago,Completada,10,6.49
+ORD-00753,2025-12-14,C-0493,Paid Search,Tarjeta,Completada,11,1.71
+ORD-00754,2025-12-21,C-0494,Mercado Libre,Mercado Pago,Devuelta,7,3.19
+ORD-00755,2025-12-21,C-0446,Meta Ads,Tarjeta,Completada,12,0.70
+ORD-00756,2025-12-28,C-0143,Organico,Tarjeta,Completada,10,3.74
+ORD-00757,2025-12-07,C-0495,Mercado Libre,Mercado Pago,Devuelta,6,2.64
+ORD-00758,2025-12-28,C-0485,Paid Search,Tarjeta,Completada,9,2.18
+ORD-00759,2025-12-22,C-0284,Mercado Libre,Mercado Pago,Completada,12,16.72
+ORD-00760,2025-12-10,C-0496,Email,Tarjeta,Completada,7,2.29
+ORD-00761,2025-12-03,C-0497,Organico,Nequi,Completada,11,1.71
+ORD-00762,2025-12-03,C-0498,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-00763,2025-12-10,C-0499,Paid Search,Tarjeta,Completada,11,2.29
+ORD-00764,2025-12-14,C-0500,Meta Ads,PSE,Completada,11,2.58
+ORD-00765,2025-12-17,C-0200,Paid Search,Tarjeta,Completada,11,1.57
+ORD-00766,2025-12-07,C-0276,Meta Ads,Tarjeta,Completada,7,1.71
+ORD-00767,2025-12-24,C-0501,Paid Search,Tarjeta,Completada,9,2.44
+ORD-00768,2025-12-19,C-0453,Email,Tarjeta,Devuelta,9,2.58
+ORD-00769,2025-12-16,C-0502,Meta Ads,PSE,Completada,11,5.16
+ORD-00770,2026-01-19,C-0503,Mercado Libre,Mercado Pago,Completada,11,10.78
+ORD-00771,2026-01-10,C-0504,Mercado Libre,Mercado Pago,Devuelta,9,3.19
+ORD-00772,2026-01-22,C-0505,Paid Search,PSE,Completada,10,4.58
+ORD-00773,2026-01-04,C-0506,Meta Ads,PSE,Devuelta,10,1.42
+ORD-00774,2026-01-18,C-0507,Meta Ads,PSE,Completada,9,0.64
+ORD-00775,2026-01-16,C-0508,Paid Search,PSE,Completada,6,2.58
+ORD-00776,2026-01-14,C-0509,Mercado Libre,Mercado Pago,Completada,6,8.69
+ORD-00777,2026-01-29,C-0510,Meta Ads,Tarjeta,Completada,9,0.73
+ORD-00778,2026-01-08,C-0511,Mercado Libre,Mercado Pago,Completada,9,2.20
+ORD-00779,2026-01-14,C-0088,Meta Ads,PSE,Devuelta,10,2.41
+ORD-00780,2026-01-28,C-0512,Meta Ads,Nequi,Completada,9,1.42
+ORD-00781,2026-01-01,C-0098,Meta Ads,Tarjeta,Completada,9,0.84
+ORD-00782,2026-01-13,C-0513,Paid Search,PSE,Completada,11,0.84
+ORD-00783,2026-01-13,C-0514,Mercado Libre,Mercado Pago,Completada,6,8.69
+ORD-00784,2026-01-15,C-0515,Meta Ads,Tarjeta,Completada,6,2.29
+ORD-00785,2026-01-16,C-0516,Paid Search,PSE,Devuelta,7,2.18
+ORD-00786,2026-01-26,C-0121,Meta Ads,Tarjeta,Completada,7,1.71
+ORD-00787,2026-01-28,C-0347,Meta Ads,PSE,Completada,7,2.58
+ORD-00788,2026-01-20,C-0517,Meta Ads,Nequi,Devuelta,9,1.39
+ORD-00789,2026-01-29,C-0336,Meta Ads,PSE,Completada,9,2.58
+ORD-00790,2026-01-17,C-0518,Mercado Libre,Mercado Pago,Completada,12,3.19
+ORD-00791,2026-01-23,C-0276,Email,Tarjeta,Completada,10,0.70
+ORD-00792,2026-01-29,C-0519,Meta Ads,Tarjeta,Devuelta,12,4.70
+ORD-00793,2026-01-13,C-0306,Paid Search,Tarjeta,Devuelta,9,0.84
+ORD-00794,2026-01-29,C-0415,Paid Search,PSE,Devuelta,11,5.16
+ORD-00795,2026-01-30,C-0355,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-00796,2026-01-31,C-0447,Paid Search,PSE,Devuelta,12,2.29
+ORD-00797,2026-01-06,C-0461,Paid Search,PSE,Completada,11,1.13
+ORD-00798,2026-01-16,C-0520,Organico,Nequi,Completada,9,1.36
+ORD-00799,2026-01-14,C-0521,Paid Search,PSE,Completada,11,1.39
+ORD-00800,2026-01-03,C-0517,Paid Search,Tarjeta,Devuelta,10,1.42
+ORD-00801,2026-01-03,C-0522,Organico,PSE,Completada,6,2.18
+ORD-00802,2026-01-26,C-0523,Meta Ads,PSE,Devuelta,6,1.16
+ORD-00803,2026-01-30,C-0431,Email,Contraentrega,Completada,8,2.29
+ORD-00804,2026-01-13,C-0418,Email,Tarjeta,Completada,7,0.70
+ORD-00805,2026-01-18,C-0254,Organico,Tarjeta,Completada,10,3.42
+ORD-00806,2026-01-05,C-0053,Paid Search,Nequi,Completada,9,1.22
+ORD-00807,2026-01-30,C-0437,Meta Ads,Contraentrega,Devuelta,6,2.29
+ORD-00808,2026-01-20,C-0524,Paid Search,PSE,Completada,9,4.58
+ORD-00809,2026-01-15,C-0525,Paid Search,Tarjeta,Completada,11,3.94
+ORD-00810,2026-01-28,C-0526,Meta Ads,Tarjeta,Completada,6,1.71
+ORD-00811,2026-01-02,C-0157,Meta Ads,Tarjeta,Completada,10,2.84
+ORD-00812,2026-01-05,C-0527,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-00813,2026-01-30,C-0528,Paid Search,Nequi,Completada,8,2.29
+ORD-00814,2026-01-04,C-0393,Mercado Libre,Mercado Pago,Devuelta,8,9.02
+ORD-00815,2026-01-25,C-0529,Meta Ads,Tarjeta,Completada,7,2.84
+ORD-00816,2026-01-03,C-0530,Email,PSE,Devuelta,6,1.42
+ORD-00817,2026-01-09,C-0531,Paid Search,Tarjeta,Devuelta,10,0.84
+ORD-00818,2026-01-04,C-0532,Organico,Contraentrega,Devuelta,10,2.58
+ORD-00819,2026-01-05,C-0533,Paid Search,PSE,Completada,7,2.76
+ORD-00820,2026-01-28,C-0534,Email,Tarjeta,Completada,11,2.84
+ORD-00821,2026-01-25,C-0535,Paid Search,Nequi,Devuelta,6,1.68
+ORD-00822,2026-01-20,C-0536,Paid Search,Tarjeta,Completada,6,1.71
+ORD-00823,2026-01-17,C-0325,Organico,Contraentrega,Devuelta,10,1.62
+ORD-00824,2026-01-08,C-0537,Email,Nequi,Devuelta,12,0.84
+ORD-00825,2026-01-12,C-0449,Paid Search,Tarjeta,Devuelta,12,2.00
+ORD-00826,2026-01-11,C-0313,Organico,PSE,Devuelta,12,1.42
+ORD-00827,2026-01-21,C-0538,Organico,PSE,Devuelta,8,2.58
+ORD-00828,2026-01-09,C-0539,Organico,Tarjeta,Completada,11,1.42
+ORD-00829,2026-01-18,C-0532,Mercado Libre,Mercado Pago,Completada,8,6.49
+ORD-00830,2026-01-03,C-0008,Paid Search,Tarjeta,Devuelta,9,5.16
+ORD-00831,2026-01-13,C-0362,Mercado Libre,Mercado Pago,Completada,6,17.38
+ORD-00832,2026-01-15,C-0540,Meta Ads,Nequi,Completada,7,2.58
+ORD-00833,2026-01-20,C-0541,Organico,Tarjeta,Completada,8,1.42
+ORD-00834,2026-01-25,C-0031,Mercado Libre,Mercado Pago,Completada,6,2.64
+ORD-00835,2026-01-29,C-0368,Meta Ads,Tarjeta,Completada,12,0.70
+ORD-00836,2026-01-19,C-0542,Paid Search,Tarjeta,Completada,8,2.29
+ORD-00837,2026-01-26,C-0543,Paid Search,Nequi,Completada,6,2.84
+ORD-00838,2026-01-04,C-0345,Organico,PSE,Completada,9,0.70
+ORD-00839,2026-01-21,C-0544,Paid Search,PSE,Devuelta,8,1.39
+ORD-00840,2026-01-29,C-0545,Email,Contraentrega,Completada,12,1.42
+ORD-00841,2026-01-29,C-0546,Mercado Libre,Mercado Pago,Devuelta,6,3.19
+ORD-00842,2026-01-06,C-0547,Mercado Libre,Mercado Pago,Completada,6,2.97
+ORD-00843,2026-01-21,C-0207,Meta Ads,Tarjeta,Completada,7,4.61
+ORD-00844,2026-01-16,C-0300,Meta Ads,Tarjeta,Completada,9,0.84
+ORD-00845,2026-01-30,C-0342,Meta Ads,Tarjeta,Devuelta,6,0.61
+ORD-00846,2026-01-19,C-0548,Meta Ads,Tarjeta,Completada,7,1.71
+ORD-00847,2026-01-16,C-0218,Paid Search,Tarjeta,Completada,7,2.44
+ORD-00848,2026-01-12,C-0549,Meta Ads,Tarjeta,Devuelta,10,0.64
+ORD-00849,2026-01-27,C-0550,Paid Search,Tarjeta,Completada,9,2.29
+ORD-00850,2026-01-12,C-0551,Mercado Libre,Mercado Pago,Completada,12,3.19
+ORD-00851,2026-01-05,C-0287,Meta Ads,Contraentrega,Completada,6,0.70
+ORD-00852,2026-01-14,C-0552,Paid Search,Tarjeta,Completada,7,2.58
+ORD-00853,2026-01-13,C-0553,Organico,PSE,Completada,7,2.58
+ORD-00854,2026-01-09,C-0120,Mercado Libre,Mercado Pago,Completada,8,6.49
+ORD-00855,2026-01-01,C-0366,Paid Search,Tarjeta,Completada,9,1.71
+ORD-00856,2026-01-07,C-0129,Mercado Libre,Mercado Pago,Completada,8,2.86
+ORD-00857,2026-01-24,C-0352,Paid Search,Tarjeta,Completada,9,0.84
+ORD-00858,2026-01-29,C-0554,Organico,PSE,Devuelta,6,2.58
+ORD-00859,2026-01-26,C-0555,Meta Ads,Tarjeta,Completada,11,1.71
+ORD-00860,2026-01-17,C-0556,Meta Ads,Contraentrega,Completada,6,2.29
+ORD-00861,2026-01-22,C-0557,Paid Search,Tarjeta,Completada,12,2.58
+ORD-00862,2026-01-18,C-0053,Meta Ads,Tarjeta,Completada,11,1.71
+ORD-00863,2026-01-08,C-0383,Meta Ads,Tarjeta,Completada,7,2.29
+ORD-00864,2026-01-05,C-0558,Meta Ads,Tarjeta,Completada,8,0.84
+ORD-00865,2026-01-28,C-0361,Meta Ads,Tarjeta,Completada,11,0.73
+ORD-00866,2026-01-14,C-0215,Meta Ads,Contraentrega,Completada,8,1.48
+ORD-00867,2026-01-05,C-0559,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-00868,2026-01-21,C-0410,Organico,Nequi,Completada,10,2.29
+ORD-00869,2026-01-03,C-0560,Paid Search,Tarjeta,Completada,8,1.71
+ORD-00870,2026-01-24,C-0561,Meta Ads,Nequi,Completada,12,2.29
+ORD-00871,2026-01-29,C-0562,Organico,PSE,Devuelta,9,2.38
+ORD-00872,2026-01-22,C-0064,Organico,Tarjeta,Completada,10,1.33
+ORD-00873,2026-01-09,C-0535,Organico,Tarjeta,Completada,7,0.70
+ORD-00874,2026-01-29,C-0160,Paid Search,PSE,Completada,9,2.58
+ORD-00875,2026-01-23,C-0563,Organico,Tarjeta,Devuelta,8,2.29
+ORD-00876,2026-01-22,C-0377,Organico,Tarjeta,Completada,12,2.29
+ORD-00877,2026-01-04,C-0564,Meta Ads,Nequi,Completada,10,1.42
+ORD-00878,2026-01-25,C-0565,Paid Search,Tarjeta,Devuelta,12,2.29
+ORD-00879,2026-01-11,C-0566,Organico,PSE,Devuelta,11,1.28
+ORD-00880,2026-01-02,C-0567,Mercado Libre,Mercado Pago,Devuelta,10,2.64
+ORD-00881,2026-01-06,C-0568,Meta Ads,Nequi,Devuelta,11,0.84
+ORD-00882,2026-01-04,C-0569,Paid Search,Tarjeta,Completada,7,1.68
+ORD-00883,2026-01-16,C-0129,Meta Ads,Contraentrega,Devuelta,12,1.28
+ORD-00884,2026-01-12,C-0570,Meta Ads,Tarjeta,Devuelta,10,2.38
+ORD-00885,2026-01-26,C-0571,Meta Ads,PSE,Completada,7,1.42
+ORD-00886,2026-01-26,C-0572,Paid Search,Tarjeta,Completada,9,1.71
+ORD-00887,2026-01-12,C-0573,Meta Ads,Tarjeta,Completada,12,2.29
+ORD-00888,2026-02-26,C-0574,Meta Ads,Tarjeta,Completada,9,1.42
+ORD-00889,2026-02-13,C-0575,Organico,PSE,Completada,7,0.70
+ORD-00890,2026-02-19,C-0532,Paid Search,Tarjeta,Completada,8,2.29
+ORD-00891,2026-02-09,C-0463,Organico,Tarjeta,Completada,6,1.42
+ORD-00892,2026-02-25,C-0576,Meta Ads,Nequi,Completada,8,0.78
+ORD-00893,2026-02-03,C-0577,Organico,Tarjeta,Completada,8,2.29
+ORD-00894,2026-02-13,C-0278,Meta Ads,PSE,Completada,7,2.06
+ORD-00895,2026-02-28,C-0578,Paid Search,Tarjeta,Completada,6,2.58
+ORD-00896,2026-02-28,C-0579,Mercado Libre,Mercado Pago,Completada,8,3.19
+ORD-00897,2026-02-11,C-0580,Paid Search,Tarjeta,Devuelta,6,2.29
+ORD-00898,2026-02-11,C-0493,Organico,Tarjeta,Devuelta,9,2.58
+ORD-00899,2026-02-09,C-0581,Organico,Tarjeta,Completada,11,2.29
+ORD-00900,2026-02-23,C-0582,Mercado Libre,Mercado Pago,Completada,11,12.98
+ORD-00901,2026-02-17,C-0583,Meta Ads,Tarjeta,Completada,9,4.58
+ORD-00902,2026-02-07,C-0159,Organico,Nequi,Completada,9,0.61
+ORD-00903,2026-02-16,C-0584,Organico,PSE,Completada,10,2.00
+ORD-00904,2026-02-18,C-0585,Meta Ads,Nequi,Completada,10,2.29
+ORD-00905,2026-02-24,C-0586,Meta Ads,Nequi,Completada,9,0.84
+ORD-00906,2026-02-07,C-0587,Mercado Libre,Mercado Pago,Devuelta,8,9.68
+ORD-00907,2026-02-27,C-0588,Paid Search,Tarjeta,Completada,12,1.97
+ORD-00908,2026-02-17,C-0049,Paid Search,Tarjeta,Completada,8,0.84
+ORD-00909,2026-02-05,C-0279,Meta Ads,Tarjeta,Devuelta,8,1.71
+ORD-00910,2026-02-12,C-0546,Meta Ads,Nequi,Completada,8,4.58
+ORD-00911,2026-02-21,C-0589,Meta Ads,Contraentrega,Completada,7,0.70
+ORD-00912,2026-02-22,C-0378,Paid Search,Nequi,Completada,9,1.42
+ORD-00913,2026-02-20,C-0590,Paid Search,Nequi,Completada,6,2.29
+ORD-00914,2026-02-12,C-0591,Paid Search,Tarjeta,Completada,9,3.42
+ORD-00915,2026-02-18,C-0588,Email,Tarjeta,Completada,6,1.71
+ORD-00916,2026-02-11,C-0592,Email,PSE,Devuelta,7,1.42
+ORD-00917,2026-02-13,C-0523,Organico,Nequi,Completada,9,3.42
+ORD-00918,2026-02-24,C-0593,Meta Ads,PSE,Completada,8,2.29
+ORD-00919,2026-02-03,C-0594,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-00920,2026-02-18,C-0595,Paid Search,Tarjeta,Completada,11,2.12
+ORD-00921,2026-02-23,C-0546,Organico,Contraentrega,Completada,12,2.12
+ORD-00922,2026-02-09,C-0122,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-00923,2026-02-07,C-0596,Mercado Libre,Mercado Pago,Devuelta,11,8.69
+ORD-00924,2026-02-04,C-0597,Paid Search,Tarjeta,Completada,10,1.25
+ORD-00925,2026-02-01,C-0426,Email,Tarjeta,Completada,6,0.58
+ORD-00926,2026-02-18,C-0598,Mercado Libre,Mercado Pago,Devuelta,7,6.49
+ORD-00927,2026-02-19,C-0540,Organico,Tarjeta,Completada,11,1.39
+ORD-00928,2026-02-25,C-0120,Paid Search,Nequi,Devuelta,8,1.39
+ORD-00929,2026-02-16,C-0599,Meta Ads,PSE,Completada,12,2.29
+ORD-00930,2026-02-06,C-0324,Meta Ads,Nequi,Completada,11,2.58
+ORD-00931,2026-02-02,C-0600,Paid Search,Nequi,Devuelta,9,1.57
+ORD-00932,2026-02-15,C-0601,Meta Ads,Tarjeta,Completada,11,0.84
+ORD-00933,2026-02-06,C-0602,Organico,PSE,Completada,10,1.39
+ORD-00934,2026-02-21,C-0449,Paid Search,Contraentrega,Completada,9,0.84
+ORD-00935,2026-02-17,C-0603,Organico,Tarjeta,Completada,9,1.42
+ORD-00936,2026-02-13,C-0604,Organico,PSE,Completada,11,0.84
+ORD-00937,2026-02-10,C-0597,Organico,Nequi,Completada,7,1.48
+ORD-00938,2026-02-27,C-0605,Email,Contraentrega,Devuelta,6,0.70
+ORD-00939,2026-02-26,C-0038,Email,Tarjeta,Devuelta,11,0.70
+ORD-00940,2026-02-19,C-0606,Meta Ads,Contraentrega,Completada,11,3.71
+ORD-00941,2026-02-16,C-0149,Organico,Contraentrega,Completada,9,0.70
+ORD-00942,2026-02-10,C-0607,Paid Search,Tarjeta,Completada,12,0.70
+ORD-00943,2026-02-07,C-0608,Meta Ads,PSE,Completada,10,0.84
+ORD-00944,2026-02-07,C-0576,Organico,Tarjeta,Completada,9,1.54
+ORD-00945,2026-02-07,C-0387,Organico,Contraentrega,Completada,6,2.29
+ORD-00946,2026-02-25,C-0511,Mercado Libre,Mercado Pago,Completada,11,6.38
+ORD-00947,2026-02-24,C-0609,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-00948,2026-02-05,C-0610,Meta Ads,Contraentrega,Completada,11,2.58
+ORD-00949,2026-02-28,C-0052,Paid Search,Nequi,Completada,11,2.06
+ORD-00950,2026-02-19,C-0023,Mercado Libre,Mercado Pago,Devuelta,8,6.49
+ORD-00951,2026-02-17,C-0611,Organico,Tarjeta,Completada,12,0.78
+ORD-00952,2026-02-18,C-0612,Organico,PSE,Completada,9,2.29
+ORD-00953,2026-02-09,C-0478,Organico,PSE,Completada,11,1.42
+ORD-00954,2026-02-25,C-0613,Email,Tarjeta,Completada,7,1.71
+ORD-00955,2026-02-07,C-0614,Meta Ads,PSE,Completada,9,0.70
+ORD-00956,2026-02-21,C-0483,Mercado Libre,Mercado Pago,Completada,7,8.69
+ORD-00957,2026-02-18,C-0615,Meta Ads,PSE,Completada,6,1.42
+ORD-00958,2026-02-02,C-0259,Meta Ads,Tarjeta,Completada,8,1.68
+ORD-00959,2026-02-07,C-0616,Paid Search,Tarjeta,Completada,7,2.29
+ORD-00960,2026-02-14,C-0617,Organico,Tarjeta,Completada,8,0.84
+ORD-00961,2026-02-11,C-0081,Paid Search,Nequi,Devuelta,8,2.84
+ORD-00962,2026-02-27,C-0618,Mercado Libre,Mercado Pago,Completada,7,12.98
+ORD-00963,2026-02-06,C-0280,Organico,Nequi,Completada,8,0.84
+ORD-00964,2026-02-26,C-0619,Mercado Libre,Mercado Pago,Completada,11,6.16
+ORD-00965,2026-02-15,C-0620,Meta Ads,Nequi,Completada,8,1.25
+ORD-00966,2026-02-14,C-0400,Paid Search,PSE,Devuelta,9,1.71
+ORD-00967,2026-02-10,C-0385,Meta Ads,Tarjeta,Completada,9,1.71
+ORD-00968,2026-02-19,C-0621,Meta Ads,Nequi,Completada,10,5.16
+ORD-00969,2026-02-07,C-0622,Paid Search,Tarjeta,Completada,7,0.84
+ORD-00970,2026-02-19,C-0623,Meta Ads,PSE,Completada,6,1.42
+ORD-00971,2026-02-11,C-0533,Mercado Libre,Mercado Pago,Devuelta,11,9.79
+ORD-00972,2026-02-10,C-0204,Organico,Tarjeta,Completada,7,0.70
+ORD-00973,2026-02-05,C-0624,Organico,Tarjeta,Completada,11,1.42
+ORD-00974,2026-02-21,C-0625,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-00975,2026-02-26,C-0626,Mercado Libre,Mercado Pago,Completada,8,14.74
+ORD-00976,2026-02-20,C-0137,Mercado Libre,Mercado Pago,Completada,7,2.64
+ORD-00977,2026-02-05,C-0627,Meta Ads,PSE,Completada,11,0.73
+ORD-00978,2026-02-08,C-0628,Paid Search,Contraentrega,Completada,10,4.58
+ORD-00979,2026-02-11,C-0629,Organico,Tarjeta,Completada,7,1.42
+ORD-00980,2026-02-05,C-0181,Paid Search,Contraentrega,Completada,9,0.70
+ORD-00981,2026-02-27,C-0432,Meta Ads,Tarjeta,Completada,12,2.29
+ORD-00982,2026-02-07,C-0181,Email,PSE,Completada,6,1.42
+ORD-00983,2026-02-07,C-0195,Paid Search,Tarjeta,Completada,10,4.64
+ORD-00984,2026-02-12,C-0598,Meta Ads,PSE,Completada,6,0.70
+ORD-00985,2026-02-20,C-0630,Paid Search,Tarjeta,Completada,11,4.58
+ORD-00986,2026-02-11,C-0631,Paid Search,Contraentrega,Devuelta,6,2.29
+ORD-00987,2026-02-01,C-0437,Meta Ads,PSE,Completada,9,2.84
+ORD-00988,2026-02-10,C-0334,Meta Ads,Tarjeta,Completada,8,1.42
+ORD-00989,2026-02-20,C-0632,Meta Ads,Nequi,Completada,10,1.42
+ORD-00990,2026-02-24,C-0633,Meta Ads,Tarjeta,Completada,11,0.70
+ORD-00991,2026-02-02,C-0634,Meta Ads,Nequi,Devuelta,11,0.70
+ORD-00992,2026-02-20,C-0635,Meta Ads,PSE,Completada,11,2.58
+ORD-00993,2026-02-25,C-0582,Meta Ads,Tarjeta,Devuelta,10,1.54
+ORD-00994,2026-02-07,C-0464,Organico,Tarjeta,Completada,10,1.89
+ORD-00995,2026-02-09,C-0636,Mercado Libre,Mercado Pago,Completada,9,4.40
+ORD-00996,2026-02-13,C-0637,Organico,Nequi,Devuelta,8,1.42
+ORD-00997,2026-02-25,C-0638,Paid Search,Nequi,Completada,10,5.16
+ORD-00998,2026-02-06,C-0639,Paid Search,Nequi,Completada,8,0.70
+ORD-00999,2026-02-21,C-0640,Paid Search,PSE,Completada,12,0.84
+ORD-01000,2026-02-22,C-0641,Meta Ads,Tarjeta,Completada,10,1.28
+ORD-01001,2026-02-14,C-0642,Email,Tarjeta,Completada,12,1.31
+ORD-01002,2026-02-03,C-0352,Paid Search,PSE,Completada,7,2.84
+ORD-01003,2026-02-27,C-0643,Organico,Contraentrega,Completada,12,2.84
+ORD-01004,2026-02-08,C-0644,Meta Ads,Contraentrega,Completada,10,0.70
+ORD-01005,2026-02-23,C-0645,Paid Search,Nequi,Completada,6,2.84
+ORD-01006,2026-02-10,C-0646,Meta Ads,Tarjeta,Completada,10,1.68
+ORD-01007,2026-02-02,C-0647,Meta Ads,PSE,Completada,9,1.86
+ORD-01008,2026-02-13,C-0648,Organico,Tarjeta,Completada,7,4.58
+ORD-01009,2026-02-19,C-0649,Paid Search,Contraentrega,Completada,12,0.67
+ORD-01010,2026-02-01,C-0042,Email,Nequi,Completada,11,0.84
+ORD-01011,2026-02-14,C-0508,Meta Ads,Tarjeta,Devuelta,12,2.29
+ORD-01012,2026-02-04,C-0650,Email,PSE,Devuelta,6,0.84
+ORD-01013,2026-02-27,C-0562,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-01014,2026-02-03,C-0651,Organico,Tarjeta,Devuelta,12,0.84
+ORD-01015,2026-02-22,C-0652,Organico,PSE,Completada,11,1.39
+ORD-01016,2026-02-16,C-0653,Organico,Tarjeta,Completada,12,1.42
+ORD-01017,2026-02-28,C-0581,Paid Search,Contraentrega,Devuelta,12,0.84
+ORD-01018,2026-02-16,C-0654,Organico,Nequi,Completada,11,1.25
+ORD-01019,2026-02-11,C-0655,Meta Ads,PSE,Devuelta,10,4.58
+ORD-01020,2026-02-04,C-0656,Mercado Libre,Mercado Pago,Completada,9,2.97
+ORD-01021,2026-02-19,C-0657,Paid Search,Tarjeta,Completada,11,1.71
+ORD-01022,2026-02-24,C-0104,Meta Ads,PSE,Completada,8,1.42
+ORD-01023,2026-02-03,C-0591,Mercado Libre,Mercado Pago,Devuelta,8,17.38
+ORD-01024,2026-02-17,C-0490,Mercado Libre,Mercado Pago,Completada,6,8.69
+ORD-01025,2026-03-02,C-0422,Meta Ads,Contraentrega,Devuelta,10,1.42
+ORD-01026,2026-03-31,C-0658,Paid Search,Tarjeta,Completada,7,1.71
+ORD-01027,2026-03-10,C-0641,Meta Ads,PSE,Completada,6,2.84
+ORD-01028,2026-03-28,C-0659,Organico,Tarjeta,Completada,7,2.29
+ORD-01029,2026-03-04,C-0660,Paid Search,Tarjeta,Completada,7,5.16
+ORD-01030,2026-03-27,C-0661,Mercado Libre,Mercado Pago,Devuelta,6,5.39
+ORD-01031,2026-03-04,C-0662,Paid Search,PSE,Completada,10,1.28
+ORD-01032,2026-03-17,C-0663,Paid Search,Tarjeta,Completada,9,1.36
+ORD-01033,2026-03-09,C-0664,Mercado Libre,Mercado Pago,Completada,7,5.39
+ORD-01034,2026-03-03,C-0665,Meta Ads,Tarjeta,Completada,8,0.84
+ORD-01035,2026-03-27,C-0666,Organico,Tarjeta,Completada,11,0.73
+ORD-01036,2026-03-21,C-0667,Paid Search,Nequi,Completada,10,0.67
+ORD-01037,2026-03-28,C-0244,Meta Ads,Tarjeta,Devuelta,9,2.84
+ORD-01038,2026-03-28,C-0668,Organico,PSE,Completada,8,1.71
+ORD-01039,2026-03-21,C-0075,Paid Search,PSE,Completada,8,0.75
+ORD-01040,2026-03-18,C-0669,Organico,Tarjeta,Devuelta,11,0.70
+ORD-01041,2026-03-28,C-0188,Paid Search,Contraentrega,Devuelta,7,1.25
+ORD-01042,2026-03-10,C-0054,Paid Search,Tarjeta,Completada,11,4.58
+ORD-01043,2026-03-09,C-0670,Meta Ads,Nequi,Devuelta,11,1.39
+ORD-01044,2026-03-27,C-0006,Meta Ads,PSE,Completada,10,0.70
+ORD-01045,2026-03-23,C-0671,Organico,PSE,Completada,10,0.78
+ORD-01046,2026-03-17,C-0609,Paid Search,PSE,Devuelta,12,2.84
+ORD-01047,2026-03-25,C-0672,Meta Ads,Contraentrega,Completada,10,0.84
+ORD-01048,2026-03-15,C-0673,Organico,Tarjeta,Completada,7,1.42
+ORD-01049,2026-03-18,C-0674,Paid Search,Tarjeta,Completada,12,1.42
+ORD-01050,2026-03-14,C-0675,Mercado Libre,Mercado Pago,Completada,9,7.26
+ORD-01051,2026-03-09,C-0676,Paid Search,Nequi,Completada,8,0.84
+ORD-01052,2026-03-12,C-0677,Email,Tarjeta,Completada,6,1.71
+ORD-01053,2026-03-24,C-0678,Paid Search,Nequi,Completada,6,2.52
+ORD-01054,2026-03-18,C-0679,Organico,Tarjeta,Devuelta,8,2.29
+ORD-01055,2026-03-09,C-0668,Organico,Tarjeta,Completada,10,0.84
+ORD-01056,2026-03-15,C-0680,Meta Ads,Tarjeta,Completada,8,0.67
+ORD-01057,2026-03-07,C-0681,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-01058,2026-03-15,C-0682,Mercado Libre,Mercado Pago,Completada,7,17.38
+ORD-01059,2026-03-07,C-0683,Organico,Tarjeta,Completada,7,1.42
+ORD-01060,2026-03-15,C-0650,Mercado Libre,Mercado Pago,Completada,7,3.19
+ORD-01061,2026-03-01,C-0588,Mercado Libre,Mercado Pago,Devuelta,11,3.19
+ORD-01062,2026-03-27,C-0644,Email,Contraentrega,Completada,12,1.39
+ORD-01063,2026-03-26,C-0684,Meta Ads,Tarjeta,Completada,8,2.58
+ORD-01064,2026-03-09,C-0685,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-01065,2026-03-31,C-0686,Mercado Libre,Mercado Pago,Completada,9,5.28
+ORD-01066,2026-03-14,C-0305,Paid Search,Contraentrega,Completada,11,5.16
+ORD-01067,2026-03-09,C-0576,Meta Ads,Tarjeta,Completada,10,0.70
+ORD-01068,2026-03-13,C-0687,Email,Tarjeta,Completada,12,0.84
+ORD-01069,2026-03-04,C-0522,Paid Search,Tarjeta,Completada,11,3.42
+ORD-01070,2026-03-25,C-0688,Paid Search,Tarjeta,Completada,11,2.29
+ORD-01071,2026-03-21,C-0689,Meta Ads,PSE,Completada,6,3.42
+ORD-01072,2026-03-06,C-0690,Email,Tarjeta,Devuelta,7,2.58
+ORD-01073,2026-03-05,C-0691,Meta Ads,PSE,Completada,7,2.03
+ORD-01074,2026-03-20,C-0692,Paid Search,PSE,Completada,8,1.71
+ORD-01075,2026-03-14,C-0206,Organico,Nequi,Devuelta,9,0.70
+ORD-01076,2026-03-25,C-0693,Mercado Libre,Mercado Pago,Completada,7,4.73
+ORD-01077,2026-03-06,C-0694,Mercado Libre,Mercado Pago,Completada,11,5.06
+ORD-01078,2026-03-06,C-0695,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-01079,2026-03-17,C-0341,Paid Search,Tarjeta,Completada,9,1.42
+ORD-01080,2026-03-22,C-0696,Meta Ads,Tarjeta,Completada,7,1.71
+ORD-01081,2026-03-24,C-0697,Email,Tarjeta,Completada,8,0.81
+ORD-01082,2026-03-13,C-0698,Mercado Libre,Mercado Pago,Completada,9,4.62
+ORD-01083,2026-03-25,C-0699,Mercado Libre,Mercado Pago,Devuelta,10,6.38
+ORD-01084,2026-03-06,C-0700,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-01085,2026-03-22,C-0701,Paid Search,Tarjeta,Completada,11,5.16
+ORD-01086,2026-03-17,C-0702,Meta Ads,Tarjeta,Completada,6,0.84
+ORD-01087,2026-03-22,C-0484,Paid Search,Tarjeta,Completada,11,2.58
+ORD-01088,2026-03-03,C-0703,Mercado Libre,Mercado Pago,Completada,11,5.39
+ORD-01089,2026-03-09,C-0704,Meta Ads,PSE,Completada,6,1.68
+ORD-01090,2026-03-23,C-0705,Meta Ads,Tarjeta,Completada,12,0.84
+ORD-01091,2026-03-14,C-0545,Paid Search,Tarjeta,Devuelta,11,2.58
+ORD-01092,2026-03-07,C-0341,Mercado Libre,Mercado Pago,Completada,6,12.98
+ORD-01093,2026-03-11,C-0636,Meta Ads,PSE,Devuelta,12,2.00
+ORD-01094,2026-03-01,C-0076,Mercado Libre,Mercado Pago,Devuelta,8,10.78
+ORD-01095,2026-03-03,C-0706,Mercado Libre,Mercado Pago,Completada,9,8.69
+ORD-01096,2026-03-01,C-0707,Meta Ads,PSE,Completada,11,2.58
+ORD-01097,2026-03-29,C-0708,Paid Search,Contraentrega,Devuelta,12,1.68
+ORD-01098,2026-03-26,C-0709,Paid Search,PSE,Completada,11,2.29
+ORD-01099,2026-03-14,C-0710,Paid Search,Tarjeta,Completada,9,0.84
+ORD-01100,2026-03-26,C-0711,Meta Ads,PSE,Completada,12,2.29
+ORD-01101,2026-03-21,C-0712,Organico,Tarjeta,Completada,10,1.42
+ORD-01102,2026-03-18,C-0713,Meta Ads,Tarjeta,Completada,9,1.19
+ORD-01103,2026-03-03,C-0199,Meta Ads,Tarjeta,Completada,12,0.84
+ORD-01104,2026-03-04,C-0136,Mercado Libre,Mercado Pago,Completada,7,11.44
+ORD-01105,2026-03-16,C-0294,Meta Ads,Tarjeta,Devuelta,9,2.29
+ORD-01106,2026-03-10,C-0655,Meta Ads,Nequi,Completada,11,1.42
+ORD-01107,2026-03-07,C-0714,Mercado Libre,Mercado Pago,Completada,7,3.19
+ORD-01108,2026-03-05,C-0715,Mercado Libre,Mercado Pago,Completada,9,2.31
+ORD-01109,2026-03-17,C-0716,Organico,Contraentrega,Devuelta,9,1.71
+ORD-01110,2026-03-15,C-0717,Meta Ads,Tarjeta,Completada,10,2.84
+ORD-01111,2026-03-11,C-0718,Paid Search,Nequi,Devuelta,6,0.81
+ORD-01112,2026-03-09,C-0719,Mercado Libre,Mercado Pago,Completada,11,2.64
+ORD-01113,2026-03-03,C-0720,Organico,Tarjeta,Completada,9,0.73
+ORD-01114,2026-03-13,C-0721,Mercado Libre,Mercado Pago,Devuelta,7,3.19
+ORD-01115,2026-03-21,C-0590,Paid Search,Tarjeta,Completada,11,2.84
+ORD-01116,2026-03-04,C-0722,Mercado Libre,Mercado Pago,Completada,9,5.28
+ORD-01117,2026-03-17,C-0723,Email,Nequi,Completada,9,0.70
+ORD-01118,2026-03-19,C-0724,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-01119,2026-03-20,C-0725,Meta Ads,Tarjeta,Completada,6,2.58
+ORD-01120,2026-03-19,C-0726,Email,Tarjeta,Completada,10,2.29
+ORD-01121,2026-03-17,C-0068,Mercado Libre,Mercado Pago,Devuelta,11,5.39
+ORD-01122,2026-03-25,C-0386,Paid Search,PSE,Completada,12,1.42
+ORD-01123,2026-03-03,C-0727,Meta Ads,Tarjeta,Completada,9,1.42
+ORD-01124,2026-03-13,C-0312,Paid Search,PSE,Completada,9,1.42
+ORD-01125,2026-03-08,C-0479,Email,Tarjeta,Completada,9,1.71
+ORD-01126,2026-03-29,C-0728,Organico,Tarjeta,Completada,8,1.42
+ORD-01127,2026-03-31,C-0729,Mercado Libre,Mercado Pago,Completada,7,2.64
+ORD-01128,2026-03-13,C-0730,Paid Search,Tarjeta,Devuelta,6,0.84
+ORD-01129,2026-03-27,C-0731,Paid Search,Nequi,Completada,9,0.84
+ORD-01130,2026-03-07,C-0174,Mercado Libre,Mercado Pago,Completada,10,6.38
+ORD-01131,2026-03-26,C-0732,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-01132,2026-03-15,C-0733,Mercado Libre,Mercado Pago,Completada,9,8.69
+ORD-01133,2026-03-06,C-0243,Mercado Libre,Mercado Pago,Completada,10,3.19
+ORD-01134,2026-03-11,C-0612,Email,Tarjeta,Completada,12,0.84
+ORD-01135,2026-03-09,C-0734,Meta Ads,Nequi,Completada,6,0.84
+ORD-01136,2026-03-21,C-0735,Meta Ads,Tarjeta,Completada,10,2.84
+ORD-01137,2026-03-10,C-0728,Mercado Libre,Mercado Pago,Completada,11,6.38
+ORD-01138,2026-03-29,C-0736,Paid Search,PSE,Completada,7,2.29
+ORD-01139,2026-03-25,C-0411,Paid Search,Tarjeta,Completada,8,1.42
+ORD-01140,2026-03-03,C-0737,Email,Nequi,Completada,12,0.84
+ORD-01141,2026-03-05,C-0738,Organico,PSE,Completada,8,4.58
+ORD-01142,2026-03-18,C-0739,Organico,PSE,Completada,8,1.42
+ORD-01143,2026-03-30,C-0740,Paid Search,PSE,Completada,10,2.29
+ORD-01144,2026-03-14,C-0741,Mercado Libre,Mercado Pago,Completada,9,12.98
+ORD-01145,2026-03-04,C-0467,Organico,Contraentrega,Completada,11,0.84
+ORD-01146,2026-03-13,C-0742,Meta Ads,PSE,Completada,11,4.23
+ORD-01147,2026-03-24,C-0743,Meta Ads,PSE,Completada,11,2.58
+ORD-01148,2026-03-20,C-0744,Paid Search,Tarjeta,Completada,8,0.84
+ORD-01149,2026-03-14,C-0266,Meta Ads,Tarjeta,Completada,6,1.68
+ORD-01150,2026-03-08,C-0626,Paid Search,Tarjeta,Completada,8,0.70
+ORD-01151,2026-03-14,C-0672,Email,Tarjeta,Completada,11,1.42
+ORD-01152,2026-03-03,C-0745,Meta Ads,Tarjeta,Completada,7,0.67
+ORD-01153,2026-03-25,C-0746,Organico,Tarjeta,Completada,9,2.15
+ORD-01154,2026-03-12,C-0747,Mercado Libre,Mercado Pago,Devuelta,8,10.78
+ORD-01155,2026-03-16,C-0165,Meta Ads,Tarjeta,Completada,7,2.58
+ORD-01156,2026-03-02,C-0748,Meta Ads,Contraentrega,Completada,6,1.42
+ORD-01157,2026-03-02,C-0749,Paid Search,Tarjeta,Completada,12,0.70
+ORD-01158,2026-03-14,C-0750,Organico,Nequi,Completada,12,1.71
+ORD-01159,2026-03-11,C-0372,Organico,Tarjeta,Completada,12,3.42
+ORD-01160,2026-03-01,C-0751,Paid Search,PSE,Completada,10,0.84
+ORD-01161,2026-03-22,C-0250,Paid Search,PSE,Completada,6,4.58
+ORD-01162,2026-03-20,C-0752,Email,Tarjeta,Devuelta,8,1.42
+ORD-01163,2026-03-13,C-0169,Mercado Libre,Mercado Pago,Completada,6,10.78
+ORD-01164,2026-03-23,C-0753,Meta Ads,Tarjeta,Completada,6,1.28
+ORD-01165,2026-03-05,C-0754,Meta Ads,Tarjeta,Devuelta,9,1.42
+ORD-01166,2026-03-26,C-0306,Organico,Tarjeta,Completada,11,2.29
+ORD-01167,2026-03-26,C-0755,Meta Ads,Tarjeta,Completada,12,1.42
+ORD-01168,2026-03-24,C-0756,Meta Ads,Contraentrega,Completada,9,1.31
+ORD-01169,2026-03-11,C-0757,Paid Search,Contraentrega,Completada,11,1.36
+ORD-01170,2026-03-19,C-0606,Meta Ads,Tarjeta,Completada,11,2.84
+ORD-01171,2026-03-18,C-0758,Meta Ads,Nequi,Completada,6,2.44
+ORD-01172,2026-03-23,C-0759,Mercado Libre,Mercado Pago,Completada,12,6.49
+ORD-01173,2026-03-06,C-0760,Organico,Nequi,Completada,6,1.39
+ORD-01174,2026-03-14,C-0761,Organico,Tarjeta,Completada,8,2.00
+ORD-01175,2026-03-14,C-0351,Paid Search,PSE,Completada,8,1.68
+ORD-01176,2026-03-12,C-0163,Paid Search,Tarjeta,Completada,9,0.70
+ORD-01177,2026-03-18,C-0762,Meta Ads,Tarjeta,Completada,9,1.42
+ORD-01178,2026-03-06,C-0763,Paid Search,Tarjeta,Completada,8,0.84
+ORD-01179,2026-03-10,C-0262,Meta Ads,Tarjeta,Completada,7,2.29
+ORD-01180,2026-03-23,C-0764,Mercado Libre,Mercado Pago,Completada,9,10.78
+ORD-01181,2026-03-01,C-0765,Organico,Nequi,Completada,12,2.84
+ORD-01182,2026-03-10,C-0766,Organico,PSE,Completada,8,2.84
+ORD-01183,2026-03-19,C-0517,Meta Ads,Tarjeta,Completada,12,1.71
+ORD-01184,2026-03-28,C-0767,Paid Search,Tarjeta,Completada,9,1.71
+ORD-01185,2026-03-06,C-0768,Organico,Tarjeta,Completada,7,2.58
+ORD-01186,2026-04-16,C-0769,Paid Search,Nequi,Completada,7,0.70
+ORD-01187,2026-04-15,C-0077,Email,PSE,Completada,7,2.58
+ORD-01188,2026-04-29,C-0770,Paid Search,Tarjeta,Completada,12,2.32
+ORD-01189,2026-04-06,C-0402,Paid Search,Contraentrega,Completada,6,2.29
+ORD-01190,2026-04-23,C-0771,Mercado Libre,Mercado Pago,Completada,7,2.64
+ORD-01191,2026-04-30,C-0772,Organico,Tarjeta,Completada,10,1.39
+ORD-01192,2026-04-27,C-0285,Email,Tarjeta,Devuelta,9,2.84
+ORD-01193,2026-04-06,C-0723,Mercado Libre,Mercado Pago,Completada,6,12.98
+ORD-01194,2026-04-08,C-0773,Meta Ads,Tarjeta,Completada,12,2.84
+ORD-01195,2026-04-30,C-0233,Meta Ads,Tarjeta,Devuelta,9,2.58
+ORD-01196,2026-04-04,C-0383,Paid Search,Tarjeta,Completada,6,2.29
+ORD-01197,2026-04-20,C-0774,Organico,Contraentrega,Completada,9,0.84
+ORD-01198,2026-04-07,C-0775,Paid Search,Tarjeta,Completada,9,4.58
+ORD-01199,2026-04-11,C-0776,Paid Search,Tarjeta,Completada,7,0.81
+ORD-01200,2026-04-27,C-0777,Meta Ads,Tarjeta,Completada,8,4.70
+ORD-01201,2026-04-24,C-0778,Mercado Libre,Mercado Pago,Completada,9,2.64
+ORD-01202,2026-04-07,C-0779,Mercado Libre,Mercado Pago,Devuelta,9,2.86
+ORD-01203,2026-04-08,C-0047,Mercado Libre,Mercado Pago,Completada,11,7.92
+ORD-01204,2026-04-13,C-0780,Paid Search,Tarjeta,Completada,8,1.71
+ORD-01205,2026-04-23,C-0781,Organico,Tarjeta,Devuelta,10,0.84
+ORD-01206,2026-04-24,C-0782,Email,Contraentrega,Completada,9,0.70
+ORD-01207,2026-04-11,C-0783,Meta Ads,PSE,Completada,12,1.42
+ORD-01208,2026-04-03,C-0784,Organico,Nequi,Completada,7,2.29
+ORD-01209,2026-04-25,C-0257,Paid Search,Nequi,Devuelta,10,1.71
+ORD-01210,2026-04-20,C-0785,Meta Ads,Tarjeta,Devuelta,8,0.70
+ORD-01211,2026-04-06,C-0786,Paid Search,Tarjeta,Completada,9,0.84
+ORD-01212,2026-04-03,C-0787,Mercado Libre,Mercado Pago,Completada,6,19.58
+ORD-01213,2026-04-26,C-0003,Meta Ads,Tarjeta,Completada,6,2.58
+ORD-01214,2026-04-12,C-0571,Mercado Libre,Mercado Pago,Completada,10,5.28
+ORD-01215,2026-04-22,C-0055,Email,Nequi,Completada,8,1.42
+ORD-01216,2026-04-30,C-0435,Email,Tarjeta,Completada,6,1.42
+ORD-01217,2026-04-07,C-0788,Organico,Contraentrega,Completada,9,2.29
+ORD-01218,2026-04-02,C-0789,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-01219,2026-04-15,C-0790,Email,Tarjeta,Completada,7,0.70
+ORD-01220,2026-04-30,C-0791,Meta Ads,Tarjeta,Completada,6,2.58
+ORD-01221,2026-04-11,C-0792,Organico,PSE,Completada,8,1.42
+ORD-01222,2026-04-22,C-0313,Paid Search,Tarjeta,Completada,10,1.71
+ORD-01223,2026-04-23,C-0793,Paid Search,PSE,Completada,6,4.93
+ORD-01224,2026-04-30,C-0794,Organico,Tarjeta,Completada,12,0.84
+ORD-01225,2026-04-14,C-0161,Organico,PSE,Completada,11,4.58
+ORD-01226,2026-04-09,C-0319,Mercado Libre,Mercado Pago,Completada,11,2.64
+ORD-01227,2026-04-21,C-0795,Meta Ads,PSE,Completada,6,1.68
+ORD-01228,2026-04-15,C-0796,Meta Ads,Tarjeta,Completada,6,0.84
+ORD-01229,2026-04-03,C-0797,Meta Ads,PSE,Completada,12,1.54
+ORD-01230,2026-04-05,C-0041,Organico,Tarjeta,Completada,11,1.42
+ORD-01231,2026-04-07,C-0570,Meta Ads,Tarjeta,Completada,6,2.38
+ORD-01232,2026-04-22,C-0798,Meta Ads,Tarjeta,Completada,12,1.62
+ORD-01233,2026-04-27,C-0799,Paid Search,Tarjeta,Completada,8,1.42
+ORD-01234,2026-04-08,C-0800,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-01235,2026-04-21,C-0653,Mercado Libre,Mercado Pago,Completada,12,9.79
+ORD-01236,2026-04-15,C-0801,Paid Search,Tarjeta,Devuelta,11,2.29
+ORD-01237,2026-04-12,C-0802,Mercado Libre,Mercado Pago,Completada,10,5.39
+ORD-01238,2026-04-10,C-0102,Organico,PSE,Devuelta,6,1.42
+ORD-01239,2026-04-03,C-0803,Meta Ads,Nequi,Devuelta,10,1.71
+ORD-01240,2026-04-16,C-0804,Organico,Tarjeta,Completada,7,2.58
+ORD-01241,2026-04-28,C-0805,Paid Search,Tarjeta,Completada,7,2.84
+ORD-01242,2026-04-16,C-0806,Meta Ads,PSE,Completada,8,1.42
+ORD-01243,2026-04-18,C-0807,Organico,Tarjeta,Completada,6,1.42
+ORD-01244,2026-04-29,C-0808,Mercado Libre,Mercado Pago,Completada,12,3.19
+ORD-01245,2026-04-17,C-0809,Organico,Tarjeta,Completada,8,2.20
+ORD-01246,2026-04-20,C-0810,Paid Search,PSE,Completada,10,3.42
+ORD-01247,2026-04-01,C-0388,Paid Search,Tarjeta,Completada,6,2.29
+ORD-01248,2026-04-07,C-0811,Meta Ads,PSE,Completada,7,1.42
+ORD-01249,2026-04-16,C-0812,Meta Ads,PSE,Completada,10,4.29
+ORD-01250,2026-04-05,C-0813,Meta Ads,Tarjeta,Completada,11,1.71
+ORD-01251,2026-04-23,C-0814,Mercado Libre,Mercado Pago,Completada,9,9.79
+ORD-01252,2026-04-09,C-0815,Organico,PSE,Completada,6,5.16
+ORD-01253,2026-04-21,C-0816,Email,Nequi,Completada,7,0.84
+ORD-01254,2026-04-09,C-0452,Meta Ads,Tarjeta,Devuelta,9,1.97
+ORD-01255,2026-04-24,C-0817,Paid Search,Nequi,Devuelta,6,1.71
+ORD-01256,2026-04-08,C-0818,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-01257,2026-04-20,C-0811,Mercado Libre,Mercado Pago,Completada,11,2.42
+ORD-01258,2026-04-11,C-0819,Organico,PSE,Devuelta,9,0.70
+ORD-01259,2026-04-11,C-0439,Meta Ads,Tarjeta,Devuelta,10,1.36
+ORD-01260,2026-04-24,C-0820,Organico,Tarjeta,Completada,6,0.67
+ORD-01261,2026-04-03,C-0821,Paid Search,Tarjeta,Completada,6,5.16
+ORD-01262,2026-04-28,C-0822,Organico,PSE,Completada,6,1.42
+ORD-01263,2026-04-17,C-0823,Meta Ads,PSE,Completada,6,2.29
+ORD-01264,2026-04-27,C-0824,Paid Search,Tarjeta,Completada,10,0.70
+ORD-01265,2026-04-02,C-0150,Meta Ads,Nequi,Completada,8,5.16
+ORD-01266,2026-04-20,C-0825,Email,Contraentrega,Completada,7,2.29
+ORD-01267,2026-04-22,C-0826,Meta Ads,Tarjeta,Completada,7,1.36
+ORD-01268,2026-04-11,C-0827,Email,Tarjeta,Completada,6,1.42
+ORD-01269,2026-04-04,C-0049,Paid Search,Tarjeta,Completada,6,1.42
+ORD-01270,2026-04-03,C-0828,Organico,Tarjeta,Completada,6,2.12
+ORD-01271,2026-04-08,C-0285,Paid Search,Tarjeta,Completada,10,5.16
+ORD-01272,2026-04-04,C-0829,Mercado Libre,Mercado Pago,Completada,11,4.62
+ORD-01273,2026-04-01,C-0435,Meta Ads,PSE,Completada,12,1.42
+ORD-01274,2026-04-25,C-0830,Organico,Tarjeta,Completada,9,1.71
+ORD-01275,2026-04-23,C-0831,Paid Search,Contraentrega,Completada,9,1.39
+ORD-01276,2026-04-04,C-0703,Mercado Libre,Mercado Pago,Completada,6,2.64
+ORD-01277,2026-04-24,C-0788,Organico,PSE,Completada,10,0.84
+ORD-01278,2026-04-19,C-0832,Paid Search,Contraentrega,Completada,10,2.29
+ORD-01279,2026-04-25,C-0833,Paid Search,PSE,Devuelta,7,2.29
+ORD-01280,2026-04-20,C-0834,Organico,Contraentrega,Completada,12,0.84
+ORD-01281,2026-04-13,C-0835,Organico,Contraentrega,Completada,9,1.42
+ORD-01282,2026-04-13,C-0836,Paid Search,Tarjeta,Completada,8,2.84
+ORD-01283,2026-04-29,C-0837,Email,Contraentrega,Completada,9,1.42
+ORD-01284,2026-04-28,C-0838,Meta Ads,Tarjeta,Completada,10,2.84
+ORD-01285,2026-04-26,C-0839,Mercado Libre,Mercado Pago,Completada,6,9.79
+ORD-01286,2026-04-20,C-0606,Paid Search,Tarjeta,Completada,7,1.28
+ORD-01287,2026-04-19,C-0840,Meta Ads,Tarjeta,Completada,7,1.71
+ORD-01288,2026-04-28,C-0841,Email,PSE,Completada,11,1.71
+ORD-01289,2026-04-15,C-0842,Meta Ads,PSE,Completada,7,1.42
+ORD-01290,2026-04-11,C-0843,Paid Search,Tarjeta,Completada,9,2.58
+ORD-01291,2026-04-22,C-0062,Meta Ads,Tarjeta,Completada,8,1.68
+ORD-01292,2026-04-15,C-0844,Mercado Libre,Mercado Pago,Completada,10,10.78
+ORD-01293,2026-04-02,C-0845,Mercado Libre,Mercado Pago,Completada,6,9.79
+ORD-01294,2026-04-21,C-0846,Mercado Libre,Mercado Pago,Devuelta,9,2.64
+ORD-01295,2026-04-18,C-0825,Meta Ads,Contraentrega,Completada,7,0.70
+ORD-01296,2026-04-21,C-0847,Email,Nequi,Completada,10,0.58
+ORD-01297,2026-04-07,C-0848,Meta Ads,Tarjeta,Completada,9,3.42
+ORD-01298,2026-04-13,C-0147,Mercado Libre,Mercado Pago,Completada,7,6.49
+ORD-01299,2026-04-03,C-0077,Meta Ads,Tarjeta,Devuelta,12,1.42
+ORD-01300,2026-04-29,C-0849,Mercado Libre,Mercado Pago,Completada,12,19.58
+ORD-01301,2026-04-13,C-0850,Mercado Libre,Mercado Pago,Devuelta,11,8.69
+ORD-01302,2026-04-17,C-0851,Paid Search,PSE,Completada,11,1.42
+ORD-01303,2026-04-25,C-0840,Meta Ads,Tarjeta,Completada,11,0.84
+ORD-01304,2026-04-02,C-0852,Paid Search,Tarjeta,Devuelta,9,4.18
+ORD-01305,2026-04-07,C-0853,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-01306,2026-04-26,C-0554,Email,Tarjeta,Completada,7,0.70
+ORD-01307,2026-04-26,C-0854,Mercado Libre,Mercado Pago,Completada,12,5.28
+ORD-01308,2026-04-24,C-0280,Paid Search,Tarjeta,Completada,10,2.29
+ORD-01309,2026-04-26,C-0855,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-01310,2026-04-24,C-0856,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-01311,2026-04-21,C-0857,Organico,PSE,Completada,11,2.58
+ORD-01312,2026-04-19,C-0858,Meta Ads,Contraentrega,Completada,11,2.29
+ORD-01313,2026-04-29,C-0859,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-01314,2026-04-13,C-0860,Meta Ads,Tarjeta,Devuelta,10,1.71
+ORD-01315,2026-04-27,C-0351,Organico,Tarjeta,Completada,7,2.29
+ORD-01316,2026-04-11,C-0861,Organico,Tarjeta,Completada,7,1.42
+ORD-01317,2026-04-11,C-0613,Paid Search,Tarjeta,Completada,10,0.84
+ORD-01318,2026-04-15,C-0862,Organico,Tarjeta,Completada,7,0.70
+ORD-01319,2026-04-26,C-0288,Paid Search,Contraentrega,Devuelta,11,0.70
+ORD-01320,2026-04-26,C-0427,Email,Tarjeta,Completada,9,0.84
+ORD-01321,2026-04-13,C-0863,Meta Ads,Tarjeta,Completada,6,2.29
+ORD-01322,2026-04-13,C-0864,Mercado Libre,Mercado Pago,Completada,8,6.38
+ORD-01323,2026-04-20,C-0865,Paid Search,Tarjeta,Completada,11,1.68
+ORD-01324,2026-04-26,C-0825,Mercado Libre,Mercado Pago,Completada,8,2.64
+ORD-01325,2026-04-19,C-0866,Organico,Tarjeta,Completada,12,2.29
+ORD-01326,2026-04-11,C-0359,Mercado Libre,Mercado Pago,Completada,12,6.49
+ORD-01327,2026-04-30,C-0867,Mercado Libre,Mercado Pago,Completada,8,12.98
+ORD-01328,2026-04-26,C-0446,Paid Search,Tarjeta,Completada,12,0.70
+ORD-01329,2026-04-30,C-0868,Mercado Libre,Mercado Pago,Completada,11,3.19
+ORD-01330,2026-04-19,C-0869,Organico,PSE,Completada,10,0.70
+ORD-01331,2026-04-09,C-0870,Meta Ads,Tarjeta,Completada,9,0.61
+ORD-01332,2026-04-24,C-0871,Paid Search,Nequi,Completada,9,2.29
+ORD-01333,2026-04-18,C-0055,Paid Search,Tarjeta,Devuelta,6,1.22
+ORD-01334,2026-04-12,C-0392,Organico,Contraentrega,Completada,7,2.29
+ORD-01335,2026-04-11,C-0217,Paid Search,Tarjeta,Completada,11,1.71
+ORD-01336,2026-04-04,C-0872,Organico,Nequi,Completada,10,2.58
+ORD-01337,2026-04-12,C-0873,Paid Search,Tarjeta,Completada,12,2.20
+ORD-01338,2026-04-18,C-0076,Email,Tarjeta,Completada,10,2.29
+ORD-01339,2026-04-27,C-0874,Paid Search,Tarjeta,Completada,10,1.86
+ORD-01340,2026-04-18,C-0875,Organico,Tarjeta,Completada,11,2.29
+ORD-01341,2026-04-17,C-0876,Paid Search,Nequi,Completada,8,3.42
+ORD-01342,2026-04-26,C-0877,Organico,Contraentrega,Completada,12,1.42
+ORD-01343,2026-04-30,C-0878,Meta Ads,Tarjeta,Completada,7,4.58
+ORD-01344,2026-04-06,C-0309,Paid Search,Contraentrega,Completada,9,1.42
+ORD-01345,2026-04-28,C-0190,Mercado Libre,Mercado Pago,Completada,6,3.19
+ORD-01346,2026-04-24,C-0180,Paid Search,Tarjeta,Completada,8,2.03
+ORD-01347,2026-04-16,C-0879,Email,PSE,Completada,8,1.71
+ORD-01348,2026-04-11,C-0531,Organico,Nequi,Completada,12,1.71
+ORD-01349,2026-04-24,C-0880,Mercado Libre,Mercado Pago,Completada,8,9.79
+ORD-01350,2026-04-27,C-0881,Meta Ads,PSE,Completada,11,2.12
+ORD-01351,2026-04-07,C-0121,Email,Tarjeta,Completada,11,3.13
+ORD-01352,2026-04-27,C-0882,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-01353,2026-04-17,C-0883,Mercado Libre,Mercado Pago,Completada,9,2.75
+ORD-01354,2026-04-01,C-0884,Mercado Libre,Mercado Pago,Devuelta,7,8.69
+ORD-01355,2026-04-01,C-0885,Email,Tarjeta,Completada,10,2.58
+ORD-01356,2026-05-07,C-0886,Email,Tarjeta,Devuelta,7,2.29
+ORD-01357,2026-05-02,C-0447,Organico,Contraentrega,Completada,12,1.97
+ORD-01358,2026-05-24,C-0887,Mercado Libre,Mercado Pago,Completada,12,8.69
+ORD-01359,2026-05-04,C-0888,Mercado Libre,Mercado Pago,Completada,6,8.58
+ORD-01360,2026-05-26,C-0889,Paid Search,Tarjeta,Devuelta,6,0.75
+ORD-01361,2026-05-24,C-0277,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-01362,2026-05-21,C-0890,Meta Ads,Contraentrega,Completada,12,2.09
+ORD-01363,2026-05-03,C-0891,Meta Ads,Tarjeta,Completada,12,1.16
+ORD-01364,2026-05-02,C-0892,Mercado Libre,Mercado Pago,Devuelta,7,8.36
+ORD-01365,2026-05-13,C-0893,Email,Tarjeta,Devuelta,7,1.39
+ORD-01366,2026-05-31,C-0894,Paid Search,PSE,Devuelta,6,1.71
+ORD-01367,2026-05-15,C-0895,Meta Ads,Tarjeta,Completada,7,0.75
+ORD-01368,2026-05-30,C-0896,Paid Search,Tarjeta,Completada,9,1.22
+ORD-01369,2026-05-14,C-0897,Mercado Libre,Mercado Pago,Completada,7,4.84
+ORD-01370,2026-05-08,C-0835,Meta Ads,Tarjeta,Completada,11,1.91
+ORD-01371,2026-05-10,C-0228,Meta Ads,Tarjeta,Completada,7,2.29
+ORD-01372,2026-05-21,C-0898,Paid Search,Tarjeta,Devuelta,12,2.58
+ORD-01373,2026-05-19,C-0899,Paid Search,PSE,Completada,12,1.86
+ORD-01374,2026-05-21,C-0900,Paid Search,Tarjeta,Completada,8,3.42
+ORD-01375,2026-05-21,C-0753,Organico,PSE,Completada,12,1.71
+ORD-01376,2026-05-29,C-0891,Meta Ads,Nequi,Completada,9,1.71
+ORD-01377,2026-05-22,C-0901,Paid Search,Tarjeta,Devuelta,8,1.39
+ORD-01378,2026-05-17,C-0902,Mercado Libre,Mercado Pago,Completada,6,3.19
+ORD-01379,2026-05-08,C-0871,Meta Ads,Nequi,Completada,6,0.70
+ORD-01380,2026-05-31,C-0903,Meta Ads,Tarjeta,Completada,8,2.84
+ORD-01381,2026-05-07,C-0904,Organico,PSE,Completada,12,1.91
+ORD-01382,2026-05-18,C-0354,Mercado Libre,Mercado Pago,Devuelta,7,5.83
+ORD-01383,2026-05-10,C-0905,Mercado Libre,Mercado Pago,Completada,7,4.84
+ORD-01384,2026-05-01,C-0051,Email,PSE,Completada,8,1.42
+ORD-01385,2026-05-29,C-0906,Meta Ads,Nequi,Completada,6,1.68
+ORD-01386,2026-05-08,C-0907,Email,Contraentrega,Devuelta,8,0.84
+ORD-01387,2026-05-31,C-0908,Paid Search,Tarjeta,Completada,10,1.71
+ORD-01388,2026-05-21,C-0909,Organico,Tarjeta,Completada,6,1.28
+ORD-01389,2026-05-20,C-0910,Meta Ads,Nequi,Devuelta,7,1.33
+ORD-01390,2026-05-02,C-0345,Meta Ads,Tarjeta,Completada,11,0.78
+ORD-01391,2026-05-04,C-0911,Organico,PSE,Completada,12,2.00
+ORD-01392,2026-05-11,C-0912,Paid Search,Tarjeta,Completada,9,2.29
+ORD-01393,2026-05-22,C-0913,Meta Ads,Tarjeta,Completada,8,5.16
+ORD-01394,2026-05-04,C-0914,Organico,PSE,Devuelta,7,2.03
+ORD-01395,2026-05-11,C-0638,Paid Search,PSE,Completada,6,0.84
+ORD-01396,2026-05-10,C-0539,Paid Search,PSE,Completada,12,0.70
+ORD-01397,2026-05-30,C-0609,Email,Tarjeta,Completada,12,1.71
+ORD-01398,2026-05-28,C-0549,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-01399,2026-05-18,C-0915,Mercado Libre,Mercado Pago,Devuelta,6,2.86
+ORD-01400,2026-05-29,C-0916,Paid Search,PSE,Completada,6,2.18
+ORD-01401,2026-05-04,C-0917,Meta Ads,PSE,Completada,8,0.70
+ORD-01402,2026-05-24,C-0661,Paid Search,Nequi,Completada,12,2.00
+ORD-01403,2026-05-27,C-0918,Organico,Tarjeta,Completada,8,2.58
+ORD-01404,2026-05-24,C-0919,Mercado Libre,Mercado Pago,Completada,6,9.24
+ORD-01405,2026-05-18,C-0920,Paid Search,Tarjeta,Completada,9,2.41
+ORD-01406,2026-05-22,C-0108,Mercado Libre,Mercado Pago,Devuelta,12,5.39
+ORD-01407,2026-05-29,C-0921,Email,PSE,Completada,7,0.84
+ORD-01408,2026-05-30,C-0922,Mercado Libre,Mercado Pago,Completada,12,8.14
+ORD-01409,2026-05-02,C-0923,Meta Ads,Nequi,Completada,12,0.70
+ORD-01410,2026-05-18,C-0752,Meta Ads,PSE,Completada,12,2.84
+ORD-01411,2026-05-28,C-0924,Paid Search,Tarjeta,Completada,10,1.42
+ORD-01412,2026-05-28,C-0925,Organico,Nequi,Devuelta,7,2.29
+ORD-01413,2026-05-31,C-0926,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-01414,2026-05-30,C-0927,Mercado Libre,Mercado Pago,Devuelta,7,4.40
+ORD-01415,2026-05-04,C-0928,Mercado Libre,Mercado Pago,Completada,11,5.39
+ORD-01416,2026-05-09,C-0929,Email,Tarjeta,Completada,6,1.42
+ORD-01417,2026-05-30,C-0032,Meta Ads,Tarjeta,Completada,6,1.71
+ORD-01418,2026-05-13,C-0930,Organico,Nequi,Completada,9,2.70
+ORD-01419,2026-05-16,C-0737,Email,Tarjeta,Completada,10,2.29
+ORD-01420,2026-05-30,C-0293,Meta Ads,Tarjeta,Completada,11,1.51
+ORD-01421,2026-05-16,C-0189,Mercado Libre,Mercado Pago,Completada,9,17.38
+ORD-01422,2026-05-29,C-0931,Organico,Nequi,Completada,9,2.58
+ORD-01423,2026-05-20,C-0932,Paid Search,PSE,Completada,8,0.70
+ORD-01424,2026-05-19,C-0933,Paid Search,Tarjeta,Completada,9,2.29
+ORD-01425,2026-05-26,C-0934,Meta Ads,Tarjeta,Completada,11,0.61
+ORD-01426,2026-05-25,C-0935,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-01427,2026-05-25,C-0936,Organico,Tarjeta,Completada,10,2.20
+ORD-01428,2026-05-25,C-0471,Meta Ads,Tarjeta,Completada,12,1.71
+ORD-01429,2026-05-10,C-0937,Paid Search,Nequi,Completada,9,1.39
+ORD-01430,2026-05-08,C-0753,Paid Search,PSE,Devuelta,10,2.23
+ORD-01431,2026-05-27,C-0938,Mercado Libre,Mercado Pago,Devuelta,6,3.19
+ORD-01432,2026-05-06,C-0939,Organico,Tarjeta,Completada,7,2.29
+ORD-01433,2026-05-24,C-0494,Paid Search,Contraentrega,Completada,12,2.29
+ORD-01434,2026-05-01,C-0940,Mercado Libre,Mercado Pago,Completada,11,2.20
+ORD-01435,2026-05-27,C-0462,Email,Tarjeta,Completada,9,1.62
+ORD-01436,2026-05-25,C-0941,Email,Tarjeta,Completada,10,0.73
+ORD-01437,2026-05-11,C-0942,Mercado Libre,Mercado Pago,Completada,9,6.49
+ORD-01438,2026-05-08,C-0943,Email,Tarjeta,Completada,12,0.84
+ORD-01439,2026-05-26,C-0944,Meta Ads,PSE,Completada,6,1.71
+ORD-01440,2026-05-19,C-0945,Organico,Tarjeta,Devuelta,7,3.74
+ORD-01441,2026-05-09,C-0946,Organico,Tarjeta,Completada,9,0.84
+ORD-01442,2026-05-12,C-0147,Mercado Libre,Mercado Pago,Completada,8,8.80
+ORD-01443,2026-05-26,C-0947,Mercado Libre,Mercado Pago,Completada,11,7.48
+ORD-01444,2026-05-10,C-0477,Organico,Contraentrega,Completada,11,1.71
+ORD-01445,2026-05-29,C-0948,Meta Ads,PSE,Devuelta,6,1.54
+ORD-01446,2026-05-08,C-0949,Paid Search,Nequi,Completada,10,2.58
+ORD-01447,2026-05-31,C-0950,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-01448,2026-05-23,C-0951,Email,PSE,Completada,10,3.42
+ORD-01449,2026-05-14,C-0933,Meta Ads,Tarjeta,Completada,9,2.12
+ORD-01450,2026-05-16,C-0952,Organico,Tarjeta,Completada,11,0.81
+ORD-01451,2026-05-15,C-0663,Mercado Libre,Mercado Pago,Completada,12,6.49
+ORD-01452,2026-05-14,C-0953,Paid Search,PSE,Completada,10,1.42
+ORD-01453,2026-05-15,C-0101,Meta Ads,Tarjeta,Completada,9,1.33
+ORD-01454,2026-05-03,C-0954,Mercado Libre,Mercado Pago,Completada,11,3.19
+ORD-01455,2026-05-19,C-0377,Organico,Tarjeta,Devuelta,12,0.70
+ORD-01456,2026-05-23,C-0955,Mercado Libre,Mercado Pago,Completada,12,17.38
+ORD-01457,2026-05-04,C-0956,Organico,PSE,Completada,12,1.94
+ORD-01458,2026-05-13,C-0957,Organico,Tarjeta,Completada,11,0.70
+ORD-01459,2026-05-13,C-0080,Mercado Libre,Mercado Pago,Completada,6,8.69
+ORD-01460,2026-05-01,C-0958,Mercado Libre,Mercado Pago,Completada,9,5.50
+ORD-01461,2026-05-03,C-0157,Paid Search,Tarjeta,Completada,8,1.48
+ORD-01462,2026-05-26,C-0953,Organico,Contraentrega,Completada,6,2.29
+ORD-01463,2026-05-25,C-0959,Organico,Tarjeta,Completada,8,1.68
+ORD-01464,2026-05-04,C-0960,Meta Ads,Tarjeta,Completada,9,0.70
+ORD-01465,2026-05-23,C-0961,Paid Search,Nequi,Completada,10,1.71
+ORD-01466,2026-05-06,C-0962,Organico,Tarjeta,Completada,10,2.29
+ORD-01467,2026-05-24,C-0963,Organico,Contraentrega,Completada,9,2.58
+ORD-01468,2026-05-29,C-0244,Organico,Tarjeta,Completada,11,2.23
+ORD-01469,2026-05-28,C-0422,Mercado Libre,Mercado Pago,Devuelta,6,15.40
+ORD-01470,2026-05-30,C-0964,Mercado Libre,Mercado Pago,Completada,6,14.19
+ORD-01471,2026-05-01,C-0965,Paid Search,Tarjeta,Completada,8,2.58
+ORD-01472,2026-05-18,C-0966,Paid Search,PSE,Completada,10,2.58
+ORD-01473,2026-05-08,C-0967,Paid Search,PSE,Completada,10,2.84
+ORD-01474,2026-05-22,C-0906,Meta Ads,Tarjeta,Completada,8,1.54
+ORD-01475,2026-05-19,C-0968,Organico,Tarjeta,Completada,7,1.31
+ORD-01476,2026-05-30,C-0837,Organico,Contraentrega,Completada,12,4.21
+ORD-01477,2026-05-14,C-0969,Paid Search,Tarjeta,Completada,9,1.31
+ORD-01478,2026-05-09,C-0898,Meta Ads,Nequi,Devuelta,11,0.70
+ORD-01479,2026-05-11,C-0970,Email,Nequi,Completada,10,4.58
+ORD-01480,2026-05-12,C-0505,Mercado Libre,Mercado Pago,Completada,11,8.69
+ORD-01481,2026-05-28,C-0971,Meta Ads,PSE,Completada,11,4.58
+ORD-01482,2026-05-09,C-0631,Organico,Tarjeta,Completada,10,1.31
+ORD-01483,2026-05-10,C-0221,Meta Ads,Tarjeta,Completada,6,1.28
+ORD-01484,2026-05-30,C-0315,Mercado Libre,Mercado Pago,Completada,9,2.86
+ORD-01485,2026-05-15,C-0972,Mercado Libre,Mercado Pago,Completada,11,7.26
+ORD-01486,2026-05-15,C-0069,Organico,Tarjeta,Devuelta,7,0.84
+ORD-01487,2026-05-04,C-0973,Paid Search,Tarjeta,Devuelta,12,2.41
+ORD-01488,2026-05-12,C-0911,Organico,PSE,Completada,12,1.42
+ORD-01489,2026-05-04,C-0974,Organico,Tarjeta,Devuelta,10,1.42
+ORD-01490,2026-05-03,C-0975,Paid Search,Tarjeta,Completada,12,0.70
+ORD-01491,2026-05-06,C-0976,Organico,Nequi,Completada,10,1.71
+ORD-01492,2026-05-12,C-0977,Organico,Tarjeta,Completada,7,0.84
+ORD-01493,2026-05-31,C-0925,Meta Ads,PSE,Completada,8,0.70
+ORD-01494,2026-05-06,C-0593,Organico,Tarjeta,Completada,11,1.62
+ORD-01495,2026-05-22,C-0978,Meta Ads,Contraentrega,Completada,7,2.84
+ORD-01496,2026-05-07,C-0979,Meta Ads,Contraentrega,Completada,6,1.97
+ORD-01497,2026-05-27,C-0980,Paid Search,Tarjeta,Completada,8,2.29
+ORD-01498,2026-05-31,C-0981,Meta Ads,Tarjeta,Devuelta,12,0.84
+ORD-01499,2026-05-18,C-0982,Email,PSE,Completada,8,0.70
+ORD-01500,2026-05-28,C-0983,Email,Nequi,Completada,9,0.84
+ORD-01501,2026-05-14,C-0984,Organico,Tarjeta,Completada,11,2.29
+ORD-01502,2026-05-13,C-0693,Meta Ads,Tarjeta,Completada,9,0.70
+ORD-01503,2026-05-07,C-0689,Mercado Libre,Mercado Pago,Completada,7,7.15
+ORD-01504,2026-05-10,C-0985,Organico,Tarjeta,Completada,7,2.32
+ORD-01505,2026-05-22,C-0770,Email,Tarjeta,Devuelta,12,2.29
+ORD-01506,2026-05-22,C-0986,Mercado Libre,Mercado Pago,Completada,6,15.29
+ORD-01507,2026-05-31,C-0987,Paid Search,PSE,Completada,10,2.58
+ORD-01508,2026-05-10,C-0773,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-01509,2026-05-19,C-0988,Paid Search,PSE,Completada,12,0.84
+ORD-01510,2026-05-06,C-0989,Organico,Tarjeta,Completada,11,0.61
+ORD-01511,2026-05-26,C-0356,Organico,Nequi,Devuelta,6,2.15
+ORD-01512,2026-05-24,C-0812,Mercado Libre,Mercado Pago,Completada,11,12.98
+ORD-01513,2026-05-08,C-0313,Mercado Libre,Mercado Pago,Completada,11,3.19
+ORD-01514,2026-05-30,C-0990,Paid Search,Tarjeta,Completada,11,1.16
+ORD-01515,2026-05-12,C-0991,Mercado Libre,Mercado Pago,Completada,6,3.19
+ORD-01516,2026-05-07,C-0992,Paid Search,Tarjeta,Completada,10,0.73
+ORD-01517,2026-05-12,C-0993,Mercado Libre,Mercado Pago,Completada,9,2.31
+ORD-01518,2026-05-14,C-0994,Paid Search,Tarjeta,Devuelta,9,2.58
+ORD-01519,2026-05-03,C-0463,Organico,Tarjeta,Completada,11,1.19
+ORD-01520,2026-05-22,C-0995,Mercado Libre,Mercado Pago,Completada,9,8.69
+ORD-01521,2026-05-10,C-0996,Paid Search,Tarjeta,Devuelta,11,1.42
+ORD-01522,2026-05-01,C-0997,Meta Ads,Contraentrega,Completada,11,1.51
+ORD-01523,2026-05-02,C-0998,Organico,Tarjeta,Completada,12,1.42
+ORD-01524,2026-05-18,C-0142,Organico,PSE,Completada,7,1.42
+ORD-01525,2026-05-25,C-0917,Paid Search,Contraentrega,Devuelta,10,4.67
+ORD-01526,2026-05-04,C-0999,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-01527,2026-05-01,C-1000,Paid Search,Nequi,Devuelta,10,1.31
+ORD-01528,2026-05-20,C-0193,Organico,PSE,Completada,11,2.58
+ORD-01529,2026-05-30,C-1001,Organico,Tarjeta,Completada,10,2.81
+ORD-01530,2026-05-31,C-1002,Paid Search,Tarjeta,Completada,8,0.84
+ORD-01531,2026-05-26,C-1003,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-01532,2026-05-29,C-1004,Email,Contraentrega,Completada,11,0.78
+ORD-01533,2026-05-05,C-0758,Meta Ads,Tarjeta,Completada,6,1.25
+ORD-01534,2026-05-18,C-0580,Paid Search,Tarjeta,Completada,6,1.71
+ORD-01535,2026-05-26,C-1005,Organico,Tarjeta,Completada,9,0.67
+ORD-01536,2026-05-26,C-1006,Meta Ads,Tarjeta,Completada,6,2.29
+ORD-01537,2026-05-19,C-1007,Organico,PSE,Completada,10,0.84
+ORD-01538,2026-05-31,C-1008,Paid Search,Tarjeta,Completada,6,1.42
+ORD-01539,2026-05-28,C-1009,Mercado Libre,Mercado Pago,Devuelta,11,5.06
+ORD-01540,2026-05-04,C-1010,Meta Ads,PSE,Completada,6,1.54
+ORD-01541,2026-05-10,C-0181,Paid Search,Tarjeta,Completada,9,2.58
+ORD-01542,2026-05-10,C-1011,Meta Ads,Tarjeta,Devuelta,9,4.58
+ORD-01543,2026-05-04,C-0298,Email,Tarjeta,Completada,12,0.84
+ORD-01544,2026-05-10,C-1012,Paid Search,Tarjeta,Completada,7,0.84
+ORD-01545,2026-05-18,C-1013,Paid Search,Contraentrega,Completada,10,2.29
+ORD-01546,2026-05-29,C-1014,Organico,Tarjeta,Completada,6,2.20
+ORD-01547,2026-05-05,C-1015,Paid Search,Tarjeta,Completada,7,1.68
+ORD-01548,2026-05-03,C-1016,Paid Search,Tarjeta,Devuelta,6,0.84
+ORD-01549,2026-05-17,C-1017,Organico,Nequi,Completada,9,0.70
+ORD-01550,2026-05-10,C-1018,Mercado Libre,Mercado Pago,Completada,12,9.79
+ORD-01551,2026-05-10,C-0667,Mercado Libre,Mercado Pago,Devuelta,7,9.79
+ORD-01552,2026-05-25,C-1019,Paid Search,Tarjeta,Completada,7,0.78
+ORD-01553,2026-05-10,C-1020,Meta Ads,Tarjeta,Devuelta,11,1.42
+ORD-01554,2026-05-16,C-0983,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-01555,2026-05-28,C-1021,Meta Ads,Contraentrega,Completada,9,2.29
+ORD-01556,2026-05-07,C-1022,Organico,Tarjeta,Completada,12,1.42
+ORD-01557,2026-05-13,C-0520,Meta Ads,Tarjeta,Completada,6,1.91
+ORD-01558,2026-05-12,C-1023,Meta Ads,Nequi,Completada,9,0.78
+ORD-01559,2026-05-25,C-1024,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-01560,2026-05-25,C-1025,Email,Contraentrega,Completada,11,2.29
+ORD-01561,2026-05-15,C-1026,Meta Ads,Tarjeta,Completada,12,2.29
+ORD-01562,2026-05-31,C-1027,Organico,Tarjeta,Completada,10,1.68
+ORD-01563,2026-05-07,C-0789,Meta Ads,Tarjeta,Completada,6,2.58
+ORD-01564,2026-05-25,C-1028,Paid Search,Tarjeta,Completada,12,2.29
+ORD-01565,2026-05-22,C-1029,Email,Tarjeta,Completada,10,2.29
+ORD-01566,2026-05-13,C-1030,Email,Tarjeta,Completada,10,2.84
+ORD-01567,2026-05-16,C-1031,Organico,Tarjeta,Completada,6,1.22
+ORD-01568,2026-05-02,C-1032,Meta Ads,Tarjeta,Completada,11,2.29
+ORD-01569,2026-05-28,C-1033,Paid Search,Tarjeta,Completada,10,5.16
+ORD-01570,2026-05-04,C-1034,Mercado Libre,Mercado Pago,Completada,6,9.79
+ORD-01571,2026-05-14,C-1035,Meta Ads,Tarjeta,Completada,9,0.70
+ORD-01572,2026-05-03,C-1036,Mercado Libre,Mercado Pago,Completada,11,8.69
+ORD-01573,2026-05-11,C-1037,Organico,Tarjeta,Completada,10,0.67
+ORD-01574,2026-05-12,C-0108,Paid Search,Tarjeta,Devuelta,6,2.09
+ORD-01575,2026-05-23,C-0163,Meta Ads,Tarjeta,Completada,11,1.33
+ORD-01576,2026-05-08,C-0583,Paid Search,Tarjeta,Completada,11,2.58
+ORD-01577,2026-05-12,C-0272,Meta Ads,Nequi,Completada,8,1.71
+ORD-01578,2026-05-04,C-1038,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-01579,2026-05-29,C-1039,Paid Search,Tarjeta,Completada,7,2.84
+ORD-01580,2026-06-05,C-0475,Organico,Tarjeta,Completada,10,2.29
+ORD-01581,2026-06-21,C-1040,Organico,Nequi,Completada,7,2.58
+ORD-01582,2026-06-08,C-0156,Paid Search,PSE,Completada,9,2.84
+ORD-01583,2026-06-26,C-1026,Paid Search,Tarjeta,Completada,11,0.84
+ORD-01584,2026-06-15,C-1041,Meta Ads,PSE,Completada,6,1.31
+ORD-01585,2026-06-06,C-1042,Meta Ads,Tarjeta,Completada,7,2.58
+ORD-01586,2026-06-02,C-1043,Organico,Tarjeta,Devuelta,9,1.68
+ORD-01587,2026-06-11,C-0127,Mercado Libre,Mercado Pago,Completada,10,9.79
+ORD-01588,2026-06-05,C-1044,Organico,Tarjeta,Completada,8,1.71
+ORD-01589,2026-06-17,C-1045,Meta Ads,Tarjeta,Completada,10,1.71
+ORD-01590,2026-06-01,C-1046,Meta Ads,Nequi,Completada,9,3.42
+ORD-01591,2026-06-23,C-1047,Organico,Tarjeta,Completada,9,2.12
+ORD-01592,2026-06-29,C-1048,Meta Ads,Tarjeta,Completada,8,1.42
+ORD-01593,2026-06-14,C-0488,Paid Search,Nequi,Completada,8,0.84
+ORD-01594,2026-06-02,C-1009,Organico,Tarjeta,Completada,8,1.42
+ORD-01595,2026-06-29,C-0062,Meta Ads,Tarjeta,Completada,7,4.58
+ORD-01596,2026-06-25,C-1047,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-01597,2026-06-24,C-1049,Organico,Nequi,Devuelta,12,2.58
+ORD-01598,2026-06-20,C-0143,Organico,Tarjeta,Completada,8,1.68
+ORD-01599,2026-06-15,C-1050,Meta Ads,PSE,Completada,10,2.06
+ORD-01600,2026-06-27,C-1051,Meta Ads,PSE,Completada,8,0.70
+ORD-01601,2026-06-05,C-0625,Meta Ads,PSE,Completada,7,0.78
+ORD-01602,2026-06-29,C-1052,Paid Search,PSE,Completada,10,2.58
+ORD-01603,2026-06-19,C-1053,Meta Ads,Contraentrega,Devuelta,7,1.68
+ORD-01604,2026-06-03,C-0617,Meta Ads,Tarjeta,Completada,9,2.29
+ORD-01605,2026-06-16,C-0246,Paid Search,Tarjeta,Completada,6,2.18
+ORD-01606,2026-06-20,C-1054,Mercado Libre,Mercado Pago,Completada,6,3.19
+ORD-01607,2026-06-15,C-0956,Organico,Nequi,Completada,11,2.29
+ORD-01608,2026-06-20,C-1055,Meta Ads,Tarjeta,Completada,9,2.29
+ORD-01609,2026-06-09,C-1056,Organico,Tarjeta,Completada,8,2.29
+ORD-01610,2026-06-01,C-1057,Mercado Libre,Mercado Pago,Completada,7,3.19
+ORD-01611,2026-06-03,C-1058,Email,Nequi,Completada,7,4.58
+ORD-01612,2026-06-24,C-1059,Paid Search,Tarjeta,Completada,8,0.70
+ORD-01613,2026-06-18,C-1060,Meta Ads,PSE,Completada,9,2.84
+ORD-01614,2026-06-24,C-1061,Mercado Libre,Mercado Pago,Completada,11,2.64
+ORD-01615,2026-06-13,C-1062,Mercado Libre,Mercado Pago,Completada,8,5.28
+ORD-01616,2026-06-23,C-1063,Paid Search,Contraentrega,Completada,12,2.29
+ORD-01617,2026-06-16,C-0866,Meta Ads,Nequi,Completada,12,1.68
+ORD-01618,2026-06-22,C-1064,Paid Search,Tarjeta,Completada,9,1.42
+ORD-01619,2026-06-04,C-1065,Meta Ads,Tarjeta,Completada,9,1.68
+ORD-01620,2026-06-13,C-1066,Meta Ads,Tarjeta,Completada,12,2.29
+ORD-01621,2026-06-10,C-0436,Paid Search,Tarjeta,Completada,12,1.42
+ORD-01622,2026-06-02,C-0623,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-01623,2026-06-16,C-0370,Paid Search,PSE,Completada,8,0.70
+ORD-01624,2026-06-04,C-1067,Paid Search,Tarjeta,Completada,6,1.36
+ORD-01625,2026-06-29,C-0356,Organico,Nequi,Completada,6,1.42
+ORD-01626,2026-06-28,C-1068,Organico,Tarjeta,Completada,11,0.70
+ORD-01627,2026-06-30,C-1068,Mercado Libre,Mercado Pago,Completada,10,12.98
+ORD-01628,2026-06-27,C-1069,Paid Search,Tarjeta,Devuelta,8,5.16
+ORD-01629,2026-06-11,C-1070,Paid Search,Tarjeta,Completada,10,0.70
+ORD-01630,2026-06-30,C-0254,Organico,Tarjeta,Completada,7,0.70
+ORD-01631,2026-06-25,C-1071,Paid Search,Tarjeta,Completada,11,1.68
+ORD-01632,2026-06-28,C-0585,Organico,Tarjeta,Completada,6,2.29
+ORD-01633,2026-06-01,C-0534,Paid Search,Tarjeta,Completada,6,1.71
+ORD-01634,2026-06-15,C-1072,Paid Search,Tarjeta,Completada,8,1.42
+ORD-01635,2026-06-24,C-1073,Meta Ads,Tarjeta,Completada,7,1.68
+ORD-01636,2026-06-05,C-1074,Meta Ads,Tarjeta,Completada,8,0.70
+ORD-01637,2026-06-05,C-1075,Email,Tarjeta,Completada,7,1.19
+ORD-01638,2026-06-03,C-1076,Organico,Tarjeta,Completada,8,0.84
+ORD-01639,2026-06-24,C-0357,Mercado Libre,Mercado Pago,Devuelta,6,5.28
+ORD-01640,2026-06-26,C-1077,Organico,Tarjeta,Completada,12,0.70
+ORD-01641,2026-06-22,C-1078,Organico,Nequi,Completada,12,1.42
+ORD-01642,2026-06-28,C-1079,Email,Tarjeta,Completada,10,2.58
+ORD-01643,2026-06-02,C-1080,Email,PSE,Completada,6,0.84
+ORD-01644,2026-06-16,C-1081,Email,Tarjeta,Completada,8,1.68
+ORD-01645,2026-06-29,C-0714,Mercado Libre,Mercado Pago,Completada,10,9.79
+ORD-01646,2026-06-23,C-1082,Meta Ads,PSE,Completada,8,2.84
+ORD-01647,2026-06-06,C-1083,Paid Search,Tarjeta,Completada,7,2.29
+ORD-01648,2026-06-21,C-0349,Meta Ads,Tarjeta,Completada,12,2.06
+ORD-01649,2026-06-12,C-0707,Meta Ads,Tarjeta,Completada,11,1.71
+ORD-01650,2026-06-12,C-1084,Paid Search,Tarjeta,Completada,6,1.71
+ORD-01651,2026-06-26,C-1085,Meta Ads,Tarjeta,Devuelta,7,2.52
+ORD-01652,2026-06-29,C-1086,Meta Ads,Tarjeta,Completada,12,1.42
+ORD-01653,2026-06-23,C-1087,Paid Search,Tarjeta,Devuelta,6,4.58
+ORD-01654,2026-06-10,C-1088,Mercado Libre,Mercado Pago,Completada,10,6.38
+ORD-01655,2026-06-07,C-0794,Meta Ads,Nequi,Completada,7,1.57
+ORD-01656,2026-06-07,C-1089,Meta Ads,Nequi,Devuelta,11,5.16
+ORD-01657,2026-06-20,C-0987,Meta Ads,PSE,Completada,8,0.64
+ORD-01658,2026-06-09,C-1090,Meta Ads,Tarjeta,Completada,10,1.33
+ORD-01659,2026-06-25,C-0965,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-01660,2026-06-23,C-1091,Paid Search,PSE,Completada,9,1.71
+ORD-01661,2026-06-08,C-1092,Mercado Libre,Mercado Pago,Completada,12,5.39
+ORD-01662,2026-06-06,C-1093,Mercado Libre,Mercado Pago,Completada,9,3.19
+ORD-01663,2026-06-05,C-1094,Meta Ads,Nequi,Completada,9,0.70
+ORD-01664,2026-06-06,C-1095,Organico,Tarjeta,Completada,12,0.84
+ORD-01665,2026-06-01,C-0205,Paid Search,Tarjeta,Completada,7,2.29
+ORD-01666,2026-06-25,C-0663,Meta Ads,Tarjeta,Completada,9,1.71
+ORD-01667,2026-06-02,C-1096,Meta Ads,Tarjeta,Completada,8,1.42
+ORD-01668,2026-06-19,C-0651,Paid Search,Tarjeta,Completada,9,0.70
+ORD-01669,2026-06-15,C-0652,Meta Ads,Tarjeta,Completada,8,1.71
+ORD-01670,2026-06-20,C-0492,Email,Tarjeta,Completada,8,0.84
+ORD-01671,2026-06-27,C-1097,Organico,Tarjeta,Completada,8,1.71
+ORD-01672,2026-06-15,C-0159,Mercado Libre,Mercado Pago,Completada,10,2.64
+ORD-01673,2026-06-25,C-0237,Mercado Libre,Mercado Pago,Completada,6,17.38
+ORD-01674,2026-06-21,C-1098,Meta Ads,Tarjeta,Completada,12,2.84
+ORD-01675,2026-06-04,C-1099,Paid Search,Tarjeta,Completada,7,4.58
+ORD-01676,2026-06-02,C-1100,Organico,Tarjeta,Completada,10,2.58
+ORD-01677,2026-06-21,C-1101,Organico,Tarjeta,Completada,8,1.39
+ORD-01678,2026-06-12,C-1102,Email,Tarjeta,Completada,10,1.42
+ORD-01679,2026-06-07,C-1103,Email,Nequi,Completada,9,2.84
+ORD-01680,2026-06-05,C-1104,Meta Ads,Tarjeta,Completada,9,1.62
+ORD-01681,2026-06-19,C-0326,Paid Search,Contraentrega,Completada,6,1.42
+ORD-01682,2026-06-24,C-1105,Organico,Contraentrega,Completada,12,2.84
+ORD-01683,2026-06-04,C-1106,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-01684,2026-06-03,C-0607,Paid Search,Nequi,Completada,8,0.84
+ORD-01685,2026-06-15,C-0660,Organico,PSE,Completada,11,1.71
+ORD-01686,2026-06-12,C-1107,Mercado Libre,Mercado Pago,Completada,6,5.39
+ORD-01687,2026-06-15,C-1108,Meta Ads,PSE,Completada,9,0.75
+ORD-01688,2026-06-17,C-0316,Email,Nequi,Completada,10,1.42
+ORD-01689,2026-06-04,C-1109,Paid Search,Tarjeta,Completada,7,0.84
+ORD-01690,2026-06-18,C-0695,Email,PSE,Devuelta,10,3.42
+ORD-01691,2026-06-25,C-1110,Paid Search,Tarjeta,Completada,8,0.84
+ORD-01692,2026-06-12,C-0797,Meta Ads,Tarjeta,Completada,8,1.42
+ORD-01693,2026-06-12,C-1111,Meta Ads,PSE,Completada,9,2.29
+ORD-01694,2026-06-01,C-1112,Meta Ads,Tarjeta,Completada,10,1.42
+ORD-01695,2026-06-19,C-1113,Paid Search,Tarjeta,Completada,7,1.28
+ORD-01696,2026-06-18,C-1114,Paid Search,Tarjeta,Completada,12,0.70
+ORD-01697,2026-06-20,C-0267,Organico,Tarjeta,Completada,7,5.16
+ORD-01698,2026-06-23,C-1115,Mercado Libre,Mercado Pago,Completada,10,6.49
+ORD-01699,2026-06-04,C-1116,Meta Ads,Contraentrega,Devuelta,11,2.29
+ORD-01700,2026-06-06,C-1117,Organico,PSE,Completada,7,0.84
+ORD-01701,2026-06-29,C-1118,Mercado Libre,Mercado Pago,Completada,11,19.58
+ORD-01702,2026-06-13,C-0986,Meta Ads,PSE,Devuelta,12,0.70
+ORD-01703,2026-06-11,C-1119,Email,Contraentrega,Completada,11,0.84
+ORD-01704,2026-06-18,C-1120,Meta Ads,Tarjeta,Completada,8,0.84
+ORD-01705,2026-06-27,C-1121,Email,Tarjeta,Completada,9,2.26
+ORD-01706,2026-06-09,C-1122,Meta Ads,PSE,Devuelta,6,1.42
+ORD-01707,2026-06-25,C-1123,Email,Tarjeta,Completada,6,1.42
+ORD-01708,2026-06-21,C-1072,Organico,Contraentrega,Completada,9,1.71
+ORD-01709,2026-06-10,C-1124,Paid Search,PSE,Completada,8,1.42
+ORD-01710,2026-06-28,C-1125,Meta Ads,Tarjeta,Completada,10,1.71
+ORD-01711,2026-06-23,C-0657,Mercado Libre,Mercado Pago,Completada,10,8.69
+ORD-01712,2026-06-30,C-0057,Paid Search,Nequi,Completada,12,2.58
+ORD-01713,2026-06-06,C-0902,Paid Search,Tarjeta,Completada,8,1.94
+ORD-01714,2026-06-02,C-1126,Paid Search,Tarjeta,Completada,12,2.58
+ORD-01715,2026-06-23,C-0449,Meta Ads,PSE,Completada,7,5.16
+ORD-01716,2026-06-15,C-1127,Meta Ads,Tarjeta,Completada,7,0.70
+ORD-01717,2026-06-18,C-1128,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-01718,2026-06-23,C-0318,Mercado Libre,Mercado Pago,Completada,12,3.19
+ORD-01719,2026-06-28,C-1129,Mercado Libre,Mercado Pago,Completada,6,12.98
+ORD-01720,2026-06-27,C-1130,Mercado Libre,Mercado Pago,Completada,12,5.39
+ORD-01721,2026-06-29,C-0125,Email,Contraentrega,Completada,7,0.61
+ORD-01722,2026-06-18,C-1131,Mercado Libre,Mercado Pago,Devuelta,11,5.39
+ORD-01723,2026-06-07,C-1132,Paid Search,Nequi,Completada,6,4.58
+ORD-01724,2026-06-21,C-1133,Paid Search,Nequi,Completada,7,1.42
+ORD-01725,2026-06-24,C-1134,Paid Search,PSE,Completada,8,0.84
+ORD-01726,2026-06-27,C-0217,Meta Ads,Contraentrega,Completada,12,1.42
+ORD-01727,2026-06-10,C-1135,Meta Ads,Contraentrega,Completada,7,4.58
+ORD-01728,2026-06-20,C-1136,Meta Ads,Tarjeta,Completada,11,2.58
+ORD-01729,2026-06-14,C-1137,Mercado Libre,Mercado Pago,Completada,7,2.75
+ORD-01730,2026-06-20,C-0052,Paid Search,Contraentrega,Completada,9,0.84
+ORD-01731,2026-06-30,C-0063,Paid Search,Nequi,Completada,11,2.58
+ORD-01732,2026-06-19,C-0119,Organico,PSE,Completada,7,3.02
+ORD-01733,2026-06-04,C-1138,Organico,Nequi,Devuelta,8,1.42
+ORD-01734,2026-06-28,C-1139,Organico,Tarjeta,Completada,8,1.71
+ORD-01735,2026-06-12,C-1140,Mercado Libre,Mercado Pago,Completada,6,2.64
+ORD-01736,2026-06-04,C-1141,Paid Search,Tarjeta,Completada,12,0.70
+ORD-01737,2026-06-06,C-1142,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-01738,2026-06-20,C-1143,Organico,PSE,Completada,9,1.42
+ORD-01739,2026-06-28,C-1144,Paid Search,Tarjeta,Completada,9,0.70
+ORD-01740,2026-06-27,C-0129,Mercado Libre,Mercado Pago,Completada,7,2.64
+ORD-01741,2026-06-03,C-1145,Paid Search,PSE,Completada,12,2.84
+ORD-01742,2026-06-16,C-0920,Meta Ads,Tarjeta,Completada,8,1.39
+ORD-01743,2026-06-14,C-0972,Meta Ads,Tarjeta,Completada,11,2.84
+ORD-01744,2026-06-02,C-1146,Mercado Libre,Mercado Pago,Completada,11,12.98
+ORD-01745,2026-06-07,C-1147,Mercado Libre,Mercado Pago,Completada,8,9.13
+ORD-01746,2026-06-10,C-1148,Organico,Tarjeta,Completada,7,2.29
+ORD-01747,2026-06-17,C-1149,Paid Search,Nequi,Completada,8,1.71
+ORD-01748,2026-06-14,C-0499,Organico,Tarjeta,Completada,10,1.68
+ORD-01749,2026-06-28,C-0978,Mercado Libre,Mercado Pago,Completada,11,6.38
+ORD-01750,2026-06-30,C-1150,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-01751,2026-06-19,C-1151,Paid Search,Tarjeta,Completada,9,2.58
+ORD-01752,2026-06-03,C-0841,Meta Ads,PSE,Completada,9,1.71
+ORD-01753,2026-06-11,C-1152,Meta Ads,Tarjeta,Completada,6,1.71
+ORD-01754,2026-06-07,C-1070,Meta Ads,Tarjeta,Completada,11,0.84
+ORD-01755,2026-06-04,C-1153,Meta Ads,Tarjeta,Completada,9,2.29
+ORD-01756,2026-06-06,C-0334,Organico,Nequi,Completada,7,2.84
+ORD-01757,2026-07-11,C-1154,Mercado Libre,Mercado Pago,Completada,10,10.78
+ORD-01758,2026-07-18,C-1155,Email,PSE,Completada,9,1.42
+ORD-01759,2026-07-06,C-0945,Meta Ads,Contraentrega,Completada,8,0.70
+ORD-01760,2026-07-18,C-0578,Organico,Tarjeta,Devuelta,10,1.42
+ORD-01761,2026-07-31,C-1104,Meta Ads,Nequi,Completada,9,1.68
+ORD-01762,2026-07-20,C-0685,Mercado Libre,Mercado Pago,Completada,7,7.48
+ORD-01763,2026-07-02,C-1156,Meta Ads,Tarjeta,Completada,7,3.42
+ORD-01764,2026-07-08,C-1157,Organico,Tarjeta,Completada,7,0.84
+ORD-01765,2026-07-20,C-1158,Organico,PSE,Devuelta,9,0.70
+ORD-01766,2026-07-10,C-1159,Organico,Tarjeta,Devuelta,11,0.70
+ORD-01767,2026-07-24,C-0524,Organico,Tarjeta,Completada,10,0.70
+ORD-01768,2026-07-25,C-1125,Organico,Tarjeta,Completada,6,1.94
+ORD-01769,2026-07-03,C-1160,Email,PSE,Completada,6,1.68
+ORD-01770,2026-07-17,C-1161,Meta Ads,Tarjeta,Completada,6,2.00
+ORD-01771,2026-07-02,C-1162,Meta Ads,PSE,Completada,9,2.58
+ORD-01772,2026-07-04,C-1163,Organico,Tarjeta,Completada,11,0.64
+ORD-01773,2026-07-09,C-0333,Paid Search,Nequi,Completada,7,2.58
+ORD-01774,2026-07-24,C-1164,Paid Search,Tarjeta,Completada,6,1.42
+ORD-01775,2026-07-03,C-0606,Meta Ads,Nequi,Completada,11,2.09
+ORD-01776,2026-07-19,C-0700,Paid Search,Contraentrega,Completada,10,4.15
+ORD-01777,2026-07-13,C-1165,Paid Search,PSE,Completada,12,1.71
+ORD-01778,2026-07-30,C-1166,Paid Search,Contraentrega,Completada,11,1.97
+ORD-01779,2026-07-21,C-1167,Meta Ads,Tarjeta,Completada,9,0.64
+ORD-01780,2026-07-26,C-1168,Mercado Libre,Mercado Pago,Completada,11,19.58
+ORD-01781,2026-07-26,C-0505,Email,Tarjeta,Completada,7,0.84
+ORD-01782,2026-07-10,C-0119,Meta Ads,Tarjeta,Completada,11,3.42
+ORD-01783,2026-07-12,C-1169,Paid Search,Tarjeta,Completada,8,2.58
+ORD-01784,2026-07-19,C-0475,Meta Ads,PSE,Completada,6,0.84
+ORD-01785,2026-07-05,C-0867,Paid Search,Tarjeta,Completada,8,1.68
+ORD-01786,2026-07-20,C-0067,Paid Search,Tarjeta,Completada,10,0.70
+ORD-01787,2026-07-15,C-0975,Organico,Contraentrega,Completada,11,2.03
+ORD-01788,2026-07-02,C-1170,Paid Search,PSE,Completada,10,1.42
+ORD-01789,2026-07-04,C-0803,Paid Search,Tarjeta,Completada,11,1.54
+ORD-01790,2026-07-05,C-1171,Email,Tarjeta,Completada,6,1.68
+ORD-01791,2026-07-14,C-1172,Organico,PSE,Completada,12,1.42
+ORD-01792,2026-07-11,C-0338,Meta Ads,Tarjeta,Completada,8,0.84
+ORD-01793,2026-07-11,C-0654,Mercado Libre,Mercado Pago,Completada,11,8.69
+ORD-01794,2026-07-15,C-1173,Paid Search,Tarjeta,Completada,10,2.84
+ORD-01795,2026-07-15,C-1174,Organico,Nequi,Completada,7,0.70
+ORD-01796,2026-07-15,C-1175,Mercado Libre,Mercado Pago,Completada,12,17.38
+ORD-01797,2026-07-08,C-0393,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-01798,2026-07-04,C-1176,Meta Ads,Contraentrega,Completada,11,1.60
+ORD-01799,2026-07-03,C-1177,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-01800,2026-07-30,C-0128,Organico,Tarjeta,Completada,7,4.58
+ORD-01801,2026-07-14,C-1178,Meta Ads,Nequi,Completada,11,1.86
+ORD-01802,2026-07-30,C-1179,Mercado Libre,Mercado Pago,Devuelta,7,3.19
+ORD-01803,2026-07-23,C-0702,Mercado Libre,Mercado Pago,Devuelta,9,8.69
+ORD-01804,2026-07-10,C-0826,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-01805,2026-07-22,C-0392,Mercado Libre,Mercado Pago,Devuelta,10,5.39
+ORD-01806,2026-07-05,C-1180,Organico,Tarjeta,Completada,9,2.29
+ORD-01807,2026-07-01,C-1181,Paid Search,Tarjeta,Completada,8,1.42
+ORD-01808,2026-07-06,C-0548,Email,Tarjeta,Completada,6,3.97
+ORD-01809,2026-07-15,C-1182,Email,Tarjeta,Devuelta,10,3.42
+ORD-01810,2026-07-15,C-1183,Mercado Libre,Mercado Pago,Completada,9,4.51
+ORD-01811,2026-07-06,C-1184,Organico,Tarjeta,Completada,7,1.39
+ORD-01812,2026-07-12,C-1185,Organico,Nequi,Completada,11,2.84
+ORD-01813,2026-07-13,C-1186,Paid Search,Tarjeta,Completada,11,0.84
+ORD-01814,2026-07-05,C-1187,Meta Ads,Tarjeta,Completada,7,4.58
+ORD-01815,2026-07-28,C-1188,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-01816,2026-07-17,C-1189,Organico,Nequi,Completada,7,0.84
+ORD-01817,2026-07-12,C-1190,Meta Ads,Tarjeta,Completada,7,1.68
+ORD-01818,2026-07-11,C-1191,Organico,Tarjeta,Completada,7,2.29
+ORD-01819,2026-07-04,C-1192,Paid Search,Tarjeta,Completada,10,2.84
+ORD-01820,2026-07-17,C-0198,Paid Search,Tarjeta,Devuelta,9,5.16
+ORD-01821,2026-07-15,C-1193,Paid Search,Tarjeta,Completada,6,0.58
+ORD-01822,2026-07-14,C-0219,Mercado Libre,Mercado Pago,Completada,8,2.64
+ORD-01823,2026-07-04,C-1194,Organico,Tarjeta,Completada,11,1.39
+ORD-01824,2026-07-10,C-0764,Mercado Libre,Mercado Pago,Completada,6,12.98
+ORD-01825,2026-07-20,C-1195,Meta Ads,PSE,Completada,9,1.42
+ORD-01826,2026-07-13,C-1196,Meta Ads,Contraentrega,Completada,11,1.42
+ORD-01827,2026-07-24,C-1197,Paid Search,Contraentrega,Completada,9,0.84
+ORD-01828,2026-07-10,C-0179,Meta Ads,PSE,Completada,6,1.25
+ORD-01829,2026-07-06,C-1198,Paid Search,Tarjeta,Completada,7,1.71
+ORD-01830,2026-07-20,C-1199,Mercado Libre,Mercado Pago,Completada,10,3.19
+ORD-01831,2026-07-23,C-0624,Paid Search,Contraentrega,Completada,12,4.58
+ORD-01832,2026-07-01,C-0624,Organico,PSE,Completada,11,1.71
+ORD-01833,2026-07-06,C-0178,Paid Search,PSE,Completada,12,1.71
+ORD-01834,2026-07-02,C-1200,Paid Search,Contraentrega,Completada,7,2.29
+ORD-01835,2026-07-18,C-0799,Mercado Libre,Mercado Pago,Completada,10,3.19
+ORD-01836,2026-07-31,C-0575,Paid Search,Tarjeta,Completada,10,1.57
+ORD-01837,2026-07-18,C-1201,Meta Ads,Nequi,Devuelta,7,2.58
+ORD-01838,2026-07-12,C-1202,Paid Search,Contraentrega,Completada,7,2.12
+ORD-01839,2026-07-17,C-1203,Paid Search,Tarjeta,Completada,8,0.73
+ORD-01840,2026-07-06,C-0973,Paid Search,Tarjeta,Completada,8,2.41
+ORD-01841,2026-07-10,C-1204,Meta Ads,Tarjeta,Completada,9,1.71
+ORD-01842,2026-07-27,C-1205,Organico,Tarjeta,Completada,10,1.68
+ORD-01843,2026-07-24,C-1206,Mercado Libre,Mercado Pago,Completada,6,7.04
+ORD-01844,2026-07-25,C-1207,Email,Tarjeta,Completada,7,0.84
+ORD-01845,2026-07-22,C-1208,Meta Ads,Tarjeta,Completada,10,1.71
+ORD-01846,2026-07-31,C-1007,Paid Search,Tarjeta,Completada,8,1.16
+ORD-01847,2026-07-24,C-1209,Mercado Libre,Mercado Pago,Completada,6,7.81
+ORD-01848,2026-07-11,C-1210,Meta Ads,Tarjeta,Completada,12,3.22
+ORD-01849,2026-07-26,C-0147,Email,Nequi,Completada,11,1.42
+ORD-01850,2026-07-12,C-0176,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-01851,2026-07-07,C-1143,Organico,Tarjeta,Completada,8,0.70
+ORD-01852,2026-07-25,C-0429,Meta Ads,Tarjeta,Devuelta,11,1.42
+ORD-01853,2026-07-17,C-1211,Meta Ads,PSE,Completada,8,2.58
+ORD-01854,2026-07-21,C-1212,Mercado Libre,Mercado Pago,Completada,8,12.98
+ORD-01855,2026-07-08,C-1213,Meta Ads,Tarjeta,Completada,12,1.45
+ORD-01856,2026-07-22,C-0530,Meta Ads,Tarjeta,Completada,6,2.29
+ORD-01857,2026-07-26,C-1214,Organico,Nequi,Completada,9,0.84
+ORD-01858,2026-07-26,C-1215,Paid Search,Tarjeta,Devuelta,12,1.68
+ORD-01859,2026-07-07,C-1216,Paid Search,Nequi,Completada,12,1.42
+ORD-01860,2026-07-03,C-0328,Paid Search,PSE,Completada,7,0.70
+ORD-01861,2026-07-11,C-1217,Organico,Tarjeta,Completada,9,0.84
+ORD-01862,2026-07-20,C-0731,Paid Search,PSE,Completada,12,2.29
+ORD-01863,2026-07-18,C-1218,Paid Search,Tarjeta,Completada,6,0.70
+ORD-01864,2026-07-23,C-0661,Organico,Nequi,Completada,9,0.84
+ORD-01865,2026-07-09,C-0004,Meta Ads,Nequi,Completada,6,2.58
+ORD-01866,2026-07-04,C-0999,Paid Search,PSE,Completada,8,1.71
+ORD-01867,2026-07-19,C-1219,Paid Search,PSE,Completada,11,1.71
+ORD-01868,2026-07-20,C-1220,Organico,Tarjeta,Completada,11,1.42
+ORD-01869,2026-07-09,C-0684,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-01870,2026-07-30,C-1221,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-01871,2026-07-11,C-0064,Organico,Tarjeta,Completada,7,5.16
+ORD-01872,2026-07-02,C-1222,Email,Tarjeta,Completada,12,1.68
+ORD-01873,2026-07-04,C-0919,Email,Tarjeta,Completada,12,1.42
+ORD-01874,2026-07-23,C-1223,Paid Search,Tarjeta,Completada,11,0.84
+ORD-01875,2026-07-27,C-0383,Meta Ads,Tarjeta,Completada,12,2.58
+ORD-01876,2026-07-04,C-1224,Organico,PSE,Completada,9,2.29
+ORD-01877,2026-07-20,C-1225,Meta Ads,PSE,Completada,7,1.42
+ORD-01878,2026-07-28,C-1226,Paid Search,Tarjeta,Completada,9,1.71
+ORD-01879,2026-07-29,C-1227,Paid Search,Contraentrega,Devuelta,11,4.70
+ORD-01880,2026-07-11,C-1228,Meta Ads,PSE,Completada,10,0.73
+ORD-01881,2026-07-31,C-1229,Meta Ads,Tarjeta,Completada,7,1.39
+ORD-01882,2026-07-25,C-1230,Meta Ads,Tarjeta,Completada,7,2.58
+ORD-01883,2026-07-12,C-1231,Paid Search,Tarjeta,Completada,10,5.16
+ORD-01884,2026-07-04,C-0405,Paid Search,Contraentrega,Completada,7,1.71
+ORD-01885,2026-07-31,C-0799,Meta Ads,Tarjeta,Completada,11,2.18
+ORD-01886,2026-07-31,C-1232,Paid Search,Tarjeta,Completada,9,0.84
+ORD-01887,2026-07-09,C-1233,Paid Search,Tarjeta,Completada,8,1.42
+ORD-01888,2026-07-10,C-1234,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-01889,2026-07-26,C-1235,Organico,Tarjeta,Completada,8,1.42
+ORD-01890,2026-07-05,C-1236,Paid Search,Tarjeta,Completada,12,1.94
+ORD-01891,2026-07-20,C-0641,Paid Search,PSE,Completada,9,0.84
+ORD-01892,2026-07-30,C-0342,Organico,Tarjeta,Completada,11,1.42
+ORD-01893,2026-07-06,C-1237,Meta Ads,Tarjeta,Devuelta,9,1.71
+ORD-01894,2026-07-18,C-1238,Meta Ads,Tarjeta,Completada,10,2.29
+ORD-01895,2026-07-13,C-1239,Organico,Nequi,Completada,11,1.68
+ORD-01896,2026-07-07,C-1240,Organico,Tarjeta,Completada,10,1.42
+ORD-01897,2026-07-06,C-1241,Meta Ads,Tarjeta,Completada,9,2.29
+ORD-01898,2026-07-18,C-1242,Mercado Libre,Mercado Pago,Completada,10,5.39
+ORD-01899,2026-07-28,C-1243,Meta Ads,Tarjeta,Completada,8,1.94
+ORD-01900,2026-07-28,C-1244,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-01901,2026-07-18,C-1245,Email,Contraentrega,Completada,11,2.29
+ORD-01902,2026-07-26,C-1246,Paid Search,Tarjeta,Devuelta,11,2.58
+ORD-01903,2026-07-04,C-1247,Paid Search,Tarjeta,Completada,8,3.05
+ORD-01904,2026-07-20,C-1248,Meta Ads,Nequi,Completada,10,0.70
+ORD-01905,2026-07-15,C-1113,Paid Search,Tarjeta,Completada,11,1.42
+ORD-01906,2026-07-24,C-1249,Organico,Tarjeta,Completada,8,1.57
+ORD-01907,2026-07-07,C-1250,Mercado Libre,Mercado Pago,Completada,12,2.42
+ORD-01908,2026-07-15,C-0873,Paid Search,Tarjeta,Devuelta,8,1.71
+ORD-01909,2026-07-07,C-1251,Organico,Tarjeta,Completada,9,1.71
+ORD-01910,2026-07-13,C-1252,Paid Search,PSE,Completada,6,0.70
+ORD-01911,2026-07-30,C-1253,Organico,Tarjeta,Completada,7,2.67
+ORD-01912,2026-07-01,C-1254,Paid Search,Tarjeta,Completada,10,2.58
+ORD-01913,2026-07-25,C-1255,Meta Ads,Nequi,Completada,8,1.97
+ORD-01914,2026-07-07,C-0931,Mercado Libre,Mercado Pago,Devuelta,12,19.58
+ORD-01915,2026-07-08,C-1256,Organico,Tarjeta,Completada,12,1.94
+ORD-01916,2026-07-30,C-0585,Paid Search,Contraentrega,Devuelta,6,4.18
+ORD-01917,2026-07-25,C-1257,Paid Search,PSE,Completada,11,1.68
+ORD-01918,2026-07-22,C-1258,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-01919,2026-07-24,C-1112,Email,PSE,Completada,6,4.29
+ORD-01920,2026-07-08,C-1259,Paid Search,Tarjeta,Completada,9,0.84
+ORD-01921,2026-07-19,C-0921,Organico,Tarjeta,Completada,7,1.25
+ORD-01922,2026-07-16,C-0993,Paid Search,PSE,Completada,6,2.58
+ORD-01923,2026-07-10,C-1260,Mercado Libre,Mercado Pago,Completada,9,17.38
+ORD-01924,2026-07-18,C-0420,Mercado Libre,Mercado Pago,Devuelta,11,17.38
+ORD-01925,2026-07-08,C-1098,Meta Ads,Tarjeta,Devuelta,10,0.70
+ORD-01926,2026-07-13,C-0975,Paid Search,Contraentrega,Completada,7,1.42
+ORD-01927,2026-07-18,C-1261,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-01928,2026-07-22,C-0663,Mercado Libre,Mercado Pago,Devuelta,9,2.64
+ORD-01929,2026-07-17,C-1262,Meta Ads,Tarjeta,Completada,8,0.84
+ORD-01930,2026-07-17,C-1263,Paid Search,Tarjeta,Completada,8,0.84
+ORD-01931,2026-07-28,C-1264,Mercado Libre,Mercado Pago,Completada,9,9.02
+ORD-01932,2026-07-06,C-0103,Mercado Libre,Mercado Pago,Devuelta,6,6.38
+ORD-01933,2026-08-15,C-1265,Organico,Tarjeta,Completada,10,1.71
+ORD-01934,2026-08-12,C-1266,Organico,Contraentrega,Completada,9,1.68
+ORD-01935,2026-08-23,C-0834,Organico,Tarjeta,Completada,11,0.70
+ORD-01936,2026-08-13,C-0428,Email,PSE,Completada,8,1.42
+ORD-01937,2026-08-14,C-0554,Meta Ads,Nequi,Completada,7,3.97
+ORD-01938,2026-08-29,C-1267,Organico,Tarjeta,Completada,6,4.58
+ORD-01939,2026-08-28,C-1268,Email,Tarjeta,Devuelta,7,1.42
+ORD-01940,2026-08-25,C-1269,Mercado Libre,Mercado Pago,Completada,10,2.97
+ORD-01941,2026-08-02,C-1270,Organico,Tarjeta,Completada,7,0.70
+ORD-01942,2026-08-17,C-1271,Email,PSE,Completada,8,0.84
+ORD-01943,2026-08-08,C-1272,Email,Tarjeta,Completada,10,2.29
+ORD-01944,2026-08-02,C-1273,Email,Tarjeta,Devuelta,11,0.84
+ORD-01945,2026-08-15,C-1274,Email,Nequi,Completada,6,0.70
+ORD-01946,2026-08-04,C-0609,Email,Tarjeta,Completada,7,1.97
+ORD-01947,2026-08-22,C-1275,Paid Search,Nequi,Completada,10,1.71
+ORD-01948,2026-08-01,C-1276,Paid Search,Contraentrega,Completada,10,2.29
+ORD-01949,2026-08-18,C-1277,Meta Ads,Nequi,Completada,12,2.44
+ORD-01950,2026-08-12,C-1278,Email,Nequi,Completada,9,2.15
+ORD-01951,2026-08-17,C-0798,Meta Ads,Nequi,Completada,10,1.22
+ORD-01952,2026-08-14,C-1279,Paid Search,Tarjeta,Completada,10,2.58
+ORD-01953,2026-08-01,C-1280,Paid Search,Tarjeta,Completada,11,4.58
+ORD-01954,2026-08-08,C-1281,Organico,Tarjeta,Completada,6,2.29
+ORD-01955,2026-08-16,C-0825,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-01956,2026-08-31,C-1282,Paid Search,Tarjeta,Completada,9,1.42
+ORD-01957,2026-08-12,C-1283,Paid Search,Contraentrega,Completada,8,0.70
+ORD-01958,2026-08-20,C-1040,Paid Search,Tarjeta,Completada,11,2.29
+ORD-01959,2026-08-27,C-1284,Paid Search,Tarjeta,Completada,6,1.94
+ORD-01960,2026-08-02,C-1285,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-01961,2026-08-23,C-1286,Meta Ads,Contraentrega,Completada,11,2.29
+ORD-01962,2026-08-03,C-1287,Paid Search,Tarjeta,Completada,7,4.58
+ORD-01963,2026-08-16,C-0309,Organico,PSE,Completada,8,4.58
+ORD-01964,2026-08-10,C-1288,Mercado Libre,Mercado Pago,Completada,12,8.69
+ORD-01965,2026-08-12,C-1289,Organico,Tarjeta,Completada,10,2.29
+ORD-01966,2026-08-25,C-1290,Paid Search,Contraentrega,Completada,10,2.29
+ORD-01967,2026-08-19,C-1291,Paid Search,Contraentrega,Completada,12,1.39
+ORD-01968,2026-08-01,C-0667,Organico,Tarjeta,Completada,6,2.15
+ORD-01969,2026-08-05,C-1292,Meta Ads,Tarjeta,Devuelta,6,1.42
+ORD-01970,2026-08-09,C-1293,Meta Ads,Tarjeta,Completada,9,5.16
+ORD-01971,2026-08-07,C-1294,Mercado Libre,Mercado Pago,Devuelta,7,3.19
+ORD-01972,2026-08-30,C-0335,Paid Search,PSE,Completada,10,1.39
+ORD-01973,2026-08-04,C-0370,Mercado Libre,Mercado Pago,Completada,11,8.69
+ORD-01974,2026-08-08,C-1295,Mercado Libre,Mercado Pago,Completada,7,12.98
+ORD-01975,2026-08-10,C-1296,Paid Search,Tarjeta,Completada,6,2.58
+ORD-01976,2026-08-28,C-1297,Meta Ads,PSE,Completada,7,1.22
+ORD-01977,2026-08-09,C-1298,Paid Search,Tarjeta,Completada,11,1.42
+ORD-01978,2026-08-16,C-0142,Paid Search,Tarjeta,Completada,8,2.58
+ORD-01979,2026-08-18,C-1299,Paid Search,Tarjeta,Completada,9,2.49
+ORD-01980,2026-08-03,C-1300,Paid Search,Tarjeta,Completada,6,2.58
+ORD-01981,2026-08-01,C-1301,Organico,PSE,Completada,11,0.70
+ORD-01982,2026-08-10,C-1302,Organico,PSE,Completada,10,2.58
+ORD-01983,2026-08-10,C-0890,Paid Search,PSE,Completada,6,0.84
+ORD-01984,2026-08-16,C-0460,Mercado Libre,Mercado Pago,Completada,6,8.91
+ORD-01985,2026-08-30,C-1303,Meta Ads,PSE,Completada,10,1.71
+ORD-01986,2026-08-12,C-0268,Mercado Libre,Mercado Pago,Completada,12,5.39
+ORD-01987,2026-08-25,C-1304,Mercado Libre,Mercado Pago,Completada,9,17.38
+ORD-01988,2026-08-02,C-0989,Meta Ads,Tarjeta,Completada,8,2.29
+ORD-01989,2026-08-09,C-1305,Organico,PSE,Completada,11,0.84
+ORD-01990,2026-08-14,C-1306,Paid Search,Tarjeta,Completada,8,5.16
+ORD-01991,2026-08-29,C-1307,Meta Ads,Nequi,Completada,6,0.84
+ORD-01992,2026-08-22,C-0354,Mercado Libre,Mercado Pago,Completada,7,8.69
+ORD-01993,2026-08-24,C-1308,Meta Ads,Contraentrega,Completada,8,0.84
+ORD-01994,2026-08-13,C-1309,Mercado Libre,Mercado Pago,Completada,10,9.79
+ORD-01995,2026-08-05,C-0008,Paid Search,Tarjeta,Completada,8,4.35
+ORD-01996,2026-08-11,C-1310,Meta Ads,Tarjeta,Completada,7,1.68
+ORD-01997,2026-08-11,C-1311,Mercado Libre,Mercado Pago,Completada,6,5.39
+ORD-01998,2026-08-19,C-1312,Meta Ads,Tarjeta,Completada,12,0.84
+ORD-01999,2026-08-10,C-1313,Mercado Libre,Mercado Pago,Completada,8,6.49
+ORD-02000,2026-08-08,C-1314,Email,Tarjeta,Completada,6,1.39
+ORD-02001,2026-08-04,C-0368,Meta Ads,PSE,Completada,11,2.29
+ORD-02002,2026-08-15,C-1315,Meta Ads,Nequi,Completada,6,2.20
+ORD-02003,2026-08-21,C-1316,Meta Ads,Tarjeta,Completada,7,1.71
+ORD-02004,2026-08-01,C-1317,Paid Search,Nequi,Completada,6,1.71
+ORD-02005,2026-08-02,C-0572,Paid Search,Nequi,Completada,9,1.42
+ORD-02006,2026-08-05,C-1318,Meta Ads,PSE,Completada,9,1.39
+ORD-02007,2026-08-31,C-1319,Meta Ads,Tarjeta,Completada,9,0.70
+ORD-02008,2026-08-13,C-1320,Paid Search,Nequi,Completada,11,4.58
+ORD-02009,2026-08-05,C-1321,Organico,Tarjeta,Completada,10,2.84
+ORD-02010,2026-08-18,C-0105,Mercado Libre,Mercado Pago,Devuelta,6,6.38
+ORD-02011,2026-08-02,C-1322,Paid Search,PSE,Completada,6,2.29
+ORD-02012,2026-08-17,C-1323,Organico,Tarjeta,Completada,9,1.42
+ORD-02013,2026-08-19,C-0489,Meta Ads,PSE,Completada,9,2.58
+ORD-02014,2026-08-11,C-1324,Mercado Libre,Mercado Pago,Completada,10,8.69
+ORD-02015,2026-08-12,C-1325,Meta Ads,Nequi,Completada,10,1.71
+ORD-02016,2026-08-29,C-1326,Mercado Libre,Mercado Pago,Completada,6,17.38
+ORD-02017,2026-08-30,C-1327,Paid Search,Tarjeta,Completada,8,2.58
+ORD-02018,2026-08-23,C-1191,Meta Ads,Tarjeta,Completada,6,1.19
+ORD-02019,2026-08-01,C-1328,Mercado Libre,Mercado Pago,Completada,7,6.49
+ORD-02020,2026-08-24,C-1329,Meta Ads,Tarjeta,Completada,9,2.58
+ORD-02021,2026-08-19,C-1330,Organico,Contraentrega,Completada,12,2.29
+ORD-02022,2026-08-08,C-1331,Meta Ads,Tarjeta,Devuelta,12,1.31
+ORD-02023,2026-08-05,C-1060,Meta Ads,PSE,Devuelta,6,2.29
+ORD-02024,2026-08-27,C-1023,Mercado Libre,Mercado Pago,Devuelta,9,8.91
+ORD-02025,2026-08-24,C-1332,Organico,PSE,Completada,10,2.23
+ORD-02026,2026-08-24,C-1333,Paid Search,PSE,Completada,10,2.58
+ORD-02027,2026-08-23,C-1128,Organico,Tarjeta,Completada,9,2.58
+ORD-02028,2026-08-09,C-0869,Meta Ads,Contraentrega,Completada,9,3.42
+ORD-02029,2026-08-09,C-0754,Paid Search,Tarjeta,Completada,11,5.16
+ORD-02030,2026-08-01,C-1334,Organico,Tarjeta,Completada,8,0.70
+ORD-02031,2026-08-13,C-1335,Organico,Tarjeta,Completada,8,0.70
+ORD-02032,2026-08-21,C-1310,Email,Tarjeta,Completada,6,0.75
+ORD-02033,2026-08-01,C-1336,Meta Ads,Tarjeta,Completada,6,0.84
+ORD-02034,2026-08-12,C-1327,Organico,PSE,Completada,8,1.42
+ORD-02035,2026-08-02,C-1337,Meta Ads,PSE,Completada,12,0.84
+ORD-02036,2026-08-04,C-1338,Mercado Libre,Mercado Pago,Completada,7,2.64
+ORD-02037,2026-08-27,C-0143,Meta Ads,Tarjeta,Completada,7,2.84
+ORD-02038,2026-08-12,C-1339,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-02039,2026-08-20,C-0190,Meta Ads,Contraentrega,Completada,10,0.84
+ORD-02040,2026-08-30,C-1340,Organico,Tarjeta,Completada,8,0.84
+ORD-02041,2026-08-04,C-0121,Email,Tarjeta,Completada,10,2.58
+ORD-02042,2026-08-27,C-1341,Meta Ads,Tarjeta,Completada,10,1.71
+ORD-02043,2026-08-30,C-1342,Paid Search,Nequi,Completada,6,2.29
+ORD-02044,2026-08-01,C-1343,Meta Ads,Tarjeta,Completada,12,1.42
+ORD-02045,2026-08-21,C-1344,Organico,Tarjeta,Completada,8,2.58
+ORD-02046,2026-08-04,C-1345,Organico,Tarjeta,Completada,11,2.29
+ORD-02047,2026-08-13,C-1346,Organico,Tarjeta,Completada,6,5.16
+ORD-02048,2026-08-27,C-1347,Meta Ads,Tarjeta,Completada,10,5.16
+ORD-02049,2026-08-30,C-0809,Paid Search,Tarjeta,Completada,7,1.71
+ORD-02050,2026-08-18,C-1348,Paid Search,Tarjeta,Completada,6,0.70
+ORD-02051,2026-08-19,C-0838,Meta Ads,Tarjeta,Completada,10,0.84
+ORD-02052,2026-08-26,C-0036,Organico,Contraentrega,Completada,9,4.58
+ORD-02053,2026-08-05,C-0586,Meta Ads,Tarjeta,Completada,7,3.42
+ORD-02054,2026-08-19,C-1349,Meta Ads,Tarjeta,Completada,6,0.70
+ORD-02055,2026-08-31,C-1350,Mercado Libre,Mercado Pago,Completada,9,8.69
+ORD-02056,2026-08-01,C-1351,Mercado Libre,Mercado Pago,Completada,12,5.39
+ORD-02057,2026-08-04,C-1352,Email,Contraentrega,Completada,6,2.29
+ORD-02058,2026-08-07,C-1353,Meta Ads,Tarjeta,Devuelta,9,1.42
+ORD-02059,2026-08-14,C-1354,Paid Search,Contraentrega,Completada,11,0.84
+ORD-02060,2026-08-18,C-0906,Meta Ads,Tarjeta,Completada,6,1.28
+ORD-02061,2026-08-26,C-1355,Mercado Libre,Mercado Pago,Completada,9,9.13
+ORD-02062,2026-08-04,C-1356,Mercado Libre,Mercado Pago,Completada,9,6.49
+ORD-02063,2026-08-19,C-1357,Organico,Tarjeta,Completada,12,1.42
+ORD-02064,2026-08-17,C-0899,Meta Ads,PSE,Completada,9,4.58
+ORD-02065,2026-08-26,C-1138,Meta Ads,Contraentrega,Completada,10,2.29
+ORD-02066,2026-08-22,C-1358,Mercado Libre,Mercado Pago,Completada,8,6.49
+ORD-02067,2026-08-23,C-1198,Organico,Tarjeta,Completada,8,0.84
+ORD-02068,2026-08-31,C-1359,Mercado Libre,Mercado Pago,Completada,10,3.19
+ORD-02069,2026-08-31,C-1360,Paid Search,Nequi,Completada,9,4.58
+ORD-02070,2026-08-24,C-1361,Organico,Tarjeta,Devuelta,12,1.71
+ORD-02071,2026-08-13,C-0086,Organico,PSE,Completada,10,2.29
+ORD-02072,2026-08-24,C-0753,Meta Ads,Tarjeta,Completada,7,2.58
+ORD-02073,2026-08-24,C-1245,Mercado Libre,Mercado Pago,Completada,8,3.19
+ORD-02074,2026-08-20,C-1362,Email,Tarjeta,Completada,12,0.84
+ORD-02075,2026-08-26,C-0021,Meta Ads,PSE,Completada,10,0.84
+ORD-02076,2026-08-08,C-1363,Meta Ads,PSE,Completada,9,0.67
+ORD-02077,2026-08-19,C-1364,Paid Search,Tarjeta,Completada,9,2.58
+ORD-02078,2026-08-07,C-0324,Organico,Nequi,Completada,12,1.42
+ORD-02079,2026-08-29,C-1365,Organico,Tarjeta,Completada,12,4.90
+ORD-02080,2026-08-06,C-1366,Meta Ads,PSE,Completada,8,0.84
+ORD-02081,2026-08-27,C-1367,Paid Search,Tarjeta,Devuelta,10,2.29
+ORD-02082,2026-08-29,C-1368,Paid Search,Tarjeta,Completada,7,1.42
+ORD-02083,2026-08-23,C-1369,Meta Ads,Nequi,Completada,6,5.16
+ORD-02084,2026-08-07,C-0485,Mercado Libre,Mercado Pago,Completada,10,6.49
+ORD-02085,2026-08-07,C-1370,Email,Contraentrega,Completada,9,2.58
+ORD-02086,2026-08-22,C-1371,Mercado Libre,Mercado Pago,Completada,10,9.79
+ORD-02087,2026-08-25,C-1372,Mercado Libre,Mercado Pago,Completada,9,17.38
+ORD-02088,2026-08-29,C-1373,Paid Search,Contraentrega,Completada,9,2.29
+ORD-02089,2026-08-14,C-1374,Organico,Contraentrega,Devuelta,12,5.16
+ORD-02090,2026-08-20,C-1375,Organico,Tarjeta,Completada,6,1.68
+ORD-02091,2026-08-09,C-0822,Mercado Libre,Mercado Pago,Completada,8,5.06
+ORD-02092,2026-08-13,C-1376,Paid Search,Tarjeta,Completada,10,0.61
+ORD-02093,2026-08-29,C-1377,Mercado Libre,Mercado Pago,Completada,7,2.31
+ORD-02094,2026-08-02,C-1378,Mercado Libre,Mercado Pago,Completada,9,10.78
+ORD-02095,2026-08-02,C-1231,Organico,Tarjeta,Completada,9,2.44
+ORD-02096,2026-08-31,C-0042,Paid Search,Tarjeta,Completada,8,1.42
+ORD-02097,2026-08-04,C-1379,Mercado Libre,Mercado Pago,Completada,7,6.49
+ORD-02098,2026-08-25,C-1380,Email,PSE,Completada,10,1.71
+ORD-02099,2026-08-29,C-0139,Meta Ads,PSE,Devuelta,11,0.58
+ORD-02100,2026-08-02,C-0941,Paid Search,Contraentrega,Completada,6,4.58
+ORD-02101,2026-08-02,C-1381,Email,Tarjeta,Devuelta,10,1.68
+ORD-02102,2026-08-08,C-0672,Email,Contraentrega,Completada,12,0.84
+ORD-02103,2026-08-30,C-0278,Meta Ads,Nequi,Completada,11,2.84
+ORD-02104,2026-09-29,C-0487,Paid Search,Tarjeta,Completada,12,0.70
+ORD-02105,2026-09-07,C-0792,Meta Ads,Tarjeta,Completada,10,0.84
+ORD-02106,2026-09-28,C-1382,Meta Ads,Tarjeta,Completada,12,2.58
+ORD-02107,2026-09-20,C-0006,Paid Search,Tarjeta,Completada,10,0.70
+ORD-02108,2026-09-03,C-1383,Paid Search,Tarjeta,Completada,10,4.58
+ORD-02109,2026-09-10,C-1193,Meta Ads,Tarjeta,Completada,12,0.84
+ORD-02110,2026-09-20,C-1292,Paid Search,Tarjeta,Completada,10,2.35
+ORD-02111,2026-09-10,C-1384,Paid Search,Tarjeta,Completada,10,2.29
+ORD-02112,2026-09-19,C-0952,Mercado Libre,Mercado Pago,Devuelta,7,3.19
+ORD-02113,2026-09-16,C-1385,Paid Search,PSE,Devuelta,8,1.54
+ORD-02114,2026-09-20,C-1386,Mercado Libre,Mercado Pago,Completada,7,2.53
+ORD-02115,2026-09-25,C-0842,Meta Ads,Tarjeta,Completada,7,2.58
+ORD-02116,2026-09-09,C-1387,Organico,Contraentrega,Completada,11,4.58
+ORD-02117,2026-09-14,C-0323,Organico,Tarjeta,Completada,12,1.57
+ORD-02118,2026-09-06,C-0299,Email,PSE,Completada,6,0.84
+ORD-02119,2026-09-09,C-0374,Meta Ads,Nequi,Completada,6,1.42
+ORD-02120,2026-09-30,C-0424,Organico,Tarjeta,Completada,7,2.35
+ORD-02121,2026-09-12,C-0460,Meta Ads,Tarjeta,Completada,9,2.78
+ORD-02122,2026-09-16,C-1388,Organico,Tarjeta,Completada,12,1.42
+ORD-02123,2026-09-23,C-1389,Paid Search,PSE,Completada,8,2.58
+ORD-02124,2026-09-14,C-1390,Mercado Libre,Mercado Pago,Completada,11,6.49
+ORD-02125,2026-09-04,C-1391,Paid Search,Contraentrega,Completada,10,0.81
+ORD-02126,2026-09-19,C-1392,Organico,Tarjeta,Devuelta,8,0.70
+ORD-02127,2026-09-16,C-1057,Mercado Libre,Mercado Pago,Completada,11,5.39
+ORD-02128,2026-09-26,C-0007,Meta Ads,Tarjeta,Completada,8,0.78
+ORD-02129,2026-09-02,C-0140,Organico,Tarjeta,Completada,11,2.58
+ORD-02130,2026-09-09,C-1307,Meta Ads,Contraentrega,Completada,8,1.42
+ORD-02131,2026-09-05,C-1393,Paid Search,Tarjeta,Completada,6,1.60
+ORD-02132,2026-09-03,C-1394,Paid Search,Tarjeta,Completada,9,4.58
+ORD-02133,2026-09-22,C-1395,Paid Search,Contraentrega,Completada,6,0.84
+ORD-02134,2026-09-28,C-0940,Meta Ads,Tarjeta,Completada,6,4.58
+ORD-02135,2026-09-04,C-1280,Paid Search,Tarjeta,Completada,10,0.70
+ORD-02136,2026-09-04,C-1396,Mercado Libre,Mercado Pago,Completada,9,8.14
+ORD-02137,2026-09-07,C-1397,Paid Search,Tarjeta,Completada,7,0.70
+ORD-02138,2026-09-07,C-1398,Meta Ads,Tarjeta,Completada,9,1.22
+ORD-02139,2026-09-17,C-0387,Paid Search,Nequi,Completada,7,2.58
+ORD-02140,2026-09-09,C-1399,Paid Search,PSE,Completada,7,1.42
+ORD-02141,2026-09-28,C-1400,Mercado Libre,Mercado Pago,Completada,11,5.06
+ORD-02142,2026-09-13,C-1401,Paid Search,Tarjeta,Completada,8,2.81
+ORD-02143,2026-09-10,C-1402,Meta Ads,Tarjeta,Completada,11,2.29
+ORD-02144,2026-09-13,C-1403,Email,Tarjeta,Completada,12,1.42
+ORD-02145,2026-09-28,C-1263,Organico,Nequi,Completada,10,1.42
+ORD-02146,2026-09-20,C-1404,Meta Ads,Contraentrega,Completada,9,1.42
+ORD-02147,2026-09-13,C-1405,Paid Search,Contraentrega,Completada,8,1.89
+ORD-02148,2026-09-23,C-1406,Organico,Contraentrega,Completada,12,1.89
+ORD-02149,2026-09-10,C-1407,Mercado Libre,Mercado Pago,Completada,6,5.39
+ORD-02150,2026-09-28,C-1408,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-02151,2026-09-24,C-1409,Meta Ads,Tarjeta,Devuelta,10,0.70
+ORD-02152,2026-09-03,C-1302,Paid Search,Tarjeta,Devuelta,9,2.44
+ORD-02153,2026-09-12,C-1410,Organico,Nequi,Completada,7,0.70
+ORD-02154,2026-09-08,C-1411,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-02155,2026-09-12,C-1412,Meta Ads,Tarjeta,Completada,6,0.58
+ORD-02156,2026-09-19,C-1413,Mercado Libre,Mercado Pago,Completada,10,3.19
+ORD-02157,2026-09-26,C-1414,Meta Ads,PSE,Completada,6,1.65
+ORD-02158,2026-09-17,C-1415,Mercado Libre,Mercado Pago,Completada,8,4.73
+ORD-02159,2026-09-25,C-1416,Organico,Tarjeta,Completada,6,1.16
+ORD-02160,2026-09-24,C-1417,Mercado Libre,Mercado Pago,Completada,9,8.69
+ORD-02161,2026-09-11,C-0418,Organico,Tarjeta,Completada,10,0.75
+ORD-02162,2026-09-16,C-1418,Meta Ads,PSE,Completada,7,2.84
+ORD-02163,2026-09-30,C-0553,Organico,PSE,Completada,8,2.32
+ORD-02164,2026-09-03,C-1419,Mercado Libre,Mercado Pago,Completada,11,2.31
+ORD-02165,2026-09-20,C-0796,Meta Ads,Nequi,Completada,6,2.58
+ORD-02166,2026-09-12,C-0568,Paid Search,Tarjeta,Completada,10,0.81
+ORD-02167,2026-09-14,C-0282,Meta Ads,Contraentrega,Completada,12,4.03
+ORD-02168,2026-09-28,C-1420,Meta Ads,PSE,Completada,6,0.84
+ORD-02169,2026-09-14,C-0484,Mercado Libre,Mercado Pago,Completada,12,2.64
+ORD-02170,2026-09-18,C-1421,Organico,Nequi,Completada,8,1.33
+ORD-02171,2026-09-10,C-1422,Email,Contraentrega,Completada,6,0.75
+ORD-02172,2026-09-15,C-1423,Meta Ads,PSE,Completada,7,0.84
+ORD-02173,2026-09-13,C-1424,Email,PSE,Devuelta,11,0.84
+ORD-02174,2026-09-12,C-1425,Meta Ads,Tarjeta,Completada,10,0.70
+ORD-02175,2026-09-28,C-1426,Organico,Nequi,Completada,6,1.22
+ORD-02176,2026-09-28,C-1427,Organico,PSE,Devuelta,12,1.42
+ORD-02177,2026-09-26,C-1428,Mercado Libre,Mercado Pago,Completada,12,5.39
+ORD-02178,2026-09-23,C-1429,Mercado Libre,Mercado Pago,Completada,10,8.69
+ORD-02179,2026-09-24,C-1284,Meta Ads,Tarjeta,Completada,12,2.29
+ORD-02180,2026-09-25,C-1008,Mercado Libre,Mercado Pago,Completada,9,3.19
+ORD-02181,2026-09-12,C-1430,Email,Tarjeta,Completada,6,1.71
+ORD-02182,2026-09-28,C-1431,Meta Ads,Tarjeta,Completada,10,1.28
+ORD-02183,2026-09-19,C-1432,Mercado Libre,Mercado Pago,Completada,11,4.62
+ORD-02184,2026-09-20,C-1433,Paid Search,Tarjeta,Completada,6,2.20
+ORD-02185,2026-09-06,C-1434,Email,Tarjeta,Completada,12,2.47
+ORD-02186,2026-09-08,C-0898,Meta Ads,Tarjeta,Completada,9,1.42
+ORD-02187,2026-09-08,C-1435,Mercado Libre,Mercado Pago,Completada,12,16.06
+ORD-02188,2026-09-27,C-1436,Mercado Libre,Mercado Pago,Completada,9,3.08
+ORD-02189,2026-09-18,C-0081,Organico,Contraentrega,Completada,12,1.42
+ORD-02190,2026-09-02,C-1437,Paid Search,Contraentrega,Completada,8,0.84
+ORD-02191,2026-09-03,C-1438,Email,Nequi,Completada,8,4.58
+ORD-02192,2026-09-29,C-1040,Paid Search,Tarjeta,Completada,6,1.42
+ORD-02193,2026-09-29,C-0755,Organico,PSE,Completada,9,1.31
+ORD-02194,2026-09-13,C-1439,Paid Search,Tarjeta,Completada,9,0.84
+ORD-02195,2026-09-18,C-1440,Organico,Nequi,Completada,6,5.16
+ORD-02196,2026-09-07,C-1441,Paid Search,Tarjeta,Completada,6,0.84
+ORD-02197,2026-09-12,C-1442,Email,Tarjeta,Completada,9,0.84
+ORD-02198,2026-09-19,C-1443,Mercado Libre,Mercado Pago,Completada,6,17.38
+ORD-02199,2026-09-08,C-1444,Organico,PSE,Completada,11,2.58
+ORD-02200,2026-09-07,C-1445,Meta Ads,Tarjeta,Completada,9,1.91
+ORD-02201,2026-09-15,C-1446,Email,Nequi,Completada,7,2.84
+ORD-02202,2026-09-11,C-1447,Paid Search,Tarjeta,Completada,6,1.33
+ORD-02203,2026-09-15,C-1448,Organico,Tarjeta,Completada,7,0.84
+ORD-02204,2026-09-22,C-1442,Organico,Tarjeta,Devuelta,10,2.29
+ORD-02205,2026-09-16,C-1449,Meta Ads,Nequi,Completada,6,1.25
+ORD-02206,2026-09-02,C-1450,Paid Search,Tarjeta,Devuelta,6,0.84
+ORD-02207,2026-09-24,C-0400,Organico,Nequi,Devuelta,11,2.58
+ORD-02208,2026-09-26,C-1451,Paid Search,Nequi,Devuelta,8,4.58
+ORD-02209,2026-09-26,C-1359,Mercado Libre,Mercado Pago,Completada,7,4.95
+ORD-02210,2026-09-21,C-1452,Meta Ads,Tarjeta,Completada,10,0.70
+ORD-02211,2026-09-18,C-1453,Meta Ads,Contraentrega,Devuelta,11,3.77
+ORD-02212,2026-09-02,C-0027,Organico,Contraentrega,Completada,8,0.84
+ORD-02213,2026-09-15,C-1454,Mercado Libre,Mercado Pago,Completada,8,4.62
+ORD-02214,2026-09-24,C-1455,Mercado Libre,Mercado Pago,Completada,12,2.97
+ORD-02215,2026-09-05,C-1456,Organico,PSE,Devuelta,9,4.58
+ORD-02216,2026-09-11,C-1457,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-02217,2026-09-06,C-0391,Meta Ads,Tarjeta,Completada,7,2.29
+ORD-02218,2026-09-28,C-1246,Organico,Tarjeta,Completada,7,1.91
+ORD-02219,2026-09-08,C-1458,Organico,Tarjeta,Completada,6,4.58
+ORD-02220,2026-09-10,C-1333,Paid Search,PSE,Completada,6,5.16
+ORD-02221,2026-09-04,C-1459,Organico,PSE,Completada,10,0.70
+ORD-02222,2026-09-03,C-1204,Organico,Tarjeta,Completada,9,0.84
+ORD-02223,2026-09-25,C-0381,Organico,Tarjeta,Completada,7,0.75
+ORD-02224,2026-09-16,C-1460,Paid Search,Tarjeta,Completada,6,2.29
+ORD-02225,2026-09-08,C-1461,Paid Search,Tarjeta,Completada,11,0.84
+ORD-02226,2026-09-11,C-1462,Paid Search,Tarjeta,Devuelta,8,2.18
+ORD-02227,2026-09-19,C-0644,Email,Tarjeta,Devuelta,11,2.32
+ORD-02228,2026-09-14,C-0562,Organico,Tarjeta,Completada,11,0.84
+ORD-02229,2026-09-04,C-1463,Organico,Tarjeta,Completada,12,2.44
+ORD-02230,2026-09-07,C-1464,Meta Ads,Tarjeta,Completada,6,2.29
+ORD-02231,2026-09-10,C-0985,Meta Ads,Tarjeta,Completada,12,1.68
+ORD-02232,2026-09-12,C-1465,Paid Search,PSE,Completada,10,1.31
+ORD-02233,2026-09-06,C-1466,Mercado Libre,Mercado Pago,Devuelta,11,9.79
+ORD-02234,2026-09-22,C-1467,Mercado Libre,Mercado Pago,Devuelta,8,9.79
+ORD-02235,2026-09-23,C-0869,Mercado Libre,Mercado Pago,Completada,8,7.70
+ORD-02236,2026-09-07,C-1185,Email,Nequi,Completada,7,0.78
+ORD-02237,2026-09-27,C-1468,Paid Search,PSE,Completada,8,2.58
+ORD-02238,2026-09-11,C-1219,Organico,Tarjeta,Devuelta,8,1.31
+ORD-02239,2026-09-07,C-1469,Meta Ads,PSE,Completada,7,1.42
+ORD-02240,2026-09-25,C-1470,Meta Ads,PSE,Devuelta,8,3.42
+ORD-02241,2026-09-12,C-1471,Paid Search,PSE,Completada,12,2.09
+ORD-02242,2026-09-12,C-1472,Meta Ads,PSE,Completada,11,2.29
+ORD-02243,2026-09-16,C-1473,Mercado Libre,Mercado Pago,Completada,9,12.98
+ORD-02244,2026-09-02,C-1474,Organico,Tarjeta,Completada,8,0.70
+ORD-02245,2026-09-30,C-1475,Paid Search,Contraentrega,Completada,8,1.25
+ORD-02246,2026-09-05,C-0778,Paid Search,Tarjeta,Completada,11,2.29
+ORD-02247,2026-09-08,C-1476,Paid Search,Tarjeta,Completada,6,1.42
+ORD-02248,2026-09-04,C-1477,Email,Tarjeta,Completada,9,1.42
+ORD-02249,2026-09-29,C-0345,Meta Ads,Tarjeta,Completada,8,1.16
+ORD-02250,2026-09-07,C-1478,Email,Tarjeta,Completada,12,2.32
+ORD-02251,2026-09-23,C-1479,Email,Tarjeta,Completada,11,0.84
+ORD-02252,2026-09-29,C-1480,Mercado Libre,Mercado Pago,Completada,8,7.59
+ORD-02253,2026-09-24,C-0378,Mercado Libre,Mercado Pago,Completada,9,12.98
+ORD-02254,2026-09-14,C-0662,Mercado Libre,Mercado Pago,Completada,12,9.02
+ORD-02255,2026-09-20,C-1481,Email,Tarjeta,Completada,12,1.42
+ORD-02256,2026-09-28,C-0232,Paid Search,Tarjeta,Completada,9,2.32
+ORD-02257,2026-09-09,C-1482,Organico,Tarjeta,Completada,11,1.48
+ORD-02258,2026-09-28,C-1413,Paid Search,PSE,Completada,11,1.68
+ORD-02259,2026-09-25,C-1483,Organico,PSE,Completada,9,2.29
+ORD-02260,2026-09-19,C-0930,Email,Contraentrega,Completada,8,1.71
+ORD-02261,2026-09-16,C-1484,Paid Search,Contraentrega,Devuelta,10,1.71
+ORD-02262,2026-09-10,C-1408,Meta Ads,PSE,Completada,11,2.29
+ORD-02263,2026-09-27,C-1485,Paid Search,PSE,Completada,11,0.84
+ORD-02264,2026-09-01,C-1078,Mercado Libre,Mercado Pago,Devuelta,6,5.39
+ORD-02265,2026-09-27,C-0716,Organico,Tarjeta,Completada,8,0.78
+ORD-02266,2026-09-11,C-1224,Organico,Tarjeta,Completada,9,1.71
+ORD-02267,2026-09-16,C-1486,Paid Search,Tarjeta,Completada,10,2.29
+ORD-02268,2026-09-18,C-0402,Organico,Tarjeta,Completada,7,2.84
+ORD-02269,2026-09-03,C-1487,Mercado Libre,Mercado Pago,Completada,10,8.03
+ORD-02270,2026-09-28,C-1488,Organico,PSE,Completada,12,1.60
+ORD-02271,2026-09-17,C-1489,Email,Tarjeta,Completada,12,2.58
+ORD-02272,2026-09-05,C-1490,Mercado Libre,Mercado Pago,Completada,10,8.69
+ORD-02273,2026-09-05,C-1431,Meta Ads,Nequi,Completada,7,2.12
+ORD-02274,2026-09-11,C-1491,Meta Ads,Tarjeta,Completada,12,2.84
+ORD-02275,2026-09-07,C-0998,Mercado Libre,Mercado Pago,Completada,12,5.39
+ORD-02276,2026-09-22,C-1492,Meta Ads,Tarjeta,Completada,8,2.58
+ORD-02277,2026-09-12,C-0608,Mercado Libre,Mercado Pago,Completada,8,12.98
+ORD-02278,2026-09-15,C-1493,Paid Search,Tarjeta,Devuelta,8,0.73
+ORD-02279,2026-09-17,C-1494,Organico,Tarjeta,Completada,9,0.70
+ORD-02280,2026-09-02,C-1495,Organico,Nequi,Completada,11,4.67
+ORD-02281,2026-09-01,C-1100,Organico,Nequi,Completada,6,0.70
+ORD-02282,2026-09-21,C-1496,Organico,Tarjeta,Completada,8,1.42
+ORD-02283,2026-09-04,C-1497,Mercado Libre,Mercado Pago,Completada,10,5.39
+ORD-02284,2026-09-22,C-0522,Organico,Contraentrega,Completada,11,0.73
+ORD-02285,2026-09-26,C-1498,Paid Search,Nequi,Completada,8,1.57
+ORD-02286,2026-09-23,C-1499,Paid Search,Nequi,Completada,12,0.70
+ORD-02287,2026-09-14,C-1385,Paid Search,PSE,Devuelta,6,0.84
+ORD-02288,2026-09-27,C-0685,Email,Tarjeta,Completada,11,2.29
+ORD-02289,2026-09-22,C-1500,Meta Ads,Tarjeta,Completada,6,2.58
+ORD-02290,2026-09-04,C-1131,Paid Search,Nequi,Completada,8,0.70
+ORD-02291,2026-09-04,C-1501,Paid Search,Tarjeta,Completada,9,0.78
+ORD-02292,2026-09-23,C-1502,Meta Ads,Nequi,Completada,9,2.58
+ORD-02293,2026-09-19,C-1503,Meta Ads,Nequi,Completada,9,0.58
+ORD-02294,2026-09-10,C-1504,Meta Ads,Tarjeta,Completada,6,2.09
+ORD-02295,2026-09-07,C-1505,Email,Tarjeta,Completada,11,1.71
+ORD-02296,2026-09-05,C-0029,Organico,Tarjeta,Completada,7,4.21
+ORD-02297,2026-09-19,C-0843,Meta Ads,PSE,Completada,9,0.84
+ORD-02298,2026-09-24,C-0791,Mercado Libre,Mercado Pago,Completada,8,5.39
+ORD-02299,2026-09-24,C-0522,Mercado Libre,Mercado Pago,Completada,8,19.58
+ORD-02300,2026-09-06,C-0855,Meta Ads,Tarjeta,Completada,10,1.71
+ORD-02301,2026-09-13,C-0332,Organico,Tarjeta,Completada,6,2.58
+ORD-02302,2026-09-10,C-1506,Paid Search,Contraentrega,Completada,11,2.58
+ORD-02303,2026-09-08,C-1507,Paid Search,Tarjeta,Completada,12,0.84
+ORD-02304,2026-09-15,C-0952,Paid Search,Tarjeta,Completada,11,1.71
+ORD-02305,2026-09-29,C-1508,Email,PSE,Completada,11,1.42
+ORD-02306,2026-09-22,C-1509,Email,Nequi,Completada,10,1.42
+ORD-02307,2026-09-21,C-1510,Organico,Contraentrega,Completada,10,1.33
+ORD-02308,2026-09-24,C-1511,Mercado Libre,Mercado Pago,Completada,8,8.69
+ORD-02309,2026-09-21,C-1478,Mercado Libre,Mercado Pago,Completada,7,2.31
+ORD-02310,2026-09-27,C-1512,Organico,Tarjeta,Completada,11,0.61
+ORD-02311,2026-09-03,C-0792,Meta Ads,Tarjeta,Completada,10,2.58
+ORD-02312,2026-09-04,C-0245,Paid Search,PSE,Completada,9,1.71
+ORD-02313,2026-09-01,C-1513,Organico,Tarjeta,Completada,8,1.28
+ORD-02314,2026-09-15,C-1514,Organico,Contraentrega,Completada,8,1.42
+ORD-02315,2026-09-19,C-1515,Paid Search,Tarjeta,Completada,6,1.42
+ORD-02316,2026-09-13,C-1516,Organico,Tarjeta,Completada,11,1.57
+ORD-02317,2026-09-24,C-1517,Email,Tarjeta,Completada,10,2.29
+ORD-02318,2026-09-25,C-1518,Paid Search,Tarjeta,Completada,7,2.58
+ORD-02319,2026-09-01,C-1519,Email,Nequi,Completada,10,1.42
+ORD-02320,2026-09-29,C-0130,Email,Tarjeta,Devuelta,7,1.42
+ORD-02321,2026-09-14,C-1301,Mercado Libre,Mercado Pago,Completada,8,17.38
+ORD-02322,2026-09-20,C-0954,Paid Search,PSE,Completada,10,2.41
+ORD-02323,2026-09-28,C-1520,Mercado Libre,Mercado Pago,Completada,8,2.64
+ORD-02324,2026-10-28,C-1521,Email,Contraentrega,Completada,6,0.70
+ORD-02325,2026-10-04,C-1522,Organico,Nequi,Devuelta,12,2.84
+ORD-02326,2026-10-04,C-0276,Organico,Contraentrega,Completada,12,2.44
+ORD-02327,2026-10-30,C-0862,Paid Search,PSE,Completada,10,2.29
+ORD-02328,2026-10-30,C-1523,Meta Ads,Tarjeta,Completada,11,1.71
+ORD-02329,2026-10-29,C-0804,Organico,Tarjeta,Completada,7,1.91
+ORD-02330,2026-10-13,C-1258,Organico,Tarjeta,Devuelta,12,5.16
+ORD-02331,2026-10-25,C-1524,Email,Tarjeta,Devuelta,12,5.16
+ORD-02332,2026-10-08,C-1525,Meta Ads,Nequi,Completada,12,2.09
+ORD-02333,2026-10-31,C-1526,Paid Search,Tarjeta,Completada,11,1.71
+ORD-02334,2026-10-18,C-1527,Paid Search,Contraentrega,Completada,9,0.70
+ORD-02335,2026-10-30,C-0015,Organico,Tarjeta,Completada,7,1.86
+ORD-02336,2026-10-29,C-1528,Meta Ads,Tarjeta,Devuelta,11,2.12
+ORD-02337,2026-10-18,C-1371,Organico,Tarjeta,Completada,11,1.86
+ORD-02338,2026-10-25,C-1377,Mercado Libre,Mercado Pago,Completada,10,12.98
+ORD-02339,2026-10-05,C-0466,Meta Ads,Contraentrega,Completada,6,5.16
+ORD-02340,2026-10-04,C-0561,Meta Ads,Tarjeta,Devuelta,7,2.29
+ORD-02341,2026-10-05,C-1529,Meta Ads,PSE,Completada,6,2.58
+ORD-02342,2026-10-25,C-1530,Paid Search,Tarjeta,Completada,6,2.44
+ORD-02343,2026-10-18,C-1531,Organico,Tarjeta,Completada,8,1.62
+ORD-02344,2026-10-10,C-1082,Meta Ads,Nequi,Completada,10,3.42
+ORD-02345,2026-10-07,C-1532,Paid Search,Tarjeta,Devuelta,11,4.44
+ORD-02346,2026-10-26,C-1533,Organico,Tarjeta,Completada,8,1.71
+ORD-02347,2026-10-07,C-1534,Meta Ads,Tarjeta,Devuelta,9,0.70
+ORD-02348,2026-10-02,C-1535,Mercado Libre,Mercado Pago,Completada,8,5.94
+ORD-02349,2026-10-16,C-1536,Meta Ads,Tarjeta,Completada,11,0.84
+ORD-02350,2026-10-12,C-1537,Organico,Tarjeta,Completada,9,1.42
+ORD-02351,2026-10-04,C-1538,Email,Tarjeta,Completada,8,2.29
+ORD-02352,2026-10-13,C-1539,Meta Ads,Nequi,Completada,7,1.71
+ORD-02353,2026-10-26,C-0734,Paid Search,Contraentrega,Completada,7,2.84
+ORD-02354,2026-10-29,C-0850,Email,Nequi,Completada,7,1.71
+ORD-02355,2026-10-13,C-0222,Mercado Libre,Mercado Pago,Completada,12,9.79
+ORD-02356,2026-10-04,C-1540,Mercado Libre,Mercado Pago,Completada,9,9.79
+ORD-02357,2026-10-13,C-0404,Meta Ads,PSE,Completada,7,2.29
+ORD-02358,2026-10-20,C-1394,Meta Ads,Tarjeta,Devuelta,12,0.70
+ORD-02359,2026-10-07,C-1541,Paid Search,Contraentrega,Completada,10,0.70
+ORD-02360,2026-10-07,C-1542,Mercado Libre,Mercado Pago,Completada,12,6.38
+ORD-02361,2026-10-19,C-1170,Paid Search,Nequi,Completada,7,2.00
+ORD-02362,2026-10-17,C-1543,Meta Ads,PSE,Completada,8,0.58
+ORD-02363,2026-10-28,C-1544,Mercado Libre,Mercado Pago,Completada,8,7.92
+ORD-02364,2026-10-25,C-0788,Mercado Libre,Mercado Pago,Devuelta,6,10.78
+ORD-02365,2026-10-20,C-1545,Mercado Libre,Mercado Pago,Completada,12,6.49
+ORD-02366,2026-10-24,C-0141,Meta Ads,Contraentrega,Completada,7,1.45
+ORD-02367,2026-10-03,C-1546,Email,Tarjeta,Completada,10,1.42
+ORD-02368,2026-10-28,C-1547,Meta Ads,PSE,Completada,8,0.58
+ORD-02369,2026-10-31,C-1548,Paid Search,Tarjeta,Completada,12,1.19
+ORD-02370,2026-10-02,C-1549,Paid Search,Tarjeta,Completada,9,2.70
+ORD-02371,2026-10-15,C-1550,Organico,Nequi,Completada,8,0.70
+ORD-02372,2026-10-21,C-1551,Organico,Tarjeta,Completada,7,0.70
+ORD-02373,2026-10-29,C-1552,Mercado Libre,Mercado Pago,Completada,6,6.49
+ORD-02374,2026-10-01,C-0594,Mercado Libre,Mercado Pago,Completada,7,9.79
+ORD-02375,2026-10-13,C-1553,Meta Ads,PSE,Completada,12,0.84
+ORD-02376,2026-10-31,C-1554,Meta Ads,Nequi,Completada,8,2.29
+ORD-02377,2026-10-05,C-0505,Organico,Tarjeta,Completada,9,4.58
+ORD-02378,2026-10-29,C-1555,Meta Ads,Tarjeta,Completada,8,1.71
+ORD-02379,2026-10-19,C-1099,Paid Search,Nequi,Completada,6,2.58
+ORD-02380,2026-10-17,C-1410,Mercado Libre,Mercado Pago,Devuelta,10,5.28
+ORD-02381,2026-10-22,C-1556,Mercado Libre,Mercado Pago,Devuelta,11,19.58
+ORD-02382,2026-10-03,C-1557,Mercado Libre,Mercado Pago,Completada,7,5.39
+ORD-02383,2026-10-29,C-1558,Organico,PSE,Completada,8,2.58
+ORD-02384,2026-10-25,C-0866,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-02385,2026-10-18,C-1559,Mercado Libre,Mercado Pago,Devuelta,6,3.19
+ORD-02386,2026-10-03,C-1486,Meta Ads,Tarjeta,Completada,12,0.84
+ORD-02387,2026-10-26,C-1560,Meta Ads,Tarjeta,Completada,9,0.70
+ORD-02388,2026-10-05,C-0392,Paid Search,Contraentrega,Devuelta,6,0.73
+ORD-02389,2026-10-14,C-1561,Meta Ads,Tarjeta,Completada,8,1.42
+ORD-02390,2026-10-14,C-1562,Paid Search,Contraentrega,Completada,11,1.89
+ORD-02391,2026-10-17,C-1563,Email,Tarjeta,Completada,7,2.84
+ORD-02392,2026-10-26,C-1564,Meta Ads,PSE,Completada,12,2.29
+ORD-02393,2026-10-10,C-1565,Email,Contraentrega,Completada,11,0.84
+ORD-02394,2026-10-20,C-1566,Meta Ads,Tarjeta,Completada,7,2.29
+ORD-02395,2026-10-07,C-1567,Meta Ads,Contraentrega,Devuelta,6,1.51
+ORD-02396,2026-10-06,C-1568,Email,Contraentrega,Completada,6,1.33
+ORD-02397,2026-10-06,C-1569,Paid Search,PSE,Completada,10,1.42
+ORD-02398,2026-10-12,C-1373,Mercado Libre,Mercado Pago,Completada,9,2.64
+ORD-02399,2026-10-17,C-1570,Organico,PSE,Completada,9,2.58
+ORD-02400,2026-10-10,C-1571,Meta Ads,Nequi,Completada,6,0.78
+ORD-02401,2026-10-17,C-1331,Paid Search,Nequi,Completada,7,4.58
+ORD-02402,2026-10-28,C-1572,Meta Ads,Contraentrega,Completada,6,1.42
+ORD-02403,2026-10-22,C-1017,Organico,Tarjeta,Completada,6,4.58
+ORD-02404,2026-10-14,C-1573,Paid Search,Contraentrega,Completada,10,5.16
+ORD-02405,2026-10-10,C-0152,Meta Ads,Tarjeta,Completada,6,0.84
+ORD-02406,2026-10-24,C-1574,Meta Ads,Tarjeta,Completada,10,1.36
+ORD-02407,2026-10-06,C-1575,Organico,Tarjeta,Devuelta,11,2.58
+ORD-02408,2026-10-10,C-0604,Organico,Tarjeta,Completada,10,1.42
+ORD-02409,2026-10-27,C-1344,Organico,Tarjeta,Completada,11,1.71
+ORD-02410,2026-10-13,C-1576,Paid Search,Nequi,Completada,11,1.71
+ORD-02411,2026-10-28,C-0757,Meta Ads,PSE,Devuelta,10,1.71
+ORD-02412,2026-10-30,C-1156,Meta Ads,Tarjeta,Completada,12,2.58
+ORD-02413,2026-10-01,C-0697,Email,Tarjeta,Completada,9,4.58
+ORD-02414,2026-10-09,C-1577,Organico,Contraentrega,Completada,7,1.60
+ORD-02415,2026-10-27,C-1578,Meta Ads,Contraentrega,Completada,9,2.58
+ORD-02416,2026-10-31,C-1579,Mercado Libre,Mercado Pago,Completada,9,4.84
+ORD-02417,2026-10-31,C-1090,Organico,Tarjeta,Completada,8,1.42
+ORD-02418,2026-10-16,C-1580,Mercado Libre,Mercado Pago,Completada,6,17.38
+ORD-02419,2026-10-24,C-1581,Organico,Tarjeta,Completada,7,1.42
+ORD-02420,2026-10-10,C-1582,Meta Ads,PSE,Completada,7,4.58
+ORD-02421,2026-10-02,C-1583,Meta Ads,Tarjeta,Devuelta,10,2.29
+ORD-02422,2026-10-08,C-1584,Paid Search,Tarjeta,Completada,10,0.84
+ORD-02423,2026-10-01,C-1585,Paid Search,Nequi,Devuelta,8,2.29
+ORD-02424,2026-10-14,C-1586,Organico,Tarjeta,Completada,11,0.84
+ORD-02425,2026-10-19,C-1387,Mercado Libre,Mercado Pago,Completada,7,8.69
+ORD-02426,2026-10-28,C-1587,Organico,Tarjeta,Completada,7,2.29
+ORD-02427,2026-10-02,C-1373,Organico,Tarjeta,Completada,9,1.71
+ORD-02428,2026-10-29,C-1571,Mercado Libre,Mercado Pago,Completada,10,5.39
+ORD-02429,2026-10-17,C-1588,Paid Search,Tarjeta,Completada,10,2.06
+ORD-02430,2026-10-23,C-0031,Mercado Libre,Mercado Pago,Completada,7,8.69
+ORD-02431,2026-10-28,C-0703,Paid Search,Tarjeta,Devuelta,10,2.58
+ORD-02432,2026-10-20,C-1589,Organico,Nequi,Completada,9,5.16
+ORD-02433,2026-10-10,C-1590,Organico,Contraentrega,Completada,6,0.73
+ORD-02434,2026-10-10,C-1591,Paid Search,Contraentrega,Devuelta,11,1.33
+ORD-02435,2026-10-29,C-1354,Paid Search,PSE,Completada,7,1.65
+ORD-02436,2026-10-28,C-0526,Paid Search,Tarjeta,Completada,12,1.39
+ORD-02437,2026-10-09,C-1279,Organico,Tarjeta,Completada,9,2.09
+ORD-02438,2026-10-19,C-1592,Meta Ads,Tarjeta,Completada,9,4.58
+ORD-02439,2026-10-25,C-1432,Paid Search,PSE,Devuelta,9,3.42
+ORD-02440,2026-10-04,C-0877,Organico,Tarjeta,Completada,12,2.41
+ORD-02441,2026-10-09,C-1593,Paid Search,Tarjeta,Completada,12,1.19
+ORD-02442,2026-10-30,C-1594,Paid Search,Contraentrega,Completada,9,1.28
+ORD-02443,2026-10-19,C-1595,Organico,Nequi,Devuelta,8,1.71
+ORD-02444,2026-10-11,C-1596,Meta Ads,Nequi,Completada,6,1.68
+ORD-02445,2026-10-19,C-1597,Email,Tarjeta,Completada,9,2.29
+ORD-02446,2026-10-25,C-1598,Meta Ads,PSE,Devuelta,10,0.84
+ORD-02447,2026-10-06,C-1599,Organico,Tarjeta,Completada,6,2.96
+ORD-02448,2026-10-05,C-1600,Organico,Tarjeta,Devuelta,7,4.58
+ORD-02449,2026-10-16,C-1427,Paid Search,Tarjeta,Completada,12,4.32
+ORD-02450,2026-10-19,C-1601,Mercado Libre,Mercado Pago,Completada,7,5.39
+ORD-02451,2026-10-31,C-1602,Paid Search,PSE,Completada,6,1.68
+ORD-02452,2026-10-25,C-1603,Mercado Libre,Mercado Pago,Completada,9,5.39
+ORD-02453,2026-10-13,C-1454,Organico,Tarjeta,Completada,6,2.29
+ORD-02454,2026-10-19,C-1604,Mercado Libre,Mercado Pago,Completada,8,9.79
+ORD-02455,2026-10-23,C-1605,Email,Tarjeta,Completada,6,1.42
+ORD-02456,2026-10-23,C-1606,Mercado Libre,Mercado Pago,Completada,11,9.79
+ORD-02457,2026-10-30,C-1065,Meta Ads,PSE,Completada,6,0.84
+ORD-02458,2026-10-18,C-1607,Paid Search,Tarjeta,Completada,6,0.70
+ORD-02459,2026-10-11,C-1608,Email,Nequi,Completada,7,1.31
+ORD-02460,2026-10-19,C-1609,Email,Tarjeta,Completada,8,2.29
+ORD-02461,2026-10-29,C-1610,Paid Search,Tarjeta,Completada,11,1.42
+ORD-02462,2026-10-13,C-1293,Organico,Nequi,Devuelta,9,1.39
+ORD-02463,2026-10-14,C-1611,Meta Ads,Tarjeta,Completada,6,1.28
+ORD-02464,2026-10-05,C-1612,Meta Ads,Contraentrega,Completada,9,5.16
+ORD-02465,2026-10-14,C-0579,Paid Search,Tarjeta,Completada,10,2.29
+ORD-02466,2026-10-08,C-1613,Paid Search,Nequi,Devuelta,9,2.58
+ORD-02467,2026-10-17,C-1614,Organico,Nequi,Completada,10,2.29
+ORD-02468,2026-10-31,C-1615,Meta Ads,Tarjeta,Completada,6,2.29
+ORD-02469,2026-10-30,C-1142,Organico,Tarjeta,Completada,11,1.60
+ORD-02470,2026-10-25,C-1616,Paid Search,Nequi,Completada,10,2.29
+ORD-02471,2026-10-12,C-0099,Paid Search,PSE,Completada,8,0.84
+ORD-02472,2026-10-14,C-0541,Paid Search,Tarjeta,Completada,6,1.68
+ORD-02473,2026-10-28,C-1617,Meta Ads,Contraentrega,Completada,10,1.42
+ORD-02474,2026-10-30,C-0612,Meta Ads,Tarjeta,Completada,9,1.42
+ORD-02475,2026-10-27,C-1618,Mercado Libre,Mercado Pago,Completada,12,6.49
+ORD-02476,2026-10-25,C-1619,Organico,Tarjeta,Completada,12,1.54
+ORD-02477,2026-10-27,C-0821,Organico,Contraentrega,Completada,10,1.42
+ORD-02478,2026-10-31,C-1086,Mercado Libre,Mercado Pago,Completada,6,8.69
+ORD-02479,2026-10-16,C-1620,Organico,Nequi,Completada,7,2.15
+ORD-02480,2026-10-27,C-1621,Meta Ads,Nequi,Completada,11,2.29
+ORD-02481,2026-10-28,C-1069,Organico,PSE,Completada,6,0.84
+ORD-02482,2026-10-24,C-1622,Mercado Libre,Mercado Pago,Completada,8,5.72
+ORD-02483,2026-10-25,C-1623,Email,Tarjeta,Completada,10,0.70
+ORD-02484,2026-10-14,C-1624,Organico,PSE,Devuelta,9,0.84
+ORD-02485,2026-10-15,C-1625,Organico,PSE,Devuelta,7,1.42
+ORD-02486,2026-10-24,C-1626,Meta Ads,PSE,Completada,7,3.42
+ORD-02487,2026-10-09,C-1627,Organico,Contraentrega,Devuelta,7,5.16
+ORD-02488,2026-10-24,C-1628,Organico,PSE,Completada,8,2.29
+ORD-02489,2026-10-27,C-0273,Organico,Tarjeta,Completada,6,2.29
+ORD-02490,2026-10-17,C-0054,Meta Ads,Tarjeta,Completada,10,2.84
+ORD-02491,2026-10-22,C-1629,Organico,Tarjeta,Completada,12,1.33
+ORD-02492,2026-10-29,C-1630,Paid Search,Tarjeta,Completada,9,1.57
+ORD-02493,2026-10-07,C-1631,Paid Search,Tarjeta,Completada,7,0.61
+ORD-02494,2026-10-17,C-0271,Organico,Tarjeta,Completada,11,2.29
+ORD-02495,2026-10-02,C-1632,Organico,Contraentrega,Completada,9,4.58
+ORD-02496,2026-10-29,C-1633,Meta Ads,Tarjeta,Completada,11,1.42
+ORD-02497,2026-10-02,C-1634,Organico,Tarjeta,Completada,12,2.29
+ORD-02498,2026-10-03,C-1635,Paid Search,Tarjeta,Completada,6,1.42
+ORD-02499,2026-10-03,C-1636,Paid Search,PSE,Completada,6,0.84
+ORD-02500,2026-10-19,C-1637,Paid Search,PSE,Completada,7,1.62
+ORD-02501,2026-10-19,C-1638,Paid Search,Tarjeta,Completada,8,2.38
+ORD-02502,2026-10-10,C-1635,Organico,Tarjeta,Completada,10,3.42
+ORD-02503,2026-10-21,C-1639,Mercado Libre,Mercado Pago,Completada,10,2.53
+ORD-02504,2026-10-20,C-0519,Paid Search,Nequi,Devuelta,9,1.39
+ORD-02505,2026-10-13,C-1640,Meta Ads,Nequi,Completada,7,3.42
+ORD-02506,2026-10-23,C-1641,Paid Search,Tarjeta,Completada,11,0.75
+ORD-02507,2026-10-10,C-1642,Paid Search,Tarjeta,Completada,7,1.68
+ORD-02508,2026-10-02,C-1643,Mercado Libre,Mercado Pago,Completada,12,8.69

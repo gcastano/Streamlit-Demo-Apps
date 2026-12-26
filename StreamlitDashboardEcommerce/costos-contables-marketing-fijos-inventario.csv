@@ -1,0 +1,97 @@
+tipo_registro,mes,canal,centro_costo,valor_usd
+MARKETING,2025-11,Paid Search,Publicidad,1081
+MARKETING,2025-11,Meta Ads,Publicidad,1503
+MARKETING,2025-11,Organico,Publicidad,208
+MARKETING,2025-11,Email,Publicidad,68
+MARKETING,2025-11,Mercado Libre,Publicidad,728
+GASTO_FIJO,2025-11,,Administracion,18500
+GASTO_FIJO,2025-11,,Logistica,4000
+INVENTARIO,2025-11,,Almacen,103872
+MARKETING,2025-12,Paid Search,Publicidad,807
+MARKETING,2025-12,Meta Ads,Publicidad,1197
+MARKETING,2025-12,Organico,Publicidad,167
+MARKETING,2025-12,Email,Publicidad,53
+MARKETING,2025-12,Mercado Libre,Publicidad,483
+GASTO_FIJO,2025-12,,Administracion,19000
+GASTO_FIJO,2025-12,,Logistica,4000
+INVENTARIO,2025-12,,Almacen,101856
+MARKETING,2026-01,Paid Search,Publicidad,357
+MARKETING,2026-01,Meta Ads,Publicidad,554
+MARKETING,2026-01,Organico,Publicidad,40
+MARKETING,2026-01,Email,Publicidad,15
+MARKETING,2026-01,Mercado Libre,Publicidad,169
+GASTO_FIJO,2026-01,,Administracion,16500
+GASTO_FIJO,2026-01,,Logistica,4000
+INVENTARIO,2026-01,,Almacen,117877
+MARKETING,2026-02,Paid Search,Publicidad,358
+MARKETING,2026-02,Meta Ads,Publicidad,566
+MARKETING,2026-02,Organico,Publicidad,65
+MARKETING,2026-02,Email,Publicidad,19
+MARKETING,2026-02,Mercado Libre,Publicidad,205
+GASTO_FIJO,2026-02,,Administracion,17000
+GASTO_FIJO,2026-02,,Logistica,4000
+INVENTARIO,2026-02,,Almacen,111915
+MARKETING,2026-03,Paid Search,Publicidad,446
+MARKETING,2026-03,Meta Ads,Publicidad,603
+MARKETING,2026-03,Organico,Publicidad,51
+MARKETING,2026-03,Email,Publicidad,22
+MARKETING,2026-03,Mercado Libre,Publicidad,283
+GASTO_FIJO,2026-03,,Administracion,17500
+GASTO_FIJO,2026-03,,Logistica,4000
+INVENTARIO,2026-03,,Almacen,110398
+MARKETING,2026-04,Paid Search,Publicidad,428
+MARKETING,2026-04,Meta Ads,Publicidad,467
+MARKETING,2026-04,Organico,Publicidad,71
+MARKETING,2026-04,Email,Publicidad,34
+MARKETING,2026-04,Mercado Libre,Publicidad,372
+GASTO_FIJO,2026-04,,Administracion,18000
+GASTO_FIJO,2026-04,,Logistica,4000
+INVENTARIO,2026-04,,Almacen,112650
+MARKETING,2026-05,Paid Search,Publicidad,540
+MARKETING,2026-05,Meta Ads,Publicidad,648
+MARKETING,2026-05,Organico,Publicidad,108
+MARKETING,2026-05,Email,Publicidad,41
+MARKETING,2026-05,Mercado Libre,Publicidad,405
+GASTO_FIJO,2026-05,,Administracion,18500
+GASTO_FIJO,2026-05,,Logistica,4000
+INVENTARIO,2026-05,,Almacen,123768
+MARKETING,2026-06,Paid Search,Publicidad,463
+MARKETING,2026-06,Meta Ads,Publicidad,676
+MARKETING,2026-06,Organico,Publicidad,59
+MARKETING,2026-06,Email,Publicidad,26
+MARKETING,2026-06,Mercado Libre,Publicidad,282
+GASTO_FIJO,2026-06,,Administracion,19000
+GASTO_FIJO,2026-06,,Logistica,4000
+INVENTARIO,2026-06,,Almacen,122210
+MARKETING,2026-07,Paid Search,Publicidad,538
+MARKETING,2026-07,Meta Ads,Publicidad,591
+MARKETING,2026-07,Organico,Publicidad,75
+MARKETING,2026-07,Email,Publicidad,21
+MARKETING,2026-07,Mercado Libre,Publicidad,237
+GASTO_FIJO,2026-07,,Administracion,19500
+GASTO_FIJO,2026-07,,Logistica,4000
+INVENTARIO,2026-07,,Almacen,122230
+MARKETING,2026-08,Paid Search,Publicidad,401
+MARKETING,2026-08,Meta Ads,Publicidad,600
+MARKETING,2026-08,Organico,Publicidad,72
+MARKETING,2026-08,Email,Publicidad,32
+MARKETING,2026-08,Mercado Libre,Publicidad,320
+GASTO_FIJO,2026-08,,Administracion,20000
+GASTO_FIJO,2026-08,,Logistica,4000
+INVENTARIO,2026-08,,Almacen,135362
+MARKETING,2026-09,Paid Search,Publicidad,613
+MARKETING,2026-09,Meta Ads,Publicidad,567
+MARKETING,2026-09,Organico,Publicidad,95
+MARKETING,2026-09,Email,Publicidad,46
+MARKETING,2026-09,Mercado Libre,Publicidad,407
+GASTO_FIJO,2026-09,,Administracion,20500
+GASTO_FIJO,2026-09,,Logistica,4000
+INVENTARIO,2026-09,,Almacen,138114
+MARKETING,2026-10,Paid Search,Publicidad,451
+MARKETING,2026-10,Meta Ads,Publicidad,582
+MARKETING,2026-10,Organico,Publicidad,96
+MARKETING,2026-10,Email,Publicidad,29
+MARKETING,2026-10,Mercado Libre,Publicidad,294
+GASTO_FIJO,2026-10,,Administracion,21000
+GASTO_FIJO,2026-10,,Logistica,4000
+INVENTARIO,2026-10,,Almacen,138364

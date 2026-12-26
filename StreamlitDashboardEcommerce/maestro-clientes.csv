@@ -1,0 +1,1644 @@
+customer_id,nombre,ciudad,departamento,fecha_registro,total_ordenes,segmento
+C-0001,Daniela Vargas,Bucaramanga,Santander,2025-11-06,2,Recurrente
+C-0002,Manuela Perez,Bogota,Cundinamarca,2025-11-07,3,Recurrente
+C-0003,Valentina Hernandez,Barranquilla,Atlantico,2025-11-24,3,Recurrente
+C-0004,Felipe Torres,Pereira,Risaralda,2025-11-28,4,Leal
+C-0005,Santiago Lopez,Pereira,Risaralda,2025-11-04,5,Leal
+C-0006,Sofia Vargas,Medellin,Antioquia,2025-11-13,7,Leal
+C-0007,Sofia Quintero,Medellin,Antioquia,2025-11-30,3,Recurrente
+C-0008,Camila Torres,Cali,Valle del Cauca,2025-11-06,6,Leal
+C-0009,Andres Vargas,Pereira,Risaralda,2025-11-02,1,Nuevo
+C-0010,Santiago Vargas,Cali,Valle del Cauca,2025-11-06,5,Leal
+C-0011,Andres Hernandez,Cartagena,Bolivar,2025-11-01,4,Leal
+C-0012,Felipe Vargas,Barranquilla,Atlantico,2025-11-23,2,Recurrente
+C-0013,Juan Lopez,Medellin,Antioquia,2025-11-25,3,Recurrente
+C-0014,Felipe Perez,Pereira,Risaralda,2025-11-20,2,Recurrente
+C-0015,Camila Castano,Medellin,Antioquia,2025-11-16,4,Leal
+C-0016,Daniela Perez,Bogota,Cundinamarca,2025-11-17,5,Leal
+C-0017,Valentina Hernandez,Pereira,Risaralda,2025-11-06,6,Leal
+C-0018,Felipe Salazar,Bucaramanga,Santander,2025-11-17,1,Nuevo
+C-0019,Mateo Moreno,Pereira,Risaralda,2025-11-28,2,Recurrente
+C-0020,Mateo Vargas,Barranquilla,Atlantico,2025-11-23,3,Recurrente
+C-0021,Valentina Gomez,Medellin,Antioquia,2025-11-18,4,Leal
+C-0022,Nicolas Lopez,Bogota,Cundinamarca,2025-11-13,2,Recurrente
+C-0023,Manuela Salazar,Medellin,Antioquia,2025-11-26,4,Leal
+C-0024,Nicolas Salazar,Medellin,Antioquia,2025-11-10,5,Leal
+C-0025,Valentina Vargas,Medellin,Antioquia,2025-11-12,4,Leal
+C-0026,Manuela Quintero,Pereira,Risaralda,2025-11-25,4,Leal
+C-0027,Valentina Moreno,Medellin,Antioquia,2025-11-23,3,Recurrente
+C-0028,Felipe Vargas,Pereira,Risaralda,2025-11-30,3,Recurrente
+C-0029,Felipe Hernandez,Medellin,Antioquia,2025-11-28,3,Recurrente
+C-0030,Andres Hernandez,Cali,Valle del Cauca,2025-11-14,2,Recurrente
+C-0031,Daniela Martinez,Bogota,Cundinamarca,2025-11-20,6,Leal
+C-0032,Camila Salazar,Cali,Valle del Cauca,2025-11-25,3,Recurrente
+C-0033,Camila Quintero,Bogota,Cundinamarca,2025-11-28,2,Recurrente
+C-0034,Nicolas Hernandez,Bogota,Cundinamarca,2025-11-22,1,Nuevo
+C-0035,Manuela Martinez,Bogota,Cundinamarca,2025-11-09,1,Nuevo
+C-0036,Mateo Torres,Bucaramanga,Santander,2025-11-26,3,Recurrente
+C-0037,Felipe Hernandez,Medellin,Antioquia,2025-11-20,3,Recurrente
+C-0038,Andres Quintero,Bogota,Cundinamarca,2025-11-29,2,Recurrente
+C-0039,Felipe Moreno,Bucaramanga,Santander,2025-11-29,4,Leal
+C-0040,Valentina Lopez,Medellin,Antioquia,2025-11-24,1,Nuevo
+C-0041,Camila Torres,Medellin,Antioquia,2025-11-17,4,Leal
+C-0042,Maria Torres,Bogota,Cundinamarca,2025-11-10,4,Leal
+C-0043,Manuela Rodriguez,Pereira,Risaralda,2025-11-18,4,Leal
+C-0044,Nicolas Rodriguez,Bogota,Cundinamarca,2025-11-16,2,Recurrente
+C-0045,Andres Rodriguez,Cali,Valle del Cauca,2025-11-04,3,Recurrente
+C-0046,Santiago Hernandez,Pereira,Risaralda,2025-11-17,2,Recurrente
+C-0047,Mateo Perez,Bogota,Cundinamarca,2025-11-12,3,Recurrente
+C-0048,Maria Perez,Cali,Valle del Cauca,2025-11-09,2,Recurrente
+C-0049,Valentina Quintero,Bogota,Cundinamarca,2025-11-06,5,Leal
+C-0050,Daniela Torres,Bogota,Cundinamarca,2025-11-26,1,Nuevo
+C-0051,Manuela Vargas,Bogota,Cundinamarca,2025-11-25,3,Recurrente
+C-0052,Juan Vargas,Cali,Valle del Cauca,2025-11-07,5,Leal
+C-0053,Camila Perez,Bucaramanga,Santander,2025-11-19,3,Recurrente
+C-0054,Daniela Quintero,Medellin,Antioquia,2025-11-02,4,Leal
+C-0055,Manuela Torres,Cartagena,Bolivar,2025-11-12,3,Recurrente
+C-0056,Juan Vargas,Bogota,Cundinamarca,2025-11-29,2,Recurrente
+C-0057,Daniela Lopez,Pereira,Risaralda,2025-11-23,4,Leal
+C-0058,Felipe Salazar,Bucaramanga,Santander,2025-11-08,1,Nuevo
+C-0059,Manuela Torres,Medellin,Antioquia,2025-11-26,3,Recurrente
+C-0060,Andres Lopez,Pereira,Risaralda,2025-11-12,1,Nuevo
+C-0061,Andres Castano,Medellin,Antioquia,2025-11-21,1,Nuevo
+C-0062,Daniela Martinez,Bogota,Cundinamarca,2025-11-26,3,Recurrente
+C-0063,Mateo Lopez,Cali,Valle del Cauca,2025-11-16,2,Recurrente
+C-0064,Felipe Gomez,Bogota,Cundinamarca,2025-11-04,5,Leal
+C-0065,Valentina Vargas,Medellin,Antioquia,2025-11-04,1,Nuevo
+C-0066,Santiago Hernandez,Bogota,Cundinamarca,2025-11-15,1,Nuevo
+C-0067,Valentina Moreno,Cali,Valle del Cauca,2025-11-17,2,Recurrente
+C-0068,Nicolas Moreno,Pereira,Risaralda,2025-11-12,2,Recurrente
+C-0069,Mateo Martinez,Medellin,Antioquia,2025-11-04,4,Leal
+C-0070,Maria Lopez,Cali,Valle del Cauca,2025-11-13,3,Recurrente
+C-0071,Maria Hernandez,Bucaramanga,Santander,2025-11-17,2,Recurrente
+C-0072,Juan Castano,Cali,Valle del Cauca,2025-11-18,2,Recurrente
+C-0073,Juan Torres,Bogota,Cundinamarca,2025-11-22,2,Recurrente
+C-0074,Sofia Hernandez,Pereira,Risaralda,2025-11-17,1,Nuevo
+C-0075,Manuela Quintero,Bogota,Cundinamarca,2025-11-22,2,Recurrente
+C-0076,Andres Salazar,Cartagena,Bolivar,2025-11-22,5,Leal
+C-0077,Sofia Castano,Cartagena,Bolivar,2025-11-13,4,Leal
+C-0078,Camila Gomez,Cali,Valle del Cauca,2025-11-27,1,Nuevo
+C-0079,Manuela Gomez,Cartagena,Bolivar,2025-11-21,2,Recurrente
+C-0080,Manuela Lopez,Cartagena,Bolivar,2025-11-30,2,Recurrente
+C-0081,Sofia Quintero,Bogota,Cundinamarca,2025-11-23,6,Leal
+C-0082,Camila Vargas,Medellin,Antioquia,2025-11-06,3,Recurrente
+C-0083,Camila Lopez,Barranquilla,Atlantico,2025-11-21,1,Nuevo
+C-0084,Sofia Moreno,Barranquilla,Atlantico,2025-11-21,2,Recurrente
+C-0085,Juan Martinez,Pereira,Risaralda,2025-11-25,2,Recurrente
+C-0086,Andres Lopez,Pereira,Risaralda,2025-11-07,2,Recurrente
+C-0087,Mateo Gomez,Barranquilla,Atlantico,2025-11-01,1,Nuevo
+C-0088,Nicolas Rodriguez,Cali,Valle del Cauca,2025-11-26,3,Recurrente
+C-0089,Nicolas Perez,Pereira,Risaralda,2025-11-17,2,Recurrente
+C-0090,Nicolas Vargas,Medellin,Antioquia,2025-11-30,2,Recurrente
+C-0091,Nicolas Moreno,Pereira,Risaralda,2025-11-02,1,Nuevo
+C-0092,Valentina Salazar,Barranquilla,Atlantico,2025-11-09,3,Recurrente
+C-0093,Santiago Hernandez,Pereira,Risaralda,2025-11-09,3,Recurrente
+C-0094,Manuela Perez,Bogota,Cundinamarca,2025-11-28,2,Recurrente
+C-0095,Sofia Quintero,Cali,Valle del Cauca,2025-11-06,2,Recurrente
+C-0096,Juan Lopez,Bogota,Cundinamarca,2025-11-24,4,Leal
+C-0097,Manuela Quintero,Bogota,Cundinamarca,2025-11-11,3,Recurrente
+C-0098,Mateo Vargas,Medellin,Antioquia,2025-11-29,2,Recurrente
+C-0099,Maria Lopez,Cartagena,Bolivar,2025-11-13,2,Recurrente
+C-0100,Maria Moreno,Cartagena,Bolivar,2025-11-12,1,Nuevo
+C-0101,Santiago Salazar,Medellin,Antioquia,2025-11-03,4,Leal
+C-0102,Camila Moreno,Bucaramanga,Santander,2025-11-06,3,Recurrente
+C-0103,Camila Torres,Pereira,Risaralda,2025-11-13,3,Recurrente
+C-0104,Nicolas Martinez,Medellin,Antioquia,2025-11-20,3,Recurrente
+C-0105,Santiago Torres,Bogota,Cundinamarca,2025-11-09,4,Leal
+C-0106,Maria Lopez,Bucaramanga,Santander,2025-11-10,1,Nuevo
+C-0107,Daniela Hernandez,Bogota,Cundinamarca,2025-11-21,3,Recurrente
+C-0108,Manuela Quintero,Pereira,Risaralda,2025-11-07,3,Recurrente
+C-0109,Maria Moreno,Bogota,Cundinamarca,2025-11-17,2,Recurrente
+C-0110,Daniela Hernandez,Medellin,Antioquia,2025-11-09,1,Nuevo
+C-0111,Santiago Perez,Bogota,Cundinamarca,2025-11-01,2,Recurrente
+C-0112,Felipe Castano,Medellin,Antioquia,2025-11-01,4,Leal
+C-0113,Valentina Hernandez,Barranquilla,Atlantico,2025-11-02,3,Recurrente
+C-0114,Andres Castano,Pereira,Risaralda,2025-11-11,4,Leal
+C-0115,Camila Moreno,Bogota,Cundinamarca,2025-11-08,2,Recurrente
+C-0116,Maria Martinez,Pereira,Risaralda,2025-11-24,1,Nuevo
+C-0117,Maria Rodriguez,Bogota,Cundinamarca,2025-11-08,1,Nuevo
+C-0118,Manuela Castano,Bucaramanga,Santander,2025-11-14,2,Recurrente
+C-0119,Daniela Salazar,Cali,Valle del Cauca,2025-11-01,3,Recurrente
+C-0120,Nicolas Quintero,Bogota,Cundinamarca,2025-11-23,3,Recurrente
+C-0121,Santiago Quintero,Cali,Valle del Cauca,2025-11-27,6,Leal
+C-0122,Sofia Lopez,Bucaramanga,Santander,2025-11-08,2,Recurrente
+C-0123,Santiago Salazar,Medellin,Antioquia,2025-11-11,1,Nuevo
+C-0124,Daniela Lopez,Pereira,Risaralda,2025-11-30,1,Nuevo
+C-0125,Valentina Lopez,Medellin,Antioquia,2025-11-19,2,Recurrente
+C-0126,Camila Gomez,Bogota,Cundinamarca,2025-11-11,2,Recurrente
+C-0127,Mateo Hernandez,Bogota,Cundinamarca,2025-11-13,2,Recurrente
+C-0128,Camila Gomez,Bucaramanga,Santander,2025-11-15,4,Leal
+C-0129,Camila Gomez,Bogota,Cundinamarca,2025-11-03,4,Leal
+C-0130,Camila Castano,Pereira,Risaralda,2025-11-27,2,Recurrente
+C-0131,Maria Martinez,Bucaramanga,Santander,2025-11-25,1,Nuevo
+C-0132,Sofia Rodriguez,Cartagena,Bolivar,2025-11-01,2,Recurrente
+C-0133,Felipe Torres,Pereira,Risaralda,2025-11-20,1,Nuevo
+C-0134,Nicolas Hernandez,Medellin,Antioquia,2025-11-20,2,Recurrente
+C-0135,Daniela Hernandez,Medellin,Antioquia,2025-11-30,1,Nuevo
+C-0136,Nicolas Perez,Pereira,Risaralda,2025-11-11,4,Leal
+C-0137,Nicolas Quintero,Bogota,Cundinamarca,2025-11-23,3,Recurrente
+C-0138,Nicolas Gomez,Cali,Valle del Cauca,2025-11-08,1,Nuevo
+C-0139,Maria Vargas,Cali,Valle del Cauca,2025-11-23,4,Leal
+C-0140,Manuela Quintero,Medellin,Antioquia,2025-11-08,4,Leal
+C-0141,Manuela Quintero,Cartagena,Bolivar,2025-11-30,2,Recurrente
+C-0142,Daniela Salazar,Pereira,Risaralda,2025-11-05,3,Recurrente
+C-0143,Juan Gomez,Barranquilla,Atlantico,2025-11-06,4,Leal
+C-0144,Manuela Torres,Bogota,Cundinamarca,2025-11-08,2,Recurrente
+C-0145,Juan Martinez,Pereira,Risaralda,2025-11-04,1,Nuevo
+C-0146,Nicolas Castano,Bogota,Cundinamarca,2025-11-01,2,Recurrente
+C-0147,Daniela Vargas,Bogota,Cundinamarca,2025-11-23,4,Leal
+C-0148,Manuela Vargas,Pereira,Risaralda,2025-11-06,1,Nuevo
+C-0149,Camila Moreno,Bogota,Cundinamarca,2025-11-29,2,Recurrente
+C-0150,Juan Moreno,Bogota,Cundinamarca,2025-11-18,3,Recurrente
+C-0151,Andres Quintero,Pereira,Risaralda,2025-11-25,1,Nuevo
+C-0152,Mateo Gomez,Cali,Valle del Cauca,2025-11-17,2,Recurrente
+C-0153,Maria Perez,Bogota,Cundinamarca,2025-11-28,1,Nuevo
+C-0154,Camila Rodriguez,Pereira,Risaralda,2025-11-18,1,Nuevo
+C-0155,Manuela Torres,Medellin,Antioquia,2025-11-07,1,Nuevo
+C-0156,Mateo Vargas,Medellin,Antioquia,2025-11-22,3,Recurrente
+C-0157,Andres Gomez,Cartagena,Bolivar,2025-11-22,4,Leal
+C-0158,Santiago Lopez,Bogota,Cundinamarca,2025-11-24,1,Nuevo
+C-0159,Juan Hernandez,Bogota,Cundinamarca,2025-11-05,3,Recurrente
+C-0160,Manuela Castano,Bogota,Cundinamarca,2025-11-23,4,Leal
+C-0161,Mateo Rodriguez,Bogota,Cundinamarca,2025-11-28,2,Recurrente
+C-0162,Juan Gomez,Medellin,Antioquia,2025-11-10,2,Recurrente
+C-0163,Juan Vargas,Medellin,Antioquia,2025-11-02,3,Recurrente
+C-0164,Andres Vargas,Bucaramanga,Santander,2025-11-05,2,Recurrente
+C-0165,Sofia Hernandez,Pereira,Risaralda,2025-11-12,2,Recurrente
+C-0166,Maria Castano,Barranquilla,Atlantico,2025-11-30,1,Nuevo
+C-0167,Andres Gomez,Pereira,Risaralda,2025-11-07,1,Nuevo
+C-0168,Valentina Hernandez,Cali,Valle del Cauca,2025-11-08,1,Nuevo
+C-0169,Mateo Moreno,Barranquilla,Atlantico,2025-11-22,3,Recurrente
+C-0170,Sofia Quintero,Medellin,Antioquia,2025-11-28,3,Recurrente
+C-0171,Andres Quintero,Bogota,Cundinamarca,2025-11-10,1,Nuevo
+C-0172,Maria Castano,Pereira,Risaralda,2025-11-27,2,Recurrente
+C-0173,Juan Perez,Bogota,Cundinamarca,2025-11-28,2,Recurrente
+C-0174,Camila Salazar,Bogota,Cundinamarca,2025-11-27,2,Recurrente
+C-0175,Daniela Lopez,Bogota,Cundinamarca,2025-11-27,2,Recurrente
+C-0176,Santiago Perez,Pereira,Risaralda,2025-11-13,3,Recurrente
+C-0177,Juan Quintero,Pereira,Risaralda,2025-11-17,2,Recurrente
+C-0178,Mateo Martinez,Bogota,Cundinamarca,2025-11-05,2,Recurrente
+C-0179,Felipe Salazar,Medellin,Antioquia,2025-11-06,3,Recurrente
+C-0180,Mateo Rodriguez,Medellin,Antioquia,2025-11-03,2,Recurrente
+C-0181,Santiago Gomez,Pereira,Risaralda,2025-11-18,4,Leal
+C-0182,Manuela Moreno,Bogota,Cundinamarca,2025-11-13,1,Nuevo
+C-0183,Sofia Torres,Medellin,Antioquia,2025-11-29,3,Recurrente
+C-0184,Andres Torres,Barranquilla,Atlantico,2025-11-16,2,Recurrente
+C-0185,Santiago Perez,Barranquilla,Atlantico,2025-11-30,2,Recurrente
+C-0186,Nicolas Salazar,Pereira,Risaralda,2025-11-10,2,Recurrente
+C-0187,Felipe Hernandez,Cali,Valle del Cauca,2025-11-27,1,Nuevo
+C-0188,Andres Hernandez,Cali,Valle del Cauca,2025-11-25,2,Recurrente
+C-0189,Mateo Torres,Pereira,Risaralda,2025-11-08,4,Leal
+C-0190,Nicolas Castano,Pereira,Risaralda,2025-11-02,4,Leal
+C-0191,Juan Perez,Pereira,Risaralda,2025-11-08,2,Recurrente
+C-0192,Camila Lopez,Bogota,Cundinamarca,2025-11-13,1,Nuevo
+C-0193,Camila Hernandez,Bucaramanga,Santander,2025-11-18,2,Recurrente
+C-0194,Maria Rodriguez,Pereira,Risaralda,2025-11-25,1,Nuevo
+C-0195,Andres Salazar,Bucaramanga,Santander,2025-11-02,2,Recurrente
+C-0196,Manuela Hernandez,Cali,Valle del Cauca,2025-11-23,1,Nuevo
+C-0197,Mateo Perez,Cali,Valle del Cauca,2025-11-30,2,Recurrente
+C-0198,Santiago Gomez,Medellin,Antioquia,2025-11-07,2,Recurrente
+C-0199,Maria Castano,Bogota,Cundinamarca,2025-11-21,3,Recurrente
+C-0200,Manuela Castano,Bogota,Cundinamarca,2025-11-19,3,Recurrente
+C-0201,Nicolas Quintero,Bogota,Cundinamarca,2025-11-11,1,Nuevo
+C-0202,Felipe Perez,Bogota,Cundinamarca,2025-11-08,1,Nuevo
+C-0203,Nicolas Torres,Pereira,Risaralda,2025-11-16,2,Recurrente
+C-0204,Sofia Perez,Pereira,Risaralda,2025-11-13,2,Recurrente
+C-0205,Mateo Gomez,Pereira,Risaralda,2025-11-03,2,Recurrente
+C-0206,Mateo Moreno,Pereira,Risaralda,2025-11-10,3,Recurrente
+C-0207,Andres Gomez,Pereira,Risaralda,2025-11-08,4,Leal
+C-0208,Mateo Salazar,Bogota,Cundinamarca,2025-11-04,1,Nuevo
+C-0209,Daniela Rodriguez,Barranquilla,Atlantico,2025-11-19,2,Recurrente
+C-0210,Nicolas Martinez,Cali,Valle del Cauca,2025-11-15,2,Recurrente
+C-0211,Manuela Torres,Cali,Valle del Cauca,2025-11-20,2,Recurrente
+C-0212,Juan Torres,Bogota,Cundinamarca,2025-11-28,1,Nuevo
+C-0213,Nicolas Rodriguez,Cali,Valle del Cauca,2025-11-24,2,Recurrente
+C-0214,Sofia Moreno,Bogota,Cundinamarca,2025-11-12,1,Nuevo
+C-0215,Felipe Rodriguez,Cali,Valle del Cauca,2025-11-30,2,Recurrente
+C-0216,Felipe Martinez,Pereira,Risaralda,2025-11-27,2,Recurrente
+C-0217,Felipe Castano,Medellin,Antioquia,2025-11-14,3,Recurrente
+C-0218,Manuela Moreno,Bogota,Cundinamarca,2025-11-04,3,Recurrente
+C-0219,Sofia Rodriguez,Cali,Valle del Cauca,2025-11-05,2,Recurrente
+C-0220,Camila Quintero,Bogota,Cundinamarca,2025-11-21,1,Nuevo
+C-0221,Valentina Gomez,Medellin,Antioquia,2025-11-20,2,Recurrente
+C-0222,Daniela Castano,Cali,Valle del Cauca,2025-11-07,2,Recurrente
+C-0223,Andres Martinez,Bogota,Cundinamarca,2025-11-19,1,Nuevo
+C-0224,Nicolas Salazar,Barranquilla,Atlantico,2025-11-12,2,Recurrente
+C-0225,Juan Gomez,Pereira,Risaralda,2025-11-19,2,Recurrente
+C-0226,Daniela Salazar,Cali,Valle del Cauca,2025-11-09,1,Nuevo
+C-0227,Mateo Castano,Pereira,Risaralda,2025-11-28,2,Recurrente
+C-0228,Santiago Rodriguez,Pereira,Risaralda,2025-11-21,2,Recurrente
+C-0229,Manuela Gomez,Bogota,Cundinamarca,2025-11-13,1,Nuevo
+C-0230,Maria Torres,Cali,Valle del Cauca,2025-11-16,1,Nuevo
+C-0231,Camila Vargas,Cali,Valle del Cauca,2025-11-05,2,Recurrente
+C-0232,Sofia Torres,Pereira,Risaralda,2025-11-18,2,Recurrente
+C-0233,Santiago Moreno,Medellin,Antioquia,2025-11-30,3,Recurrente
+C-0234,Juan Moreno,Cali,Valle del Cauca,2025-11-02,2,Recurrente
+C-0235,Andres Martinez,Medellin,Antioquia,2025-11-07,1,Nuevo
+C-0236,Manuela Gomez,Pereira,Risaralda,2025-11-22,2,Recurrente
+C-0237,Camila Castano,Bogota,Cundinamarca,2025-11-10,2,Recurrente
+C-0238,Maria Gomez,Medellin,Antioquia,2025-11-10,1,Nuevo
+C-0239,Felipe Hernandez,Bogota,Cundinamarca,2025-11-04,2,Recurrente
+C-0240,Felipe Martinez,Barranquilla,Atlantico,2025-11-12,1,Nuevo
+C-0241,Sofia Perez,Pereira,Risaralda,2025-11-25,2,Recurrente
+C-0242,Felipe Castano,Cali,Valle del Cauca,2025-11-27,1,Nuevo
+C-0243,Juan Perez,Medellin,Antioquia,2025-11-20,2,Recurrente
+C-0244,Nicolas Hernandez,Medellin,Antioquia,2025-11-14,3,Recurrente
+C-0245,Sofia Vargas,Medellin,Antioquia,2025-11-25,2,Recurrente
+C-0246,Nicolas Torres,Medellin,Antioquia,2025-11-11,3,Recurrente
+C-0247,Valentina Moreno,Cartagena,Bolivar,2025-11-20,1,Nuevo
+C-0248,Santiago Gomez,Bogota,Cundinamarca,2025-11-16,1,Nuevo
+C-0249,Maria Martinez,Cartagena,Bolivar,2025-11-11,1,Nuevo
+C-0250,Maria Lopez,Bogota,Cundinamarca,2025-11-23,2,Recurrente
+C-0251,Daniela Hernandez,Cartagena,Bolivar,2025-11-16,1,Nuevo
+C-0252,Mateo Rodriguez,Cali,Valle del Cauca,2025-11-13,1,Nuevo
+C-0253,Santiago Castano,Cali,Valle del Cauca,2025-11-05,2,Recurrente
+C-0254,Santiago Lopez,Bogota,Cundinamarca,2025-11-22,3,Recurrente
+C-0255,Manuela Torres,Medellin,Antioquia,2025-11-16,1,Nuevo
+C-0256,Maria Hernandez,Bogota,Cundinamarca,2025-11-28,1,Nuevo
+C-0257,Camila Salazar,Medellin,Antioquia,2025-11-12,3,Recurrente
+C-0258,Nicolas Lopez,Cali,Valle del Cauca,2025-11-24,1,Nuevo
+C-0259,Mateo Gomez,Bogota,Cundinamarca,2025-11-25,2,Recurrente
+C-0260,Valentina Perez,Bogota,Cundinamarca,2025-11-29,2,Recurrente
+C-0261,Valentina Lopez,Bogota,Cundinamarca,2025-11-09,1,Nuevo
+C-0262,Nicolas Lopez,Cali,Valle del Cauca,2025-11-11,3,Recurrente
+C-0263,Santiago Rodriguez,Bogota,Cundinamarca,2025-11-13,1,Nuevo
+C-0264,Valentina Moreno,Pereira,Risaralda,2025-11-07,1,Nuevo
+C-0265,Manuela Castano,Bogota,Cundinamarca,2025-11-07,1,Nuevo
+C-0266,Manuela Vargas,Cali,Valle del Cauca,2025-11-01,3,Recurrente
+C-0267,Nicolas Moreno,Pereira,Risaralda,2025-11-07,2,Recurrente
+C-0268,Manuela Gomez,Barranquilla,Atlantico,2025-11-27,2,Recurrente
+C-0269,Andres Rodriguez,Medellin,Antioquia,2025-11-25,1,Nuevo
+C-0270,Camila Martinez,Bogota,Cundinamarca,2025-11-17,1,Nuevo
+C-0271,Santiago Gomez,Cali,Valle del Cauca,2025-11-12,2,Recurrente
+C-0272,Valentina Salazar,Medellin,Antioquia,2025-11-02,2,Recurrente
+C-0273,Sofia Castano,Bogota,Cundinamarca,2025-11-12,2,Recurrente
+C-0274,Juan Castano,Pereira,Risaralda,2025-11-18,1,Nuevo
+C-0275,Manuela Torres,Bogota,Cundinamarca,2025-11-25,1,Nuevo
+C-0276,Mateo Hernandez,Cali,Valle del Cauca,2025-11-01,4,Leal
+C-0277,Juan Martinez,Bucaramanga,Santander,2025-11-28,2,Recurrente
+C-0278,Mateo Lopez,Cartagena,Bolivar,2025-11-04,4,Leal
+C-0279,Daniela Torres,Pereira,Risaralda,2025-11-17,2,Recurrente
+C-0280,Camila Torres,Cali,Valle del Cauca,2025-11-12,3,Recurrente
+C-0281,Nicolas Castano,Cali,Valle del Cauca,2025-11-25,1,Nuevo
+C-0282,Manuela Torres,Bogota,Cundinamarca,2025-11-01,2,Recurrente
+C-0283,Felipe Salazar,Medellin,Antioquia,2025-11-25,3,Recurrente
+C-0284,Juan Martinez,Medellin,Antioquia,2025-11-29,3,Recurrente
+C-0285,Sofia Lopez,Pereira,Risaralda,2025-11-01,3,Recurrente
+C-0286,Mateo Moreno,Bogota,Cundinamarca,2025-11-17,2,Recurrente
+C-0287,Felipe Moreno,Cartagena,Bolivar,2025-11-25,2,Recurrente
+C-0288,Juan Gomez,Cartagena,Bolivar,2025-11-02,2,Recurrente
+C-0289,Felipe Moreno,Cali,Valle del Cauca,2025-12-05,3,Recurrente
+C-0290,Manuela Quintero,Bogota,Cundinamarca,2025-12-20,2,Recurrente
+C-0291,Daniela Martinez,Medellin,Antioquia,2025-12-12,1,Nuevo
+C-0292,Sofia Lopez,Bucaramanga,Santander,2025-12-09,2,Recurrente
+C-0293,Valentina Castano,Cali,Valle del Cauca,2025-12-13,3,Recurrente
+C-0294,Manuela Moreno,Medellin,Antioquia,2025-12-05,3,Recurrente
+C-0295,Maria Vargas,Bogota,Cundinamarca,2025-12-20,1,Nuevo
+C-0296,Camila Martinez,Bogota,Cundinamarca,2025-12-16,1,Nuevo
+C-0297,Manuela Torres,Cali,Valle del Cauca,2025-12-30,1,Nuevo
+C-0298,Nicolas Quintero,Medellin,Antioquia,2025-12-26,3,Recurrente
+C-0299,Valentina Castano,Pereira,Risaralda,2025-12-08,2,Recurrente
+C-0300,Camila Castano,Pereira,Risaralda,2025-12-10,2,Recurrente
+C-0301,Juan Torres,Bogota,Cundinamarca,2025-12-02,1,Nuevo
+C-0302,Sofia Castano,Bogota,Cundinamarca,2025-12-05,2,Recurrente
+C-0303,Valentina Lopez,Bogota,Cundinamarca,2025-12-23,1,Nuevo
+C-0304,Santiago Perez,Bogota,Cundinamarca,2025-12-15,2,Recurrente
+C-0305,Daniela Rodriguez,Pereira,Risaralda,2025-12-07,4,Leal
+C-0306,Santiago Moreno,Cali,Valle del Cauca,2025-12-04,3,Recurrente
+C-0307,Mateo Castano,Medellin,Antioquia,2025-12-12,1,Nuevo
+C-0308,Felipe Perez,Bogota,Cundinamarca,2025-12-13,1,Nuevo
+C-0309,Andres Vargas,Medellin,Antioquia,2025-12-18,3,Recurrente
+C-0310,Juan Torres,Barranquilla,Atlantico,2025-12-30,1,Nuevo
+C-0311,Camila Castano,Bogota,Cundinamarca,2025-12-21,1,Nuevo
+C-0312,Daniela Torres,Bucaramanga,Santander,2025-12-25,2,Recurrente
+C-0313,Valentina Hernandez,Medellin,Antioquia,2025-12-10,4,Leal
+C-0314,Sofia Castano,Medellin,Antioquia,2025-12-23,3,Recurrente
+C-0315,Maria Castano,Pereira,Risaralda,2025-12-09,4,Leal
+C-0316,Camila Castano,Cali,Valle del Cauca,2025-12-24,2,Recurrente
+C-0317,Valentina Perez,Medellin,Antioquia,2025-12-24,1,Nuevo
+C-0318,Mateo Perez,Barranquilla,Atlantico,2025-12-02,2,Recurrente
+C-0319,Maria Martinez,Cartagena,Bolivar,2025-12-26,3,Recurrente
+C-0320,Andres Martinez,Bogota,Cundinamarca,2025-12-03,1,Nuevo
+C-0321,Daniela Torres,Medellin,Antioquia,2025-12-15,1,Nuevo
+C-0322,Maria Gomez,Bogota,Cundinamarca,2025-12-07,2,Recurrente
+C-0323,Daniela Perez,Medellin,Antioquia,2025-12-06,3,Recurrente
+C-0324,Manuela Torres,Bogota,Cundinamarca,2025-12-17,4,Leal
+C-0325,Manuela Quintero,Pereira,Risaralda,2025-12-13,3,Recurrente
+C-0326,Santiago Salazar,Bogota,Cundinamarca,2025-12-22,2,Recurrente
+C-0327,Sofia Castano,Cartagena,Bolivar,2025-12-24,1,Nuevo
+C-0328,Sofia Hernandez,Bogota,Cundinamarca,2025-12-08,2,Recurrente
+C-0329,Felipe Torres,Pereira,Risaralda,2025-12-10,1,Nuevo
+C-0330,Santiago Gomez,Bogota,Cundinamarca,2025-12-31,1,Nuevo
+C-0331,Nicolas Hernandez,Bogota,Cundinamarca,2025-12-11,1,Nuevo
+C-0332,Mateo Quintero,Bogota,Cundinamarca,2025-12-09,2,Recurrente
+C-0333,Daniela Torres,Medellin,Antioquia,2025-12-14,3,Recurrente
+C-0334,Valentina Perez,Medellin,Antioquia,2025-12-29,3,Recurrente
+C-0335,Andres Salazar,Bogota,Cundinamarca,2025-12-21,2,Recurrente
+C-0336,Juan Hernandez,Pereira,Risaralda,2025-12-31,4,Leal
+C-0337,Camila Torres,Pereira,Risaralda,2025-12-09,1,Nuevo
+C-0338,Santiago Rodriguez,Bogota,Cundinamarca,2025-12-30,2,Recurrente
+C-0339,Manuela Hernandez,Bucaramanga,Santander,2025-12-07,1,Nuevo
+C-0340,Camila Perez,Barranquilla,Atlantico,2025-12-16,1,Nuevo
+C-0341,Andres Rodriguez,Bogota,Cundinamarca,2025-12-29,3,Recurrente
+C-0342,Nicolas Castano,Barranquilla,Atlantico,2025-12-07,3,Recurrente
+C-0343,Manuela Vargas,Bogota,Cundinamarca,2025-12-18,1,Nuevo
+C-0344,Camila Lopez,Pereira,Risaralda,2025-12-07,1,Nuevo
+C-0345,Sofia Perez,Bogota,Cundinamarca,2025-12-18,4,Leal
+C-0346,Mateo Moreno,Bogota,Cundinamarca,2025-12-11,1,Nuevo
+C-0347,Camila Quintero,Bogota,Cundinamarca,2025-12-24,2,Recurrente
+C-0348,Nicolas Moreno,Medellin,Antioquia,2025-12-29,1,Nuevo
+C-0349,Camila Torres,Bucaramanga,Santander,2025-12-13,2,Recurrente
+C-0350,Mateo Castano,Medellin,Antioquia,2025-12-20,1,Nuevo
+C-0351,Santiago Lopez,Medellin,Antioquia,2025-12-01,4,Leal
+C-0352,Camila Martinez,Medellin,Antioquia,2025-12-09,3,Recurrente
+C-0353,Maria Castano,Cali,Valle del Cauca,2025-12-06,1,Nuevo
+C-0354,Valentina Perez,Medellin,Antioquia,2025-12-19,3,Recurrente
+C-0355,Juan Castano,Bogota,Cundinamarca,2025-12-14,2,Recurrente
+C-0356,Andres Salazar,Cali,Valle del Cauca,2025-12-21,3,Recurrente
+C-0357,Andres Castano,Medellin,Antioquia,2025-12-31,2,Recurrente
+C-0358,Felipe Gomez,Cali,Valle del Cauca,2025-12-21,1,Nuevo
+C-0359,Andres Moreno,Pereira,Risaralda,2025-12-22,2,Recurrente
+C-0360,Manuela Martinez,Bogota,Cundinamarca,2025-12-30,1,Nuevo
+C-0361,Maria Quintero,Barranquilla,Atlantico,2025-12-21,2,Recurrente
+C-0362,Daniela Vargas,Cali,Valle del Cauca,2025-12-11,2,Recurrente
+C-0363,Andres Rodriguez,Pereira,Risaralda,2025-12-31,1,Nuevo
+C-0364,Camila Castano,Bogota,Cundinamarca,2025-12-24,1,Nuevo
+C-0365,Nicolas Vargas,Pereira,Risaralda,2025-12-03,1,Nuevo
+C-0366,Nicolas Rodriguez,Cali,Valle del Cauca,2025-12-19,3,Recurrente
+C-0367,Sofia Vargas,Pereira,Risaralda,2025-12-09,1,Nuevo
+C-0368,Sofia Quintero,Medellin,Antioquia,2025-12-24,3,Recurrente
+C-0369,Camila Quintero,Bucaramanga,Santander,2025-12-24,1,Nuevo
+C-0370,Manuela Rodriguez,Bogota,Cundinamarca,2025-12-26,3,Recurrente
+C-0371,Maria Perez,Bogota,Cundinamarca,2025-12-18,2,Recurrente
+C-0372,Andres Castano,Bogota,Cundinamarca,2025-12-11,2,Recurrente
+C-0373,Daniela Moreno,Medellin,Antioquia,2025-12-15,1,Nuevo
+C-0374,Santiago Torres,Medellin,Antioquia,2025-12-24,2,Recurrente
+C-0375,Camila Torres,Cali,Valle del Cauca,2025-12-23,1,Nuevo
+C-0376,Andres Torres,Pereira,Risaralda,2025-12-07,1,Nuevo
+C-0377,Sofia Salazar,Medellin,Antioquia,2025-12-11,3,Recurrente
+C-0378,Nicolas Salazar,Pereira,Risaralda,2025-12-20,3,Recurrente
+C-0379,Maria Hernandez,Bogota,Cundinamarca,2025-12-30,1,Nuevo
+C-0380,Manuela Lopez,Cartagena,Bolivar,2025-12-13,1,Nuevo
+C-0381,Daniela Salazar,Barranquilla,Atlantico,2025-12-21,2,Recurrente
+C-0382,Maria Moreno,Bogota,Cundinamarca,2025-12-28,1,Nuevo
+C-0383,Sofia Torres,Pereira,Risaralda,2025-12-18,4,Leal
+C-0384,Daniela Moreno,Pereira,Risaralda,2025-12-17,1,Nuevo
+C-0385,Felipe Hernandez,Medellin,Antioquia,2025-12-02,2,Recurrente
+C-0386,Santiago Vargas,Cali,Valle del Cauca,2025-12-06,2,Recurrente
+C-0387,Sofia Perez,Bogota,Cundinamarca,2025-12-20,4,Leal
+C-0388,Sofia Gomez,Bucaramanga,Santander,2025-12-14,2,Recurrente
+C-0389,Daniela Lopez,Bogota,Cundinamarca,2025-12-13,1,Nuevo
+C-0390,Camila Vargas,Bucaramanga,Santander,2025-12-30,1,Nuevo
+C-0391,Manuela Torres,Barranquilla,Atlantico,2025-12-10,2,Recurrente
+C-0392,Juan Castano,Pereira,Risaralda,2025-12-06,4,Leal
+C-0393,Manuela Perez,Cartagena,Bolivar,2025-12-13,3,Recurrente
+C-0394,Camila Vargas,Bogota,Cundinamarca,2025-12-27,1,Nuevo
+C-0395,Sofia Vargas,Medellin,Antioquia,2025-12-16,2,Recurrente
+C-0396,Manuela Salazar,Bogota,Cundinamarca,2025-12-12,1,Nuevo
+C-0397,Valentina Rodriguez,Cartagena,Bolivar,2025-12-17,1,Nuevo
+C-0398,Manuela Torres,Medellin,Antioquia,2025-12-22,1,Nuevo
+C-0399,Maria Gomez,Medellin,Antioquia,2025-12-23,1,Nuevo
+C-0400,Andres Perez,Bogota,Cundinamarca,2025-12-08,4,Leal
+C-0401,Sofia Quintero,Bucaramanga,Santander,2025-12-17,1,Nuevo
+C-0402,Valentina Castano,Bogota,Cundinamarca,2025-12-10,3,Recurrente
+C-0403,Valentina Vargas,Cali,Valle del Cauca,2025-12-02,1,Nuevo
+C-0404,Maria Gomez,Medellin,Antioquia,2025-12-11,2,Recurrente
+C-0405,Sofia Gomez,Bogota,Cundinamarca,2025-12-03,2,Recurrente
+C-0406,Sofia Hernandez,Bogota,Cundinamarca,2025-12-18,1,Nuevo
+C-0407,Andres Moreno,Barranquilla,Atlantico,2025-12-25,1,Nuevo
+C-0408,Nicolas Rodriguez,Medellin,Antioquia,2025-12-19,1,Nuevo
+C-0409,Daniela Castano,Bogota,Cundinamarca,2025-12-02,1,Nuevo
+C-0410,Daniela Salazar,Cartagena,Bolivar,2025-12-08,2,Recurrente
+C-0411,Maria Rodriguez,Cartagena,Bolivar,2025-12-20,2,Recurrente
+C-0412,Maria Rodriguez,Barranquilla,Atlantico,2025-12-11,1,Nuevo
+C-0413,Valentina Salazar,Pereira,Risaralda,2025-12-30,1,Nuevo
+C-0414,Felipe Lopez,Bogota,Cundinamarca,2025-12-03,2,Recurrente
+C-0415,Santiago Gomez,Pereira,Risaralda,2025-12-16,2,Recurrente
+C-0416,Camila Hernandez,Pereira,Risaralda,2025-12-04,2,Recurrente
+C-0417,Santiago Perez,Bogota,Cundinamarca,2025-12-29,1,Nuevo
+C-0418,Daniela Moreno,Barranquilla,Atlantico,2025-12-15,3,Recurrente
+C-0419,Felipe Rodriguez,Bogota,Cundinamarca,2025-12-30,1,Nuevo
+C-0420,Felipe Rodriguez,Medellin,Antioquia,2025-12-04,2,Recurrente
+C-0421,Valentina Rodriguez,Medellin,Antioquia,2025-12-30,1,Nuevo
+C-0422,Santiago Salazar,Cartagena,Bolivar,2025-12-29,3,Recurrente
+C-0423,Mateo Lopez,Cali,Valle del Cauca,2025-12-21,1,Nuevo
+C-0424,Andres Castano,Medellin,Antioquia,2025-12-01,2,Recurrente
+C-0425,Mateo Vargas,Bogota,Cundinamarca,2025-12-10,1,Nuevo
+C-0426,Camila Vargas,Medellin,Antioquia,2025-12-10,2,Recurrente
+C-0427,Andres Rodriguez,Medellin,Antioquia,2025-12-01,2,Recurrente
+C-0428,Manuela Hernandez,Medellin,Antioquia,2025-12-18,2,Recurrente
+C-0429,Valentina Castano,Pereira,Risaralda,2025-12-04,2,Recurrente
+C-0430,Valentina Hernandez,Pereira,Risaralda,2025-12-04,1,Nuevo
+C-0431,Valentina Moreno,Medellin,Antioquia,2025-12-17,2,Recurrente
+C-0432,Sofia Quintero,Pereira,Risaralda,2025-12-05,2,Recurrente
+C-0433,Valentina Moreno,Bogota,Cundinamarca,2025-12-08,1,Nuevo
+C-0434,Valentina Castano,Medellin,Antioquia,2025-12-07,1,Nuevo
+C-0435,Camila Rodriguez,Bogota,Cundinamarca,2025-12-02,3,Recurrente
+C-0436,Camila Gomez,Cali,Valle del Cauca,2025-12-07,2,Recurrente
+C-0437,Camila Martinez,Medellin,Antioquia,2025-12-06,3,Recurrente
+C-0438,Felipe Perez,Medellin,Antioquia,2025-12-07,1,Nuevo
+C-0439,Camila Martinez,Pereira,Risaralda,2025-12-25,2,Recurrente
+C-0440,Santiago Salazar,Bucaramanga,Santander,2025-12-27,1,Nuevo
+C-0441,Camila Moreno,Bogota,Cundinamarca,2025-12-17,1,Nuevo
+C-0442,Maria Vargas,Cali,Valle del Cauca,2025-12-04,1,Nuevo
+C-0443,Valentina Castano,Barranquilla,Atlantico,2025-12-30,1,Nuevo
+C-0444,Felipe Torres,Bogota,Cundinamarca,2025-12-27,1,Nuevo
+C-0445,Sofia Lopez,Bogota,Cundinamarca,2025-12-08,1,Nuevo
+C-0446,Santiago Moreno,Cali,Valle del Cauca,2025-12-18,3,Recurrente
+C-0447,Nicolas Rodriguez,Pereira,Risaralda,2025-12-02,3,Recurrente
+C-0448,Santiago Torres,Medellin,Antioquia,2025-12-26,1,Nuevo
+C-0449,Nicolas Quintero,Pereira,Risaralda,2025-12-06,4,Leal
+C-0450,Juan Perez,Bogota,Cundinamarca,2025-12-12,1,Nuevo
+C-0451,Maria Moreno,Bogota,Cundinamarca,2025-12-13,1,Nuevo
+C-0452,Mateo Rodriguez,Cali,Valle del Cauca,2025-12-03,2,Recurrente
+C-0453,Valentina Gomez,Cartagena,Bolivar,2025-12-06,2,Recurrente
+C-0454,Juan Hernandez,Barranquilla,Atlantico,2025-12-05,1,Nuevo
+C-0455,Camila Martinez,Cali,Valle del Cauca,2025-12-30,1,Nuevo
+C-0456,Nicolas Martinez,Medellin,Antioquia,2025-12-05,2,Recurrente
+C-0457,Mateo Salazar,Pereira,Risaralda,2025-12-20,1,Nuevo
+C-0458,Mateo Perez,Bogota,Cundinamarca,2025-12-15,1,Nuevo
+C-0459,Sofia Torres,Pereira,Risaralda,2025-12-05,1,Nuevo
+C-0460,Mateo Castano,Medellin,Antioquia,2025-12-25,3,Recurrente
+C-0461,Sofia Castano,Pereira,Risaralda,2025-12-30,2,Recurrente
+C-0462,Santiago Hernandez,Pereira,Risaralda,2025-12-03,2,Recurrente
+C-0463,Manuela Moreno,Bucaramanga,Santander,2025-12-20,3,Recurrente
+C-0464,Mateo Quintero,Bogota,Cundinamarca,2025-12-21,2,Recurrente
+C-0465,Sofia Martinez,Bogota,Cundinamarca,2025-12-23,1,Nuevo
+C-0466,Daniela Gomez,Pereira,Risaralda,2025-12-03,2,Recurrente
+C-0467,Andres Perez,Bucaramanga,Santander,2025-12-17,2,Recurrente
+C-0468,Camila Martinez,Bogota,Cundinamarca,2025-12-28,1,Nuevo
+C-0469,Daniela Hernandez,Medellin,Antioquia,2025-12-12,1,Nuevo
+C-0470,Mateo Torres,Cali,Valle del Cauca,2025-12-20,1,Nuevo
+C-0471,Mateo Lopez,Cali,Valle del Cauca,2025-12-15,2,Recurrente
+C-0472,Daniela Moreno,Pereira,Risaralda,2025-12-04,2,Recurrente
+C-0473,Mateo Vargas,Medellin,Antioquia,2025-12-16,1,Nuevo
+C-0474,Mateo Martinez,Bucaramanga,Santander,2025-12-30,1,Nuevo
+C-0475,Juan Salazar,Medellin,Antioquia,2025-12-18,4,Leal
+C-0476,Camila Martinez,Pereira,Risaralda,2025-12-21,1,Nuevo
+C-0477,Camila Lopez,Cali,Valle del Cauca,2025-12-18,2,Recurrente
+C-0478,Camila Castano,Medellin,Antioquia,2025-12-17,2,Recurrente
+C-0479,Camila Torres,Bucaramanga,Santander,2025-12-20,2,Recurrente
+C-0480,Manuela Martinez,Bogota,Cundinamarca,2025-12-07,1,Nuevo
+C-0481,Maria Lopez,Pereira,Risaralda,2025-12-15,1,Nuevo
+C-0482,Daniela Gomez,Pereira,Risaralda,2025-12-15,1,Nuevo
+C-0483,Santiago Hernandez,Bogota,Cundinamarca,2025-12-02,2,Recurrente
+C-0484,Santiago Gomez,Pereira,Risaralda,2025-12-13,3,Recurrente
+C-0485,Camila Castano,Cali,Valle del Cauca,2025-12-27,3,Recurrente
+C-0486,Valentina Salazar,Cartagena,Bolivar,2025-12-19,1,Nuevo
+C-0487,Maria Vargas,Medellin,Antioquia,2025-12-09,2,Recurrente
+C-0488,Andres Lopez,Medellin,Antioquia,2025-12-31,2,Recurrente
+C-0489,Mateo Quintero,Bogota,Cundinamarca,2025-12-04,2,Recurrente
+C-0490,Mateo Martinez,Medellin,Antioquia,2025-12-28,2,Recurrente
+C-0491,Valentina Vargas,Barranquilla,Atlantico,2025-12-09,1,Nuevo
+C-0492,Felipe Rodriguez,Pereira,Risaralda,2025-12-13,2,Recurrente
+C-0493,Felipe Quintero,Pereira,Risaralda,2025-12-14,2,Recurrente
+C-0494,Nicolas Martinez,Cali,Valle del Cauca,2025-12-21,2,Recurrente
+C-0495,Nicolas Rodriguez,Pereira,Risaralda,2025-12-07,1,Nuevo
+C-0496,Andres Moreno,Cali,Valle del Cauca,2025-12-10,1,Nuevo
+C-0497,Camila Lopez,Cartagena,Bolivar,2025-12-03,1,Nuevo
+C-0498,Mateo Rodriguez,Medellin,Antioquia,2025-12-03,1,Nuevo
+C-0499,Daniela Lopez,Pereira,Risaralda,2025-12-10,2,Recurrente
+C-0500,Santiago Moreno,Pereira,Risaralda,2025-12-14,1,Nuevo
+C-0501,Maria Perez,Pereira,Risaralda,2025-12-24,1,Nuevo
+C-0502,Sofia Hernandez,Cali,Valle del Cauca,2025-12-16,1,Nuevo
+C-0503,Nicolas Lopez,Cartagena,Bolivar,2026-01-19,1,Nuevo
+C-0504,Andres Martinez,Barranquilla,Atlantico,2026-01-10,1,Nuevo
+C-0505,Juan Quintero,Bogota,Cundinamarca,2026-01-22,4,Leal
+C-0506,Mateo Rodriguez,Barranquilla,Atlantico,2026-01-04,1,Nuevo
+C-0507,Valentina Castano,Cali,Valle del Cauca,2026-01-18,1,Nuevo
+C-0508,Manuela Quintero,Medellin,Antioquia,2026-01-16,2,Recurrente
+C-0509,Camila Gomez,Barranquilla,Atlantico,2026-01-14,1,Nuevo
+C-0510,Valentina Lopez,Bogota,Cundinamarca,2026-01-29,1,Nuevo
+C-0511,Maria Rodriguez,Barranquilla,Atlantico,2026-01-08,2,Recurrente
+C-0512,Juan Quintero,Bogota,Cundinamarca,2026-01-28,1,Nuevo
+C-0513,Juan Rodriguez,Medellin,Antioquia,2026-01-13,1,Nuevo
+C-0514,Sofia Moreno,Barranquilla,Atlantico,2026-01-13,1,Nuevo
+C-0515,Valentina Castano,Medellin,Antioquia,2026-01-15,1,Nuevo
+C-0516,Manuela Quintero,Bogota,Cundinamarca,2026-01-16,1,Nuevo
+C-0517,Daniela Torres,Pereira,Risaralda,2026-01-20,3,Recurrente
+C-0518,Nicolas Castano,Cali,Valle del Cauca,2026-01-17,1,Nuevo
+C-0519,Felipe Hernandez,Cali,Valle del Cauca,2026-01-29,2,Recurrente
+C-0520,Juan Torres,Cali,Valle del Cauca,2026-01-16,2,Recurrente
+C-0521,Valentina Castano,Cali,Valle del Cauca,2026-01-14,1,Nuevo
+C-0522,Manuela Quintero,Bogota,Cundinamarca,2026-01-03,4,Leal
+C-0523,Nicolas Martinez,Medellin,Antioquia,2026-01-26,2,Recurrente
+C-0524,Nicolas Torres,Medellin,Antioquia,2026-01-20,2,Recurrente
+C-0525,Camila Perez,Barranquilla,Atlantico,2026-01-15,1,Nuevo
+C-0526,Sofia Vargas,Bogota,Cundinamarca,2026-01-28,2,Recurrente
+C-0527,Daniela Vargas,Cali,Valle del Cauca,2026-01-05,1,Nuevo
+C-0528,Camila Gomez,Pereira,Risaralda,2026-01-30,1,Nuevo
+C-0529,Andres Gomez,Barranquilla,Atlantico,2026-01-25,1,Nuevo
+C-0530,Maria Moreno,Bogota,Cundinamarca,2026-01-03,2,Recurrente
+C-0531,Daniela Moreno,Cali,Valle del Cauca,2026-01-09,2,Recurrente
+C-0532,Nicolas Vargas,Medellin,Antioquia,2026-01-04,3,Recurrente
+C-0533,Juan Salazar,Medellin,Antioquia,2026-01-05,2,Recurrente
+C-0534,Maria Rodriguez,Medellin,Antioquia,2026-01-28,2,Recurrente
+C-0535,Mateo Perez,Bogota,Cundinamarca,2026-01-25,2,Recurrente
+C-0536,Camila Torres,Bogota,Cundinamarca,2026-01-20,1,Nuevo
+C-0537,Mateo Quintero,Barranquilla,Atlantico,2026-01-08,1,Nuevo
+C-0538,Camila Gomez,Medellin,Antioquia,2026-01-21,1,Nuevo
+C-0539,Daniela Rodriguez,Bucaramanga,Santander,2026-01-09,2,Recurrente
+C-0540,Camila Lopez,Cali,Valle del Cauca,2026-01-15,2,Recurrente
+C-0541,Valentina Castano,Bogota,Cundinamarca,2026-01-20,2,Recurrente
+C-0542,Santiago Moreno,Bogota,Cundinamarca,2026-01-19,1,Nuevo
+C-0543,Felipe Lopez,Barranquilla,Atlantico,2026-01-26,1,Nuevo
+C-0544,Valentina Torres,Bogota,Cundinamarca,2026-01-21,1,Nuevo
+C-0545,Camila Martinez,Bogota,Cundinamarca,2026-01-29,2,Recurrente
+C-0546,Nicolas Salazar,Pereira,Risaralda,2026-01-29,3,Recurrente
+C-0547,Maria Lopez,Pereira,Risaralda,2026-01-06,1,Nuevo
+C-0548,Maria Martinez,Pereira,Risaralda,2026-01-19,2,Recurrente
+C-0549,Felipe Perez,Cali,Valle del Cauca,2026-01-12,2,Recurrente
+C-0550,Manuela Vargas,Pereira,Risaralda,2026-01-27,1,Nuevo
+C-0551,Mateo Martinez,Bucaramanga,Santander,2026-01-12,1,Nuevo
+C-0552,Santiago Lopez,Bucaramanga,Santander,2026-01-14,1,Nuevo
+C-0553,Sofia Hernandez,Pereira,Risaralda,2026-01-13,2,Recurrente
+C-0554,Valentina Perez,Cali,Valle del Cauca,2026-01-29,3,Recurrente
+C-0555,Manuela Vargas,Pereira,Risaralda,2026-01-26,1,Nuevo
+C-0556,Sofia Rodriguez,Bogota,Cundinamarca,2026-01-17,1,Nuevo
+C-0557,Felipe Hernandez,Bogota,Cundinamarca,2026-01-22,1,Nuevo
+C-0558,Sofia Salazar,Bogota,Cundinamarca,2026-01-05,1,Nuevo
+C-0559,Valentina Perez,Bogota,Cundinamarca,2026-01-05,1,Nuevo
+C-0560,Valentina Perez,Barranquilla,Atlantico,2026-01-03,1,Nuevo
+C-0561,Valentina Moreno,Bogota,Cundinamarca,2026-01-24,2,Recurrente
+C-0562,Maria Perez,Bogota,Cundinamarca,2026-01-29,3,Recurrente
+C-0563,Mateo Lopez,Pereira,Risaralda,2026-01-23,1,Nuevo
+C-0564,Felipe Perez,Bucaramanga,Santander,2026-01-04,1,Nuevo
+C-0565,Camila Gomez,Barranquilla,Atlantico,2026-01-25,1,Nuevo
+C-0566,Manuela Perez,Cartagena,Bolivar,2026-01-11,1,Nuevo
+C-0567,Andres Vargas,Medellin,Antioquia,2026-01-02,1,Nuevo
+C-0568,Andres Castano,Bogota,Cundinamarca,2026-01-06,2,Recurrente
+C-0569,Santiago Castano,Medellin,Antioquia,2026-01-04,1,Nuevo
+C-0570,Juan Lopez,Medellin,Antioquia,2026-01-12,2,Recurrente
+C-0571,Manuela Moreno,Bogota,Cundinamarca,2026-01-26,2,Recurrente
+C-0572,Daniela Torres,Pereira,Risaralda,2026-01-26,2,Recurrente
+C-0573,Felipe Castano,Pereira,Risaralda,2026-01-12,1,Nuevo
+C-0574,Nicolas Rodriguez,Pereira,Risaralda,2026-02-26,1,Nuevo
+C-0575,Daniela Torres,Bucaramanga,Santander,2026-02-13,2,Recurrente
+C-0576,Daniela Perez,Medellin,Antioquia,2026-02-25,3,Recurrente
+C-0577,Andres Quintero,Bucaramanga,Santander,2026-02-03,1,Nuevo
+C-0578,Daniela Quintero,Bogota,Cundinamarca,2026-02-28,2,Recurrente
+C-0579,Sofia Martinez,Medellin,Antioquia,2026-02-28,2,Recurrente
+C-0580,Manuela Salazar,Bogota,Cundinamarca,2026-02-11,2,Recurrente
+C-0581,Maria Vargas,Medellin,Antioquia,2026-02-09,2,Recurrente
+C-0582,Maria Rodriguez,Pereira,Risaralda,2026-02-23,2,Recurrente
+C-0583,Nicolas Rodriguez,Cali,Valle del Cauca,2026-02-17,2,Recurrente
+C-0584,Felipe Martinez,Cali,Valle del Cauca,2026-02-16,1,Nuevo
+C-0585,Manuela Perez,Barranquilla,Atlantico,2026-02-18,3,Recurrente
+C-0586,Andres Hernandez,Bogota,Cundinamarca,2026-02-24,2,Recurrente
+C-0587,Juan Castano,Pereira,Risaralda,2026-02-07,1,Nuevo
+C-0588,Daniela Martinez,Cali,Valle del Cauca,2026-02-27,3,Recurrente
+C-0589,Valentina Castano,Cali,Valle del Cauca,2026-02-21,1,Nuevo
+C-0590,Manuela Rodriguez,Medellin,Antioquia,2026-02-20,2,Recurrente
+C-0591,Sofia Perez,Medellin,Antioquia,2026-02-12,2,Recurrente
+C-0592,Sofia Quintero,Pereira,Risaralda,2026-02-11,1,Nuevo
+C-0593,Mateo Rodriguez,Bucaramanga,Santander,2026-02-24,2,Recurrente
+C-0594,Nicolas Vargas,Pereira,Risaralda,2026-02-03,2,Recurrente
+C-0595,Nicolas Torres,Cali,Valle del Cauca,2026-02-18,1,Nuevo
+C-0596,Juan Quintero,Pereira,Risaralda,2026-02-07,1,Nuevo
+C-0597,Juan Lopez,Pereira,Risaralda,2026-02-04,2,Recurrente
+C-0598,Santiago Rodriguez,Bogota,Cundinamarca,2026-02-18,2,Recurrente
+C-0599,Daniela Rodriguez,Cali,Valle del Cauca,2026-02-16,1,Nuevo
+C-0600,Nicolas Quintero,Bogota,Cundinamarca,2026-02-02,1,Nuevo
+C-0601,Felipe Vargas,Bogota,Cundinamarca,2026-02-15,1,Nuevo
+C-0602,Maria Lopez,Medellin,Antioquia,2026-02-06,1,Nuevo
+C-0603,Maria Vargas,Medellin,Antioquia,2026-02-17,1,Nuevo
+C-0604,Camila Hernandez,Cali,Valle del Cauca,2026-02-13,2,Recurrente
+C-0605,Santiago Rodriguez,Cartagena,Bolivar,2026-02-27,1,Nuevo
+C-0606,Nicolas Lopez,Bogota,Cundinamarca,2026-02-19,4,Leal
+C-0607,Camila Torres,Bogota,Cundinamarca,2026-02-10,2,Recurrente
+C-0608,Camila Perez,Pereira,Risaralda,2026-02-07,2,Recurrente
+C-0609,Sofia Quintero,Pereira,Risaralda,2026-02-24,4,Leal
+C-0610,Camila Rodriguez,Bogota,Cundinamarca,2026-02-05,1,Nuevo
+C-0611,Valentina Lopez,Medellin,Antioquia,2026-02-17,1,Nuevo
+C-0612,Andres Castano,Bogota,Cundinamarca,2026-02-18,3,Recurrente
+C-0613,Daniela Vargas,Cartagena,Bolivar,2026-02-25,2,Recurrente
+C-0614,Manuela Martinez,Bogota,Cundinamarca,2026-02-07,1,Nuevo
+C-0615,Valentina Hernandez,Bogota,Cundinamarca,2026-02-18,1,Nuevo
+C-0616,Juan Gomez,Bucaramanga,Santander,2026-02-07,1,Nuevo
+C-0617,Juan Lopez,Barranquilla,Atlantico,2026-02-14,2,Recurrente
+C-0618,Juan Moreno,Medellin,Antioquia,2026-02-27,1,Nuevo
+C-0619,Felipe Rodriguez,Bogota,Cundinamarca,2026-02-26,1,Nuevo
+C-0620,Andres Salazar,Medellin,Antioquia,2026-02-15,1,Nuevo
+C-0621,Sofia Quintero,Medellin,Antioquia,2026-02-19,1,Nuevo
+C-0622,Felipe Vargas,Pereira,Risaralda,2026-02-07,1,Nuevo
+C-0623,Valentina Quintero,Cali,Valle del Cauca,2026-02-19,2,Recurrente
+C-0624,Maria Moreno,Cali,Valle del Cauca,2026-02-05,3,Recurrente
+C-0625,Nicolas Perez,Bogota,Cundinamarca,2026-02-21,2,Recurrente
+C-0626,Camila Castano,Bogota,Cundinamarca,2026-02-26,2,Recurrente
+C-0627,Nicolas Rodriguez,Bogota,Cundinamarca,2026-02-05,1,Nuevo
+C-0628,Camila Moreno,Medellin,Antioquia,2026-02-08,1,Nuevo
+C-0629,Juan Castano,Pereira,Risaralda,2026-02-11,1,Nuevo
+C-0630,Sofia Torres,Cartagena,Bolivar,2026-02-20,1,Nuevo
+C-0631,Daniela Rodriguez,Bucaramanga,Santander,2026-02-11,2,Recurrente
+C-0632,Mateo Martinez,Bogota,Cundinamarca,2026-02-20,1,Nuevo
+C-0633,Juan Rodriguez,Pereira,Risaralda,2026-02-24,1,Nuevo
+C-0634,Andres Martinez,Cali,Valle del Cauca,2026-02-02,1,Nuevo
+C-0635,Manuela Vargas,Cali,Valle del Cauca,2026-02-20,1,Nuevo
+C-0636,Andres Quintero,Pereira,Risaralda,2026-02-09,2,Recurrente
+C-0637,Mateo Perez,Pereira,Risaralda,2026-02-13,1,Nuevo
+C-0638,Santiago Gomez,Bogota,Cundinamarca,2026-02-25,2,Recurrente
+C-0639,Manuela Perez,Bogota,Cundinamarca,2026-02-06,1,Nuevo
+C-0640,Daniela Quintero,Pereira,Risaralda,2026-02-21,1,Nuevo
+C-0641,Valentina Torres,Bogota,Cundinamarca,2026-02-22,3,Recurrente
+C-0642,Maria Torres,Medellin,Antioquia,2026-02-14,1,Nuevo
+C-0643,Valentina Martinez,Cali,Valle del Cauca,2026-02-27,1,Nuevo
+C-0644,Camila Gomez,Bogota,Cundinamarca,2026-02-08,3,Recurrente
+C-0645,Andres Hernandez,Bogota,Cundinamarca,2026-02-23,1,Nuevo
+C-0646,Andres Castano,Cali,Valle del Cauca,2026-02-10,1,Nuevo
+C-0647,Nicolas Rodriguez,Bogota,Cundinamarca,2026-02-02,1,Nuevo
+C-0648,Mateo Gomez,Bucaramanga,Santander,2026-02-13,1,Nuevo
+C-0649,Mateo Torres,Pereira,Risaralda,2026-02-19,1,Nuevo
+C-0650,Manuela Lopez,Bogota,Cundinamarca,2026-02-04,2,Recurrente
+C-0651,Sofia Hernandez,Bucaramanga,Santander,2026-02-03,2,Recurrente
+C-0652,Nicolas Lopez,Bogota,Cundinamarca,2026-02-22,2,Recurrente
+C-0653,Santiago Quintero,Pereira,Risaralda,2026-02-16,2,Recurrente
+C-0654,Manuela Salazar,Cartagena,Bolivar,2026-02-16,2,Recurrente
+C-0655,Andres Salazar,Cali,Valle del Cauca,2026-02-11,2,Recurrente
+C-0656,Felipe Lopez,Barranquilla,Atlantico,2026-02-04,1,Nuevo
+C-0657,Santiago Lopez,Medellin,Antioquia,2026-02-19,2,Recurrente
+C-0658,Daniela Vargas,Pereira,Risaralda,2026-03-31,1,Nuevo
+C-0659,Santiago Gomez,Pereira,Risaralda,2026-03-28,1,Nuevo
+C-0660,Santiago Torres,Bogota,Cundinamarca,2026-03-04,2,Recurrente
+C-0661,Juan Hernandez,Barranquilla,Atlantico,2026-03-27,3,Recurrente
+C-0662,Nicolas Lopez,Cali,Valle del Cauca,2026-03-04,2,Recurrente
+C-0663,Felipe Moreno,Bogota,Cundinamarca,2026-03-17,4,Leal
+C-0664,Juan Gomez,Medellin,Antioquia,2026-03-09,1,Nuevo
+C-0665,Juan Vargas,Medellin,Antioquia,2026-03-03,1,Nuevo
+C-0666,Andres Salazar,Medellin,Antioquia,2026-03-27,1,Nuevo
+C-0667,Valentina Castano,Medellin,Antioquia,2026-03-21,3,Recurrente
+C-0668,Camila Rodriguez,Pereira,Risaralda,2026-03-28,2,Recurrente
+C-0669,Andres Quintero,Medellin,Antioquia,2026-03-18,1,Nuevo
+C-0670,Juan Vargas,Pereira,Risaralda,2026-03-09,1,Nuevo
+C-0671,Sofia Hernandez,Medellin,Antioquia,2026-03-23,1,Nuevo
+C-0672,Maria Lopez,Pereira,Risaralda,2026-03-25,3,Recurrente
+C-0673,Mateo Castano,Bucaramanga,Santander,2026-03-15,1,Nuevo
+C-0674,Manuela Rodriguez,Bucaramanga,Santander,2026-03-18,1,Nuevo
+C-0675,Maria Martinez,Bogota,Cundinamarca,2026-03-14,1,Nuevo
+C-0676,Sofia Hernandez,Bucaramanga,Santander,2026-03-09,1,Nuevo
+C-0677,Maria Perez,Bogota,Cundinamarca,2026-03-12,1,Nuevo
+C-0678,Juan Castano,Pereira,Risaralda,2026-03-24,1,Nuevo
+C-0679,Manuela Vargas,Pereira,Risaralda,2026-03-18,1,Nuevo
+C-0680,Felipe Hernandez,Medellin,Antioquia,2026-03-15,1,Nuevo
+C-0681,Camila Castano,Bogota,Cundinamarca,2026-03-07,1,Nuevo
+C-0682,Manuela Salazar,Pereira,Risaralda,2026-03-15,1,Nuevo
+C-0683,Camila Rodriguez,Medellin,Antioquia,2026-03-07,1,Nuevo
+C-0684,Maria Torres,Bogota,Cundinamarca,2026-03-26,2,Recurrente
+C-0685,Felipe Lopez,Medellin,Antioquia,2026-03-09,3,Recurrente
+C-0686,Santiago Rodriguez,Pereira,Risaralda,2026-03-31,1,Nuevo
+C-0687,Sofia Castano,Bogota,Cundinamarca,2026-03-13,1,Nuevo
+C-0688,Juan Salazar,Cartagena,Bolivar,2026-03-25,1,Nuevo
+C-0689,Daniela Castano,Cali,Valle del Cauca,2026-03-21,2,Recurrente
+C-0690,Andres Salazar,Cartagena,Bolivar,2026-03-06,1,Nuevo
+C-0691,Sofia Lopez,Pereira,Risaralda,2026-03-05,1,Nuevo
+C-0692,Santiago Vargas,Pereira,Risaralda,2026-03-20,1,Nuevo
+C-0693,Camila Gomez,Pereira,Risaralda,2026-03-25,2,Recurrente
+C-0694,Sofia Vargas,Bogota,Cundinamarca,2026-03-06,1,Nuevo
+C-0695,Sofia Torres,Bogota,Cundinamarca,2026-03-06,2,Recurrente
+C-0696,Santiago Rodriguez,Cali,Valle del Cauca,2026-03-22,1,Nuevo
+C-0697,Juan Gomez,Cali,Valle del Cauca,2026-03-24,2,Recurrente
+C-0698,Nicolas Perez,Bogota,Cundinamarca,2026-03-13,1,Nuevo
+C-0699,Mateo Gomez,Barranquilla,Atlantico,2026-03-25,1,Nuevo
+C-0700,Juan Quintero,Barranquilla,Atlantico,2026-03-06,2,Recurrente
+C-0701,Manuela Torres,Medellin,Antioquia,2026-03-22,1,Nuevo
+C-0702,Mateo Quintero,Pereira,Risaralda,2026-03-17,2,Recurrente
+C-0703,Juan Quintero,Bogota,Cundinamarca,2026-03-03,3,Recurrente
+C-0704,Nicolas Martinez,Medellin,Antioquia,2026-03-09,1,Nuevo
+C-0705,Sofia Moreno,Medellin,Antioquia,2026-03-23,1,Nuevo
+C-0706,Maria Salazar,Pereira,Risaralda,2026-03-03,1,Nuevo
+C-0707,Valentina Salazar,Pereira,Risaralda,2026-03-01,2,Recurrente
+C-0708,Sofia Quintero,Pereira,Risaralda,2026-03-29,1,Nuevo
+C-0709,Daniela Torres,Cartagena,Bolivar,2026-03-26,1,Nuevo
+C-0710,Sofia Torres,Bucaramanga,Santander,2026-03-14,1,Nuevo
+C-0711,Valentina Hernandez,Cali,Valle del Cauca,2026-03-26,1,Nuevo
+C-0712,Mateo Torres,Medellin,Antioquia,2026-03-21,1,Nuevo
+C-0713,Felipe Castano,Bogota,Cundinamarca,2026-03-18,1,Nuevo
+C-0714,Santiago Perez,Pereira,Risaralda,2026-03-07,2,Recurrente
+C-0715,Camila Gomez,Medellin,Antioquia,2026-03-05,1,Nuevo
+C-0716,Nicolas Moreno,Pereira,Risaralda,2026-03-17,2,Recurrente
+C-0717,Santiago Castano,Pereira,Risaralda,2026-03-15,1,Nuevo
+C-0718,Mateo Castano,Barranquilla,Atlantico,2026-03-11,1,Nuevo
+C-0719,Nicolas Torres,Bogota,Cundinamarca,2026-03-09,1,Nuevo
+C-0720,Juan Gomez,Bogota,Cundinamarca,2026-03-03,1,Nuevo
+C-0721,Daniela Salazar,Pereira,Risaralda,2026-03-13,1,Nuevo
+C-0722,Juan Moreno,Bogota,Cundinamarca,2026-03-04,1,Nuevo
+C-0723,Santiago Vargas,Bogota,Cundinamarca,2026-03-17,2,Recurrente
+C-0724,Andres Perez,Medellin,Antioquia,2026-03-19,1,Nuevo
+C-0725,Felipe Rodriguez,Pereira,Risaralda,2026-03-20,1,Nuevo
+C-0726,Andres Moreno,Cali,Valle del Cauca,2026-03-19,1,Nuevo
+C-0727,Camila Quintero,Barranquilla,Atlantico,2026-03-03,1,Nuevo
+C-0728,Santiago Torres,Bucaramanga,Santander,2026-03-29,2,Recurrente
+C-0729,Mateo Vargas,Bucaramanga,Santander,2026-03-31,1,Nuevo
+C-0730,Manuela Rodriguez,Bucaramanga,Santander,2026-03-13,1,Nuevo
+C-0731,Manuela Lopez,Pereira,Risaralda,2026-03-27,2,Recurrente
+C-0732,Mateo Salazar,Cartagena,Bolivar,2026-03-26,1,Nuevo
+C-0733,Felipe Torres,Cali,Valle del Cauca,2026-03-15,1,Nuevo
+C-0734,Maria Martinez,Bucaramanga,Santander,2026-03-09,2,Recurrente
+C-0735,Andres Perez,Bogota,Cundinamarca,2026-03-21,1,Nuevo
+C-0736,Valentina Castano,Cali,Valle del Cauca,2026-03-29,1,Nuevo
+C-0737,Mateo Gomez,Bogota,Cundinamarca,2026-03-03,2,Recurrente
+C-0738,Nicolas Gomez,Barranquilla,Atlantico,2026-03-05,1,Nuevo
+C-0739,Maria Perez,Medellin,Antioquia,2026-03-18,1,Nuevo
+C-0740,Juan Vargas,Bogota,Cundinamarca,2026-03-30,1,Nuevo
+C-0741,Felipe Moreno,Pereira,Risaralda,2026-03-14,1,Nuevo
+C-0742,Manuela Gomez,Bucaramanga,Santander,2026-03-13,1,Nuevo
+C-0743,Daniela Perez,Pereira,Risaralda,2026-03-24,1,Nuevo
+C-0744,Santiago Martinez,Cali,Valle del Cauca,2026-03-20,1,Nuevo
+C-0745,Sofia Quintero,Bucaramanga,Santander,2026-03-03,1,Nuevo
+C-0746,Mateo Torres,Pereira,Risaralda,2026-03-25,1,Nuevo
+C-0747,Andres Lopez,Cali,Valle del Cauca,2026-03-12,1,Nuevo
+C-0748,Andres Salazar,Medellin,Antioquia,2026-03-02,1,Nuevo
+C-0749,Felipe Hernandez,Medellin,Antioquia,2026-03-02,1,Nuevo
+C-0750,Sofia Salazar,Cali,Valle del Cauca,2026-03-14,1,Nuevo
+C-0751,Felipe Gomez,Cartagena,Bolivar,2026-03-01,1,Nuevo
+C-0752,Felipe Salazar,Cali,Valle del Cauca,2026-03-20,2,Recurrente
+C-0753,Manuela Torres,Cali,Valle del Cauca,2026-03-23,4,Leal
+C-0754,Daniela Lopez,Medellin,Antioquia,2026-03-05,2,Recurrente
+C-0755,Juan Gomez,Medellin,Antioquia,2026-03-26,2,Recurrente
+C-0756,Maria Lopez,Cali,Valle del Cauca,2026-03-24,1,Nuevo
+C-0757,Mateo Martinez,Bogota,Cundinamarca,2026-03-11,2,Recurrente
+C-0758,Maria Moreno,Bucaramanga,Santander,2026-03-18,2,Recurrente
+C-0759,Felipe Salazar,Bogota,Cundinamarca,2026-03-23,1,Nuevo
+C-0760,Juan Gomez,Cali,Valle del Cauca,2026-03-06,1,Nuevo
+C-0761,Maria Quintero,Pereira,Risaralda,2026-03-14,1,Nuevo
+C-0762,Juan Gomez,Bogota,Cundinamarca,2026-03-18,1,Nuevo
+C-0763,Sofia Torres,Bogota,Cundinamarca,2026-03-06,1,Nuevo
+C-0764,Daniela Lopez,Medellin,Antioquia,2026-03-23,2,Recurrente
+C-0765,Sofia Vargas,Cali,Valle del Cauca,2026-03-01,1,Nuevo
+C-0766,Santiago Quintero,Bogota,Cundinamarca,2026-03-10,1,Nuevo
+C-0767,Sofia Vargas,Bogota,Cundinamarca,2026-03-28,1,Nuevo
+C-0768,Andres Gomez,Pereira,Risaralda,2026-03-06,1,Nuevo
+C-0769,Manuela Martinez,Pereira,Risaralda,2026-04-16,1,Nuevo
+C-0770,Daniela Gomez,Pereira,Risaralda,2026-04-29,2,Recurrente
+C-0771,Manuela Lopez,Cali,Valle del Cauca,2026-04-23,1,Nuevo
+C-0772,Maria Lopez,Medellin,Antioquia,2026-04-30,1,Nuevo
+C-0773,Camila Gomez,Pereira,Risaralda,2026-04-08,2,Recurrente
+C-0774,Santiago Vargas,Cartagena,Bolivar,2026-04-20,1,Nuevo
+C-0775,Mateo Salazar,Cali,Valle del Cauca,2026-04-07,1,Nuevo
+C-0776,Mateo Moreno,Cali,Valle del Cauca,2026-04-11,1,Nuevo
+C-0777,Felipe Moreno,Pereira,Risaralda,2026-04-27,1,Nuevo
+C-0778,Daniela Vargas,Pereira,Risaralda,2026-04-24,2,Recurrente
+C-0779,Sofia Lopez,Cartagena,Bolivar,2026-04-07,1,Nuevo
+C-0780,Santiago Hernandez,Medellin,Antioquia,2026-04-13,1,Nuevo
+C-0781,Valentina Castano,Bogota,Cundinamarca,2026-04-23,1,Nuevo
+C-0782,Valentina Moreno,Barranquilla,Atlantico,2026-04-24,1,Nuevo
+C-0783,Camila Hernandez,Bogota,Cundinamarca,2026-04-11,1,Nuevo
+C-0784,Nicolas Castano,Bogota,Cundinamarca,2026-04-03,1,Nuevo
+C-0785,Santiago Quintero,Medellin,Antioquia,2026-04-20,1,Nuevo
+C-0786,Sofia Martinez,Medellin,Antioquia,2026-04-06,1,Nuevo
+C-0787,Manuela Hernandez,Cartagena,Bolivar,2026-04-03,1,Nuevo
+C-0788,Andres Hernandez,Bucaramanga,Santander,2026-04-07,3,Recurrente
+C-0789,Santiago Perez,Pereira,Risaralda,2026-04-02,2,Recurrente
+C-0790,Juan Salazar,Medellin,Antioquia,2026-04-15,1,Nuevo
+C-0791,Mateo Martinez,Cali,Valle del Cauca,2026-04-30,2,Recurrente
+C-0792,Juan Lopez,Medellin,Antioquia,2026-04-11,3,Recurrente
+C-0793,Valentina Perez,Pereira,Risaralda,2026-04-23,1,Nuevo
+C-0794,Manuela Moreno,Cali,Valle del Cauca,2026-04-30,2,Recurrente
+C-0795,Manuela Lopez,Cartagena,Bolivar,2026-04-21,1,Nuevo
+C-0796,Manuela Martinez,Medellin,Antioquia,2026-04-15,2,Recurrente
+C-0797,Felipe Gomez,Medellin,Antioquia,2026-04-03,2,Recurrente
+C-0798,Juan Torres,Medellin,Antioquia,2026-04-22,2,Recurrente
+C-0799,Andres Gomez,Cartagena,Bolivar,2026-04-27,3,Recurrente
+C-0800,Andres Torres,Bogota,Cundinamarca,2026-04-08,1,Nuevo
+C-0801,Camila Lopez,Cartagena,Bolivar,2026-04-15,1,Nuevo
+C-0802,Felipe Gomez,Bogota,Cundinamarca,2026-04-12,1,Nuevo
+C-0803,Andres Lopez,Pereira,Risaralda,2026-04-03,2,Recurrente
+C-0804,Daniela Moreno,Cali,Valle del Cauca,2026-04-16,2,Recurrente
+C-0805,Nicolas Vargas,Bogota,Cundinamarca,2026-04-28,1,Nuevo
+C-0806,Valentina Lopez,Bogota,Cundinamarca,2026-04-16,1,Nuevo
+C-0807,Juan Castano,Bogota,Cundinamarca,2026-04-18,1,Nuevo
+C-0808,Nicolas Rodriguez,Cali,Valle del Cauca,2026-04-29,1,Nuevo
+C-0809,Juan Martinez,Bogota,Cundinamarca,2026-04-17,2,Recurrente
+C-0810,Juan Hernandez,Bucaramanga,Santander,2026-04-20,1,Nuevo
+C-0811,Sofia Vargas,Bogota,Cundinamarca,2026-04-07,2,Recurrente
+C-0812,Valentina Lopez,Pereira,Risaralda,2026-04-16,2,Recurrente
+C-0813,Camila Moreno,Bogota,Cundinamarca,2026-04-05,1,Nuevo
+C-0814,Sofia Salazar,Medellin,Antioquia,2026-04-23,1,Nuevo
+C-0815,Maria Lopez,Barranquilla,Atlantico,2026-04-09,1,Nuevo
+C-0816,Sofia Martinez,Bogota,Cundinamarca,2026-04-21,1,Nuevo
+C-0817,Mateo Quintero,Cali,Valle del Cauca,2026-04-24,1,Nuevo
+C-0818,Daniela Rodriguez,Medellin,Antioquia,2026-04-08,1,Nuevo
+C-0819,Nicolas Rodriguez,Medellin,Antioquia,2026-04-11,1,Nuevo
+C-0820,Manuela Rodriguez,Bucaramanga,Santander,2026-04-24,1,Nuevo
+C-0821,Maria Lopez,Pereira,Risaralda,2026-04-03,2,Recurrente
+C-0822,Mateo Salazar,Pereira,Risaralda,2026-04-28,2,Recurrente
+C-0823,Nicolas Perez,Bogota,Cundinamarca,2026-04-17,1,Nuevo
+C-0824,Manuela Quintero,Bogota,Cundinamarca,2026-04-27,1,Nuevo
+C-0825,Mateo Gomez,Bogota,Cundinamarca,2026-04-20,4,Leal
+C-0826,Mateo Moreno,Cartagena,Bolivar,2026-04-22,2,Recurrente
+C-0827,Maria Perez,Pereira,Risaralda,2026-04-11,1,Nuevo
+C-0828,Andres Perez,Medellin,Antioquia,2026-04-03,1,Nuevo
+C-0829,Maria Lopez,Bogota,Cundinamarca,2026-04-04,1,Nuevo
+C-0830,Camila Perez,Pereira,Risaralda,2026-04-25,1,Nuevo
+C-0831,Sofia Gomez,Bogota,Cundinamarca,2026-04-23,1,Nuevo
+C-0832,Santiago Rodriguez,Medellin,Antioquia,2026-04-19,1,Nuevo
+C-0833,Maria Martinez,Medellin,Antioquia,2026-04-25,1,Nuevo
+C-0834,Sofia Rodriguez,Bogota,Cundinamarca,2026-04-20,2,Recurrente
+C-0835,Daniela Lopez,Medellin,Antioquia,2026-04-13,2,Recurrente
+C-0836,Juan Lopez,Medellin,Antioquia,2026-04-13,1,Nuevo
+C-0837,Felipe Hernandez,Bogota,Cundinamarca,2026-04-29,2,Recurrente
+C-0838,Maria Vargas,Bucaramanga,Santander,2026-04-28,2,Recurrente
+C-0839,Manuela Castano,Cali,Valle del Cauca,2026-04-26,1,Nuevo
+C-0840,Nicolas Torres,Bogota,Cundinamarca,2026-04-19,2,Recurrente
+C-0841,Santiago Salazar,Bogota,Cundinamarca,2026-04-28,2,Recurrente
+C-0842,Maria Torres,Bucaramanga,Santander,2026-04-15,2,Recurrente
+C-0843,Andres Salazar,Bogota,Cundinamarca,2026-04-11,2,Recurrente
+C-0844,Santiago Vargas,Cali,Valle del Cauca,2026-04-15,1,Nuevo
+C-0845,Felipe Lopez,Bucaramanga,Santander,2026-04-02,1,Nuevo
+C-0846,Sofia Hernandez,Medellin,Antioquia,2026-04-21,1,Nuevo
+C-0847,Mateo Gomez,Bucaramanga,Santander,2026-04-21,1,Nuevo
+C-0848,Daniela Lopez,Bogota,Cundinamarca,2026-04-07,1,Nuevo
+C-0849,Valentina Torres,Medellin,Antioquia,2026-04-29,1,Nuevo
+C-0850,Mateo Salazar,Pereira,Risaralda,2026-04-13,2,Recurrente
+C-0851,Daniela Lopez,Pereira,Risaralda,2026-04-17,1,Nuevo
+C-0852,Maria Quintero,Pereira,Risaralda,2026-04-02,1,Nuevo
+C-0853,Maria Castano,Bogota,Cundinamarca,2026-04-07,1,Nuevo
+C-0854,Daniela Castano,Pereira,Risaralda,2026-04-26,1,Nuevo
+C-0855,Sofia Moreno,Cali,Valle del Cauca,2026-04-26,2,Recurrente
+C-0856,Maria Moreno,Bogota,Cundinamarca,2026-04-24,1,Nuevo
+C-0857,Andres Lopez,Medellin,Antioquia,2026-04-21,1,Nuevo
+C-0858,Daniela Perez,Bogota,Cundinamarca,2026-04-19,1,Nuevo
+C-0859,Andres Rodriguez,Bogota,Cundinamarca,2026-04-29,1,Nuevo
+C-0860,Andres Moreno,Medellin,Antioquia,2026-04-13,1,Nuevo
+C-0861,Juan Rodriguez,Bucaramanga,Santander,2026-04-11,1,Nuevo
+C-0862,Santiago Moreno,Cartagena,Bolivar,2026-04-15,2,Recurrente
+C-0863,Andres Perez,Bogota,Cundinamarca,2026-04-13,1,Nuevo
+C-0864,Mateo Hernandez,Bogota,Cundinamarca,2026-04-13,1,Nuevo
+C-0865,Camila Vargas,Bogota,Cundinamarca,2026-04-20,1,Nuevo
+C-0866,Nicolas Salazar,Barranquilla,Atlantico,2026-04-19,3,Recurrente
+C-0867,Manuela Gomez,Bogota,Cundinamarca,2026-04-30,2,Recurrente
+C-0868,Sofia Lopez,Cartagena,Bolivar,2026-04-30,1,Nuevo
+C-0869,Manuela Quintero,Medellin,Antioquia,2026-04-19,3,Recurrente
+C-0870,Nicolas Lopez,Pereira,Risaralda,2026-04-09,1,Nuevo
+C-0871,Camila Martinez,Pereira,Risaralda,2026-04-24,2,Recurrente
+C-0872,Felipe Lopez,Bucaramanga,Santander,2026-04-04,1,Nuevo
+C-0873,Andres Hernandez,Cali,Valle del Cauca,2026-04-12,2,Recurrente
+C-0874,Juan Salazar,Pereira,Risaralda,2026-04-27,1,Nuevo
+C-0875,Juan Martinez,Pereira,Risaralda,2026-04-18,1,Nuevo
+C-0876,Juan Moreno,Barranquilla,Atlantico,2026-04-17,1,Nuevo
+C-0877,Nicolas Vargas,Medellin,Antioquia,2026-04-26,2,Recurrente
+C-0878,Maria Moreno,Bogota,Cundinamarca,2026-04-30,1,Nuevo
+C-0879,Daniela Salazar,Bucaramanga,Santander,2026-04-16,1,Nuevo
+C-0880,Andres Vargas,Barranquilla,Atlantico,2026-04-24,1,Nuevo
+C-0881,Santiago Moreno,Medellin,Antioquia,2026-04-27,1,Nuevo
+C-0882,Andres Lopez,Bogota,Cundinamarca,2026-04-27,1,Nuevo
+C-0883,Valentina Hernandez,Pereira,Risaralda,2026-04-17,1,Nuevo
+C-0884,Sofia Castano,Cartagena,Bolivar,2026-04-01,1,Nuevo
+C-0885,Camila Castano,Pereira,Risaralda,2026-04-01,1,Nuevo
+C-0886,Maria Salazar,Bogota,Cundinamarca,2026-05-07,1,Nuevo
+C-0887,Camila Rodriguez,Bogota,Cundinamarca,2026-05-24,1,Nuevo
+C-0888,Maria Torres,Cartagena,Bolivar,2026-05-04,1,Nuevo
+C-0889,Sofia Perez,Pereira,Risaralda,2026-05-26,1,Nuevo
+C-0890,Nicolas Lopez,Bogota,Cundinamarca,2026-05-21,2,Recurrente
+C-0891,Andres Quintero,Medellin,Antioquia,2026-05-03,2,Recurrente
+C-0892,Santiago Lopez,Bucaramanga,Santander,2026-05-02,1,Nuevo
+C-0893,Santiago Torres,Medellin,Antioquia,2026-05-13,1,Nuevo
+C-0894,Daniela Salazar,Barranquilla,Atlantico,2026-05-31,1,Nuevo
+C-0895,Mateo Gomez,Bogota,Cundinamarca,2026-05-15,1,Nuevo
+C-0896,Mateo Quintero,Cali,Valle del Cauca,2026-05-30,1,Nuevo
+C-0897,Juan Hernandez,Bogota,Cundinamarca,2026-05-14,1,Nuevo
+C-0898,Valentina Torres,Barranquilla,Atlantico,2026-05-21,3,Recurrente
+C-0899,Nicolas Torres,Pereira,Risaralda,2026-05-19,2,Recurrente
+C-0900,Manuela Salazar,Medellin,Antioquia,2026-05-21,1,Nuevo
+C-0901,Maria Torres,Bogota,Cundinamarca,2026-05-22,1,Nuevo
+C-0902,Andres Perez,Medellin,Antioquia,2026-05-17,2,Recurrente
+C-0903,Mateo Moreno,Pereira,Risaralda,2026-05-31,1,Nuevo
+C-0904,Manuela Salazar,Bogota,Cundinamarca,2026-05-07,1,Nuevo
+C-0905,Maria Moreno,Cali,Valle del Cauca,2026-05-10,1,Nuevo
+C-0906,Juan Castano,Bogota,Cundinamarca,2026-05-29,3,Recurrente
+C-0907,Daniela Salazar,Cartagena,Bolivar,2026-05-08,1,Nuevo
+C-0908,Andres Moreno,Cali,Valle del Cauca,2026-05-31,1,Nuevo
+C-0909,Nicolas Vargas,Medellin,Antioquia,2026-05-21,1,Nuevo
+C-0910,Daniela Quintero,Medellin,Antioquia,2026-05-20,1,Nuevo
+C-0911,Sofia Rodriguez,Barranquilla,Atlantico,2026-05-04,2,Recurrente
+C-0912,Andres Vargas,Pereira,Risaralda,2026-05-11,1,Nuevo
+C-0913,Mateo Torres,Pereira,Risaralda,2026-05-22,1,Nuevo
+C-0914,Sofia Martinez,Bogota,Cundinamarca,2026-05-04,1,Nuevo
+C-0915,Daniela Hernandez,Pereira,Risaralda,2026-05-18,1,Nuevo
+C-0916,Maria Hernandez,Bucaramanga,Santander,2026-05-29,1,Nuevo
+C-0917,Valentina Vargas,Barranquilla,Atlantico,2026-05-04,2,Recurrente
+C-0918,Santiago Salazar,Bucaramanga,Santander,2026-05-27,1,Nuevo
+C-0919,Valentina Quintero,Pereira,Risaralda,2026-05-24,2,Recurrente
+C-0920,Manuela Hernandez,Cali,Valle del Cauca,2026-05-18,2,Recurrente
+C-0921,Andres Martinez,Cartagena,Bolivar,2026-05-29,2,Recurrente
+C-0922,Manuela Salazar,Pereira,Risaralda,2026-05-30,1,Nuevo
+C-0923,Mateo Hernandez,Medellin,Antioquia,2026-05-02,1,Nuevo
+C-0924,Sofia Torres,Medellin,Antioquia,2026-05-28,1,Nuevo
+C-0925,Manuela Lopez,Bogota,Cundinamarca,2026-05-28,2,Recurrente
+C-0926,Valentina Quintero,Barranquilla,Atlantico,2026-05-31,1,Nuevo
+C-0927,Mateo Gomez,Cali,Valle del Cauca,2026-05-30,1,Nuevo
+C-0928,Valentina Vargas,Bogota,Cundinamarca,2026-05-04,1,Nuevo
+C-0929,Mateo Torres,Cali,Valle del Cauca,2026-05-09,1,Nuevo
+C-0930,Maria Salazar,Bogota,Cundinamarca,2026-05-13,2,Recurrente
+C-0931,Andres Martinez,Cali,Valle del Cauca,2026-05-29,2,Recurrente
+C-0932,Mateo Hernandez,Bogota,Cundinamarca,2026-05-20,1,Nuevo
+C-0933,Daniela Castano,Barranquilla,Atlantico,2026-05-19,2,Recurrente
+C-0934,Daniela Torres,Pereira,Risaralda,2026-05-26,1,Nuevo
+C-0935,Camila Rodriguez,Cali,Valle del Cauca,2026-05-25,1,Nuevo
+C-0936,Santiago Castano,Bogota,Cundinamarca,2026-05-25,1,Nuevo
+C-0937,Nicolas Moreno,Cartagena,Bolivar,2026-05-10,1,Nuevo
+C-0938,Nicolas Martinez,Medellin,Antioquia,2026-05-27,1,Nuevo
+C-0939,Mateo Hernandez,Barranquilla,Atlantico,2026-05-06,1,Nuevo
+C-0940,Camila Salazar,Bogota,Cundinamarca,2026-05-01,2,Recurrente
+C-0941,Santiago Hernandez,Bogota,Cundinamarca,2026-05-25,2,Recurrente
+C-0942,Andres Martinez,Bogota,Cundinamarca,2026-05-11,1,Nuevo
+C-0943,Daniela Hernandez,Medellin,Antioquia,2026-05-08,1,Nuevo
+C-0944,Mateo Rodriguez,Medellin,Antioquia,2026-05-26,1,Nuevo
+C-0945,Maria Quintero,Medellin,Antioquia,2026-05-19,2,Recurrente
+C-0946,Santiago Quintero,Medellin,Antioquia,2026-05-09,1,Nuevo
+C-0947,Daniela Gomez,Pereira,Risaralda,2026-05-26,1,Nuevo
+C-0948,Santiago Vargas,Bogota,Cundinamarca,2026-05-29,1,Nuevo
+C-0949,Mateo Castano,Medellin,Antioquia,2026-05-08,1,Nuevo
+C-0950,Sofia Salazar,Bucaramanga,Santander,2026-05-31,1,Nuevo
+C-0951,Maria Torres,Cartagena,Bolivar,2026-05-23,1,Nuevo
+C-0952,Mateo Lopez,Cartagena,Bolivar,2026-05-16,3,Recurrente
+C-0953,Maria Lopez,Cali,Valle del Cauca,2026-05-14,2,Recurrente
+C-0954,Andres Castano,Pereira,Risaralda,2026-05-03,2,Recurrente
+C-0955,Sofia Hernandez,Barranquilla,Atlantico,2026-05-23,1,Nuevo
+C-0956,Valentina Salazar,Bucaramanga,Santander,2026-05-04,2,Recurrente
+C-0957,Nicolas Rodriguez,Bogota,Cundinamarca,2026-05-13,1,Nuevo
+C-0958,Daniela Vargas,Pereira,Risaralda,2026-05-01,1,Nuevo
+C-0959,Manuela Martinez,Bogota,Cundinamarca,2026-05-25,1,Nuevo
+C-0960,Sofia Moreno,Bogota,Cundinamarca,2026-05-04,1,Nuevo
+C-0961,Valentina Quintero,Bucaramanga,Santander,2026-05-23,1,Nuevo
+C-0962,Felipe Castano,Bogota,Cundinamarca,2026-05-06,1,Nuevo
+C-0963,Camila Moreno,Pereira,Risaralda,2026-05-24,1,Nuevo
+C-0964,Maria Martinez,Cali,Valle del Cauca,2026-05-30,1,Nuevo
+C-0965,Maria Castano,Medellin,Antioquia,2026-05-01,2,Recurrente
+C-0966,Valentina Castano,Bogota,Cundinamarca,2026-05-18,1,Nuevo
+C-0967,Mateo Rodriguez,Bucaramanga,Santander,2026-05-08,1,Nuevo
+C-0968,Daniela Martinez,Medellin,Antioquia,2026-05-19,1,Nuevo
+C-0969,Camila Vargas,Pereira,Risaralda,2026-05-14,1,Nuevo
+C-0970,Valentina Vargas,Cartagena,Bolivar,2026-05-11,1,Nuevo
+C-0971,Felipe Quintero,Barranquilla,Atlantico,2026-05-28,1,Nuevo
+C-0972,Manuela Salazar,Cartagena,Bolivar,2026-05-15,2,Recurrente
+C-0973,Manuela Castano,Bogota,Cundinamarca,2026-05-04,2,Recurrente
+C-0974,Sofia Hernandez,Cali,Valle del Cauca,2026-05-04,1,Nuevo
+C-0975,Andres Hernandez,Medellin,Antioquia,2026-05-03,3,Recurrente
+C-0976,Santiago Gomez,Bogota,Cundinamarca,2026-05-06,1,Nuevo
+C-0977,Santiago Rodriguez,Barranquilla,Atlantico,2026-05-12,1,Nuevo
+C-0978,Maria Hernandez,Barranquilla,Atlantico,2026-05-22,2,Recurrente
+C-0979,Sofia Gomez,Bogota,Cundinamarca,2026-05-07,1,Nuevo
+C-0980,Manuela Vargas,Bucaramanga,Santander,2026-05-27,1,Nuevo
+C-0981,Felipe Vargas,Cartagena,Bolivar,2026-05-31,1,Nuevo
+C-0982,Mateo Hernandez,Barranquilla,Atlantico,2026-05-18,1,Nuevo
+C-0983,Camila Hernandez,Cali,Valle del Cauca,2026-05-28,2,Recurrente
+C-0984,Daniela Perez,Bogota,Cundinamarca,2026-05-14,1,Nuevo
+C-0985,Valentina Perez,Bogota,Cundinamarca,2026-05-10,2,Recurrente
+C-0986,Camila Hernandez,Medellin,Antioquia,2026-05-22,2,Recurrente
+C-0987,Nicolas Moreno,Bogota,Cundinamarca,2026-05-31,2,Recurrente
+C-0988,Nicolas Hernandez,Bogota,Cundinamarca,2026-05-19,1,Nuevo
+C-0989,Camila Lopez,Bogota,Cundinamarca,2026-05-06,2,Recurrente
+C-0990,Felipe Moreno,Bogota,Cundinamarca,2026-05-30,1,Nuevo
+C-0991,Nicolas Salazar,Bucaramanga,Santander,2026-05-12,1,Nuevo
+C-0992,Daniela Hernandez,Cali,Valle del Cauca,2026-05-07,1,Nuevo
+C-0993,Camila Perez,Cartagena,Bolivar,2026-05-12,2,Recurrente
+C-0994,Santiago Lopez,Cali,Valle del Cauca,2026-05-14,1,Nuevo
+C-0995,Juan Martinez,Barranquilla,Atlantico,2026-05-22,1,Nuevo
+C-0996,Daniela Salazar,Bogota,Cundinamarca,2026-05-10,1,Nuevo
+C-0997,Andres Torres,Medellin,Antioquia,2026-05-01,1,Nuevo
+C-0998,Juan Salazar,Barranquilla,Atlantico,2026-05-02,2,Recurrente
+C-0999,Mateo Perez,Cartagena,Bolivar,2026-05-04,2,Recurrente
+C-1000,Felipe Torres,Bogota,Cundinamarca,2026-05-01,1,Nuevo
+C-1001,Sofia Torres,Bogota,Cundinamarca,2026-05-30,1,Nuevo
+C-1002,Mateo Moreno,Cali,Valle del Cauca,2026-05-31,1,Nuevo
+C-1003,Juan Torres,Cali,Valle del Cauca,2026-05-26,1,Nuevo
+C-1004,Sofia Vargas,Bogota,Cundinamarca,2026-05-29,1,Nuevo
+C-1005,Manuela Perez,Bogota,Cundinamarca,2026-05-26,1,Nuevo
+C-1006,Maria Perez,Bogota,Cundinamarca,2026-05-26,1,Nuevo
+C-1007,Santiago Quintero,Cartagena,Bolivar,2026-05-19,2,Recurrente
+C-1008,Sofia Gomez,Cali,Valle del Cauca,2026-05-31,2,Recurrente
+C-1009,Sofia Moreno,Cali,Valle del Cauca,2026-05-28,2,Recurrente
+C-1010,Andres Torres,Medellin,Antioquia,2026-05-04,1,Nuevo
+C-1011,Camila Salazar,Medellin,Antioquia,2026-05-10,1,Nuevo
+C-1012,Maria Rodriguez,Medellin,Antioquia,2026-05-10,1,Nuevo
+C-1013,Manuela Gomez,Bucaramanga,Santander,2026-05-18,1,Nuevo
+C-1014,Mateo Martinez,Medellin,Antioquia,2026-05-29,1,Nuevo
+C-1015,Andres Castano,Bucaramanga,Santander,2026-05-05,1,Nuevo
+C-1016,Valentina Rodriguez,Bogota,Cundinamarca,2026-05-03,1,Nuevo
+C-1017,Daniela Gomez,Bogota,Cundinamarca,2026-05-17,2,Recurrente
+C-1018,Felipe Hernandez,Pereira,Risaralda,2026-05-10,1,Nuevo
+C-1019,Valentina Martinez,Bogota,Cundinamarca,2026-05-25,1,Nuevo
+C-1020,Mateo Castano,Bucaramanga,Santander,2026-05-10,1,Nuevo
+C-1021,Daniela Hernandez,Bogota,Cundinamarca,2026-05-28,1,Nuevo
+C-1022,Maria Hernandez,Bogota,Cundinamarca,2026-05-07,1,Nuevo
+C-1023,Juan Salazar,Bogota,Cundinamarca,2026-05-12,2,Recurrente
+C-1024,Maria Gomez,Medellin,Antioquia,2026-05-25,1,Nuevo
+C-1025,Camila Quintero,Bucaramanga,Santander,2026-05-25,1,Nuevo
+C-1026,Juan Moreno,Bogota,Cundinamarca,2026-05-15,2,Recurrente
+C-1027,Daniela Salazar,Bucaramanga,Santander,2026-05-31,1,Nuevo
+C-1028,Camila Castano,Cartagena,Bolivar,2026-05-25,1,Nuevo
+C-1029,Andres Salazar,Medellin,Antioquia,2026-05-22,1,Nuevo
+C-1030,Maria Quintero,Cartagena,Bolivar,2026-05-13,1,Nuevo
+C-1031,Felipe Hernandez,Bucaramanga,Santander,2026-05-16,1,Nuevo
+C-1032,Manuela Moreno,Bogota,Cundinamarca,2026-05-02,1,Nuevo
+C-1033,Santiago Vargas,Bogota,Cundinamarca,2026-05-28,1,Nuevo
+C-1034,Daniela Martinez,Bogota,Cundinamarca,2026-05-04,1,Nuevo
+C-1035,Manuela Hernandez,Pereira,Risaralda,2026-05-14,1,Nuevo
+C-1036,Juan Moreno,Pereira,Risaralda,2026-05-03,1,Nuevo
+C-1037,Felipe Perez,Bogota,Cundinamarca,2026-05-11,1,Nuevo
+C-1038,Juan Torres,Bucaramanga,Santander,2026-05-04,1,Nuevo
+C-1039,Camila Martinez,Bogota,Cundinamarca,2026-05-29,1,Nuevo
+C-1040,Sofia Salazar,Cartagena,Bolivar,2026-06-21,3,Recurrente
+C-1041,Santiago Lopez,Pereira,Risaralda,2026-06-15,1,Nuevo
+C-1042,Manuela Hernandez,Medellin,Antioquia,2026-06-06,1,Nuevo
+C-1043,Andres Martinez,Bogota,Cundinamarca,2026-06-02,1,Nuevo
+C-1044,Maria Vargas,Pereira,Risaralda,2026-06-05,1,Nuevo
+C-1045,Maria Torres,Pereira,Risaralda,2026-06-17,1,Nuevo
+C-1046,Santiago Quintero,Medellin,Antioquia,2026-06-01,1,Nuevo
+C-1047,Manuela Lopez,Bucaramanga,Santander,2026-06-23,2,Recurrente
+C-1048,Felipe Gomez,Pereira,Risaralda,2026-06-29,1,Nuevo
+C-1049,Felipe Torres,Bogota,Cundinamarca,2026-06-24,1,Nuevo
+C-1050,Mateo Salazar,Cartagena,Bolivar,2026-06-15,1,Nuevo
+C-1051,Daniela Salazar,Bogota,Cundinamarca,2026-06-27,1,Nuevo
+C-1052,Sofia Castano,Medellin,Antioquia,2026-06-29,1,Nuevo
+C-1053,Andres Quintero,Cali,Valle del Cauca,2026-06-19,1,Nuevo
+C-1054,Manuela Perez,Cali,Valle del Cauca,2026-06-20,1,Nuevo
+C-1055,Manuela Gomez,Bogota,Cundinamarca,2026-06-20,1,Nuevo
+C-1056,Felipe Salazar,Cali,Valle del Cauca,2026-06-09,1,Nuevo
+C-1057,Sofia Hernandez,Medellin,Antioquia,2026-06-01,2,Recurrente
+C-1058,Juan Martinez,Pereira,Risaralda,2026-06-03,1,Nuevo
+C-1059,Sofia Hernandez,Pereira,Risaralda,2026-06-24,1,Nuevo
+C-1060,Nicolas Salazar,Bogota,Cundinamarca,2026-06-18,2,Recurrente
+C-1061,Daniela Perez,Pereira,Risaralda,2026-06-24,1,Nuevo
+C-1062,Mateo Lopez,Bogota,Cundinamarca,2026-06-13,1,Nuevo
+C-1063,Daniela Castano,Barranquilla,Atlantico,2026-06-23,1,Nuevo
+C-1064,Mateo Martinez,Bogota,Cundinamarca,2026-06-22,1,Nuevo
+C-1065,Nicolas Quintero,Pereira,Risaralda,2026-06-04,2,Recurrente
+C-1066,Valentina Perez,Cartagena,Bolivar,2026-06-13,1,Nuevo
+C-1067,Mateo Rodriguez,Cali,Valle del Cauca,2026-06-04,1,Nuevo
+C-1068,Felipe Moreno,Bogota,Cundinamarca,2026-06-28,2,Recurrente
+C-1069,Santiago Salazar,Bogota,Cundinamarca,2026-06-27,2,Recurrente
+C-1070,Juan Salazar,Pereira,Risaralda,2026-06-11,2,Recurrente
+C-1071,Nicolas Hernandez,Pereira,Risaralda,2026-06-25,1,Nuevo
+C-1072,Mateo Moreno,Cali,Valle del Cauca,2026-06-15,2,Recurrente
+C-1073,Juan Castano,Medellin,Antioquia,2026-06-24,1,Nuevo
+C-1074,Maria Vargas,Pereira,Risaralda,2026-06-05,1,Nuevo
+C-1075,Felipe Perez,Cali,Valle del Cauca,2026-06-05,1,Nuevo
+C-1076,Felipe Lopez,Cali,Valle del Cauca,2026-06-03,1,Nuevo
+C-1077,Felipe Torres,Medellin,Antioquia,2026-06-26,1,Nuevo
+C-1078,Nicolas Martinez,Bogota,Cundinamarca,2026-06-22,2,Recurrente
+C-1079,Mateo Salazar,Medellin,Antioquia,2026-06-28,1,Nuevo
+C-1080,Sofia Perez,Medellin,Antioquia,2026-06-02,1,Nuevo
+C-1081,Juan Castano,Pereira,Risaralda,2026-06-16,1,Nuevo
+C-1082,Santiago Vargas,Pereira,Risaralda,2026-06-23,2,Recurrente
+C-1083,Mateo Vargas,Barranquilla,Atlantico,2026-06-06,1,Nuevo
+C-1084,Maria Moreno,Medellin,Antioquia,2026-06-12,1,Nuevo
+C-1085,Juan Salazar,Bogota,Cundinamarca,2026-06-26,1,Nuevo
+C-1086,Camila Castano,Medellin,Antioquia,2026-06-29,2,Recurrente
+C-1087,Maria Vargas,Medellin,Antioquia,2026-06-23,1,Nuevo
+C-1088,Camila Torres,Pereira,Risaralda,2026-06-10,1,Nuevo
+C-1089,Sofia Hernandez,Pereira,Risaralda,2026-06-07,1,Nuevo
+C-1090,Sofia Moreno,Medellin,Antioquia,2026-06-09,2,Recurrente
+C-1091,Daniela Lopez,Medellin,Antioquia,2026-06-23,1,Nuevo
+C-1092,Manuela Quintero,Bogota,Cundinamarca,2026-06-08,1,Nuevo
+C-1093,Nicolas Salazar,Medellin,Antioquia,2026-06-06,1,Nuevo
+C-1094,Mateo Vargas,Bogota,Cundinamarca,2026-06-05,1,Nuevo
+C-1095,Valentina Quintero,Bogota,Cundinamarca,2026-06-06,1,Nuevo
+C-1096,Mateo Hernandez,Cartagena,Bolivar,2026-06-02,1,Nuevo
+C-1097,Juan Martinez,Pereira,Risaralda,2026-06-27,1,Nuevo
+C-1098,Sofia Torres,Pereira,Risaralda,2026-06-21,2,Recurrente
+C-1099,Felipe Castano,Barranquilla,Atlantico,2026-06-04,2,Recurrente
+C-1100,Manuela Castano,Pereira,Risaralda,2026-06-02,2,Recurrente
+C-1101,Andres Quintero,Medellin,Antioquia,2026-06-21,1,Nuevo
+C-1102,Maria Hernandez,Bogota,Cundinamarca,2026-06-12,1,Nuevo
+C-1103,Nicolas Salazar,Bogota,Cundinamarca,2026-06-07,1,Nuevo
+C-1104,Maria Hernandez,Cali,Valle del Cauca,2026-06-05,2,Recurrente
+C-1105,Camila Castano,Barranquilla,Atlantico,2026-06-24,1,Nuevo
+C-1106,Manuela Quintero,Bogota,Cundinamarca,2026-06-04,1,Nuevo
+C-1107,Manuela Rodriguez,Bogota,Cundinamarca,2026-06-12,1,Nuevo
+C-1108,Manuela Castano,Cali,Valle del Cauca,2026-06-15,1,Nuevo
+C-1109,Camila Gomez,Cali,Valle del Cauca,2026-06-04,1,Nuevo
+C-1110,Juan Moreno,Pereira,Risaralda,2026-06-25,1,Nuevo
+C-1111,Camila Salazar,Pereira,Risaralda,2026-06-12,1,Nuevo
+C-1112,Maria Salazar,Pereira,Risaralda,2026-06-01,2,Recurrente
+C-1113,Mateo Lopez,Pereira,Risaralda,2026-06-19,2,Recurrente
+C-1114,Nicolas Perez,Pereira,Risaralda,2026-06-18,1,Nuevo
+C-1115,Santiago Castano,Pereira,Risaralda,2026-06-23,1,Nuevo
+C-1116,Maria Salazar,Cali,Valle del Cauca,2026-06-04,1,Nuevo
+C-1117,Nicolas Lopez,Medellin,Antioquia,2026-06-06,1,Nuevo
+C-1118,Santiago Torres,Barranquilla,Atlantico,2026-06-29,1,Nuevo
+C-1119,Manuela Quintero,Barranquilla,Atlantico,2026-06-11,1,Nuevo
+C-1120,Mateo Martinez,Medellin,Antioquia,2026-06-18,1,Nuevo
+C-1121,Camila Torres,Bogota,Cundinamarca,2026-06-27,1,Nuevo
+C-1122,Camila Lopez,Pereira,Risaralda,2026-06-09,1,Nuevo
+C-1123,Manuela Salazar,Pereira,Risaralda,2026-06-25,1,Nuevo
+C-1124,Manuela Rodriguez,Medellin,Antioquia,2026-06-10,1,Nuevo
+C-1125,Manuela Castano,Bogota,Cundinamarca,2026-06-28,2,Recurrente
+C-1126,Valentina Perez,Pereira,Risaralda,2026-06-02,1,Nuevo
+C-1127,Camila Castano,Pereira,Risaralda,2026-06-15,1,Nuevo
+C-1128,Daniela Quintero,Medellin,Antioquia,2026-06-18,2,Recurrente
+C-1129,Manuela Quintero,Bogota,Cundinamarca,2026-06-28,1,Nuevo
+C-1130,Felipe Quintero,Cali,Valle del Cauca,2026-06-27,1,Nuevo
+C-1131,Andres Vargas,Cali,Valle del Cauca,2026-06-18,2,Recurrente
+C-1132,Manuela Castano,Barranquilla,Atlantico,2026-06-07,1,Nuevo
+C-1133,Daniela Salazar,Bogota,Cundinamarca,2026-06-21,1,Nuevo
+C-1134,Camila Rodriguez,Medellin,Antioquia,2026-06-24,1,Nuevo
+C-1135,Sofia Hernandez,Bogota,Cundinamarca,2026-06-10,1,Nuevo
+C-1136,Felipe Perez,Bogota,Cundinamarca,2026-06-20,1,Nuevo
+C-1137,Sofia Moreno,Barranquilla,Atlantico,2026-06-14,1,Nuevo
+C-1138,Mateo Rodriguez,Bogota,Cundinamarca,2026-06-04,2,Recurrente
+C-1139,Maria Gomez,Bogota,Cundinamarca,2026-06-28,1,Nuevo
+C-1140,Felipe Moreno,Pereira,Risaralda,2026-06-12,1,Nuevo
+C-1141,Valentina Quintero,Bogota,Cundinamarca,2026-06-04,1,Nuevo
+C-1142,Camila Moreno,Pereira,Risaralda,2026-06-06,2,Recurrente
+C-1143,Andres Torres,Medellin,Antioquia,2026-06-20,2,Recurrente
+C-1144,Andres Vargas,Bogota,Cundinamarca,2026-06-28,1,Nuevo
+C-1145,Camila Gomez,Medellin,Antioquia,2026-06-03,1,Nuevo
+C-1146,Camila Hernandez,Barranquilla,Atlantico,2026-06-02,1,Nuevo
+C-1147,Valentina Rodriguez,Pereira,Risaralda,2026-06-07,1,Nuevo
+C-1148,Daniela Torres,Cali,Valle del Cauca,2026-06-10,1,Nuevo
+C-1149,Felipe Quintero,Cali,Valle del Cauca,2026-06-17,1,Nuevo
+C-1150,Camila Gomez,Bogota,Cundinamarca,2026-06-30,1,Nuevo
+C-1151,Maria Perez,Bogota,Cundinamarca,2026-06-19,1,Nuevo
+C-1152,Maria Salazar,Pereira,Risaralda,2026-06-11,1,Nuevo
+C-1153,Juan Castano,Pereira,Risaralda,2026-06-04,1,Nuevo
+C-1154,Maria Torres,Cali,Valle del Cauca,2026-07-11,1,Nuevo
+C-1155,Sofia Martinez,Bucaramanga,Santander,2026-07-18,1,Nuevo
+C-1156,Andres Moreno,Pereira,Risaralda,2026-07-02,2,Recurrente
+C-1157,Felipe Castano,Pereira,Risaralda,2026-07-08,1,Nuevo
+C-1158,Santiago Martinez,Bogota,Cundinamarca,2026-07-20,1,Nuevo
+C-1159,Valentina Lopez,Barranquilla,Atlantico,2026-07-10,1,Nuevo
+C-1160,Santiago Castano,Bogota,Cundinamarca,2026-07-03,1,Nuevo
+C-1161,Felipe Hernandez,Medellin,Antioquia,2026-07-17,1,Nuevo
+C-1162,Felipe Martinez,Medellin,Antioquia,2026-07-02,1,Nuevo
+C-1163,Maria Hernandez,Bogota,Cundinamarca,2026-07-04,1,Nuevo
+C-1164,Nicolas Gomez,Cartagena,Bolivar,2026-07-24,1,Nuevo
+C-1165,Santiago Quintero,Bucaramanga,Santander,2026-07-13,1,Nuevo
+C-1166,Camila Perez,Cartagena,Bolivar,2026-07-30,1,Nuevo
+C-1167,Daniela Vargas,Barranquilla,Atlantico,2026-07-21,1,Nuevo
+C-1168,Daniela Moreno,Cali,Valle del Cauca,2026-07-26,1,Nuevo
+C-1169,Maria Lopez,Pereira,Risaralda,2026-07-12,1,Nuevo
+C-1170,Santiago Martinez,Bogota,Cundinamarca,2026-07-02,2,Recurrente
+C-1171,Santiago Torres,Cali,Valle del Cauca,2026-07-05,1,Nuevo
+C-1172,Juan Perez,Medellin,Antioquia,2026-07-14,1,Nuevo
+C-1173,Sofia Martinez,Barranquilla,Atlantico,2026-07-15,1,Nuevo
+C-1174,Camila Lopez,Barranquilla,Atlantico,2026-07-15,1,Nuevo
+C-1175,Daniela Martinez,Barranquilla,Atlantico,2026-07-15,1,Nuevo
+C-1176,Sofia Castano,Bogota,Cundinamarca,2026-07-04,1,Nuevo
+C-1177,Camila Martinez,Pereira,Risaralda,2026-07-03,1,Nuevo
+C-1178,Sofia Martinez,Pereira,Risaralda,2026-07-14,1,Nuevo
+C-1179,Andres Quintero,Bogota,Cundinamarca,2026-07-30,1,Nuevo
+C-1180,Felipe Lopez,Bucaramanga,Santander,2026-07-05,1,Nuevo
+C-1181,Nicolas Lopez,Bogota,Cundinamarca,2026-07-01,1,Nuevo
+C-1182,Juan Perez,Bogota,Cundinamarca,2026-07-15,1,Nuevo
+C-1183,Maria Gomez,Pereira,Risaralda,2026-07-15,1,Nuevo
+C-1184,Santiago Quintero,Barranquilla,Atlantico,2026-07-06,1,Nuevo
+C-1185,Valentina Vargas,Pereira,Risaralda,2026-07-12,2,Recurrente
+C-1186,Mateo Moreno,Medellin,Antioquia,2026-07-13,1,Nuevo
+C-1187,Nicolas Gomez,Barranquilla,Atlantico,2026-07-05,1,Nuevo
+C-1188,Santiago Martinez,Pereira,Risaralda,2026-07-28,1,Nuevo
+C-1189,Santiago Salazar,Bogota,Cundinamarca,2026-07-17,1,Nuevo
+C-1190,Nicolas Perez,Pereira,Risaralda,2026-07-12,1,Nuevo
+C-1191,Santiago Gomez,Cartagena,Bolivar,2026-07-11,2,Recurrente
+C-1192,Andres Martinez,Pereira,Risaralda,2026-07-04,1,Nuevo
+C-1193,Manuela Gomez,Pereira,Risaralda,2026-07-15,2,Recurrente
+C-1194,Camila Gomez,Bogota,Cundinamarca,2026-07-04,1,Nuevo
+C-1195,Camila Salazar,Bogota,Cundinamarca,2026-07-20,1,Nuevo
+C-1196,Nicolas Salazar,Cali,Valle del Cauca,2026-07-13,1,Nuevo
+C-1197,Sofia Moreno,Medellin,Antioquia,2026-07-24,1,Nuevo
+C-1198,Sofia Moreno,Bogota,Cundinamarca,2026-07-06,2,Recurrente
+C-1199,Manuela Gomez,Bogota,Cundinamarca,2026-07-20,1,Nuevo
+C-1200,Valentina Perez,Bogota,Cundinamarca,2026-07-02,1,Nuevo
+C-1201,Juan Torres,Medellin,Antioquia,2026-07-18,1,Nuevo
+C-1202,Santiago Castano,Bogota,Cundinamarca,2026-07-12,1,Nuevo
+C-1203,Juan Moreno,Medellin,Antioquia,2026-07-17,1,Nuevo
+C-1204,Andres Moreno,Pereira,Risaralda,2026-07-10,2,Recurrente
+C-1205,Andres Hernandez,Bogota,Cundinamarca,2026-07-27,1,Nuevo
+C-1206,Nicolas Vargas,Cali,Valle del Cauca,2026-07-24,1,Nuevo
+C-1207,Juan Hernandez,Cartagena,Bolivar,2026-07-25,1,Nuevo
+C-1208,Santiago Quintero,Pereira,Risaralda,2026-07-22,1,Nuevo
+C-1209,Sofia Rodriguez,Pereira,Risaralda,2026-07-24,1,Nuevo
+C-1210,Felipe Quintero,Cali,Valle del Cauca,2026-07-11,1,Nuevo
+C-1211,Daniela Hernandez,Cali,Valle del Cauca,2026-07-17,1,Nuevo
+C-1212,Valentina Rodriguez,Bucaramanga,Santander,2026-07-21,1,Nuevo
+C-1213,Daniela Castano,Pereira,Risaralda,2026-07-08,1,Nuevo
+C-1214,Manuela Lopez,Bogota,Cundinamarca,2026-07-26,1,Nuevo
+C-1215,Valentina Hernandez,Barranquilla,Atlantico,2026-07-26,1,Nuevo
+C-1216,Nicolas Salazar,Medellin,Antioquia,2026-07-07,1,Nuevo
+C-1217,Daniela Lopez,Pereira,Risaralda,2026-07-11,1,Nuevo
+C-1218,Mateo Rodriguez,Barranquilla,Atlantico,2026-07-18,1,Nuevo
+C-1219,Felipe Vargas,Cali,Valle del Cauca,2026-07-19,2,Recurrente
+C-1220,Santiago Salazar,Cali,Valle del Cauca,2026-07-20,1,Nuevo
+C-1221,Daniela Salazar,Pereira,Risaralda,2026-07-30,1,Nuevo
+C-1222,Felipe Gomez,Pereira,Risaralda,2026-07-02,1,Nuevo
+C-1223,Felipe Martinez,Cali,Valle del Cauca,2026-07-23,1,Nuevo
+C-1224,Santiago Perez,Pereira,Risaralda,2026-07-04,2,Recurrente
+C-1225,Andres Castano,Bogota,Cundinamarca,2026-07-20,1,Nuevo
+C-1226,Daniela Torres,Bogota,Cundinamarca,2026-07-28,1,Nuevo
+C-1227,Valentina Perez,Bogota,Cundinamarca,2026-07-29,1,Nuevo
+C-1228,Felipe Hernandez,Bogota,Cundinamarca,2026-07-11,1,Nuevo
+C-1229,Daniela Torres,Cali,Valle del Cauca,2026-07-31,1,Nuevo
+C-1230,Sofia Quintero,Medellin,Antioquia,2026-07-25,1,Nuevo
+C-1231,Felipe Castano,Pereira,Risaralda,2026-07-12,2,Recurrente
+C-1232,Camila Salazar,Medellin,Antioquia,2026-07-31,1,Nuevo
+C-1233,Mateo Vargas,Cali,Valle del Cauca,2026-07-09,1,Nuevo
+C-1234,Nicolas Lopez,Medellin,Antioquia,2026-07-10,1,Nuevo
+C-1235,Andres Rodriguez,Pereira,Risaralda,2026-07-26,1,Nuevo
+C-1236,Felipe Castano,Cali,Valle del Cauca,2026-07-05,1,Nuevo
+C-1237,Camila Perez,Pereira,Risaralda,2026-07-06,1,Nuevo
+C-1238,Mateo Perez,Cali,Valle del Cauca,2026-07-18,1,Nuevo
+C-1239,Felipe Gomez,Medellin,Antioquia,2026-07-13,1,Nuevo
+C-1240,Daniela Torres,Pereira,Risaralda,2026-07-07,1,Nuevo
+C-1241,Andres Gomez,Pereira,Risaralda,2026-07-06,1,Nuevo
+C-1242,Santiago Perez,Bogota,Cundinamarca,2026-07-18,1,Nuevo
+C-1243,Manuela Vargas,Bogota,Cundinamarca,2026-07-28,1,Nuevo
+C-1244,Andres Lopez,Pereira,Risaralda,2026-07-28,1,Nuevo
+C-1245,Andres Moreno,Pereira,Risaralda,2026-07-18,2,Recurrente
+C-1246,Mateo Salazar,Bogota,Cundinamarca,2026-07-26,2,Recurrente
+C-1247,Valentina Quintero,Bucaramanga,Santander,2026-07-04,1,Nuevo
+C-1248,Andres Castano,Cali,Valle del Cauca,2026-07-20,1,Nuevo
+C-1249,Santiago Torres,Bogota,Cundinamarca,2026-07-24,1,Nuevo
+C-1250,Felipe Gomez,Pereira,Risaralda,2026-07-07,1,Nuevo
+C-1251,Camila Moreno,Bogota,Cundinamarca,2026-07-07,1,Nuevo
+C-1252,Mateo Salazar,Barranquilla,Atlantico,2026-07-13,1,Nuevo
+C-1253,Santiago Vargas,Cali,Valle del Cauca,2026-07-30,1,Nuevo
+C-1254,Andres Moreno,Medellin,Antioquia,2026-07-01,1,Nuevo
+C-1255,Sofia Salazar,Barranquilla,Atlantico,2026-07-25,1,Nuevo
+C-1256,Daniela Vargas,Medellin,Antioquia,2026-07-08,1,Nuevo
+C-1257,Maria Castano,Medellin,Antioquia,2026-07-25,1,Nuevo
+C-1258,Juan Vargas,Cali,Valle del Cauca,2026-07-22,2,Recurrente
+C-1259,Maria Salazar,Cartagena,Bolivar,2026-07-08,1,Nuevo
+C-1260,Daniela Moreno,Pereira,Risaralda,2026-07-10,1,Nuevo
+C-1261,Felipe Perez,Pereira,Risaralda,2026-07-18,1,Nuevo
+C-1262,Maria Gomez,Bogota,Cundinamarca,2026-07-17,1,Nuevo
+C-1263,Sofia Torres,Bogota,Cundinamarca,2026-07-17,2,Recurrente
+C-1264,Daniela Moreno,Pereira,Risaralda,2026-07-28,1,Nuevo
+C-1265,Nicolas Torres,Cali,Valle del Cauca,2026-08-15,1,Nuevo
+C-1266,Mateo Moreno,Cartagena,Bolivar,2026-08-12,1,Nuevo
+C-1267,Felipe Lopez,Cali,Valle del Cauca,2026-08-29,1,Nuevo
+C-1268,Santiago Quintero,Barranquilla,Atlantico,2026-08-28,1,Nuevo
+C-1269,Valentina Lopez,Pereira,Risaralda,2026-08-25,1,Nuevo
+C-1270,Andres Torres,Medellin,Antioquia,2026-08-02,1,Nuevo
+C-1271,Nicolas Moreno,Medellin,Antioquia,2026-08-17,1,Nuevo
+C-1272,Manuela Rodriguez,Medellin,Antioquia,2026-08-08,1,Nuevo
+C-1273,Maria Moreno,Bogota,Cundinamarca,2026-08-02,1,Nuevo
+C-1274,Andres Rodriguez,Medellin,Antioquia,2026-08-15,1,Nuevo
+C-1275,Sofia Castano,Bucaramanga,Santander,2026-08-22,1,Nuevo
+C-1276,Manuela Lopez,Bogota,Cundinamarca,2026-08-01,1,Nuevo
+C-1277,Valentina Rodriguez,Bogota,Cundinamarca,2026-08-18,1,Nuevo
+C-1278,Maria Lopez,Medellin,Antioquia,2026-08-12,1,Nuevo
+C-1279,Daniela Quintero,Pereira,Risaralda,2026-08-14,2,Recurrente
+C-1280,Daniela Castano,Barranquilla,Atlantico,2026-08-01,2,Recurrente
+C-1281,Daniela Torres,Bogota,Cundinamarca,2026-08-08,1,Nuevo
+C-1282,Juan Salazar,Barranquilla,Atlantico,2026-08-31,1,Nuevo
+C-1283,Manuela Salazar,Bogota,Cundinamarca,2026-08-12,1,Nuevo
+C-1284,Sofia Martinez,Pereira,Risaralda,2026-08-27,2,Recurrente
+C-1285,Sofia Martinez,Bucaramanga,Santander,2026-08-02,1,Nuevo
+C-1286,Manuela Salazar,Bogota,Cundinamarca,2026-08-23,1,Nuevo
+C-1287,Nicolas Torres,Medellin,Antioquia,2026-08-03,1,Nuevo
+C-1288,Daniela Moreno,Medellin,Antioquia,2026-08-10,1,Nuevo
+C-1289,Mateo Hernandez,Bogota,Cundinamarca,2026-08-12,1,Nuevo
+C-1290,Juan Quintero,Bogota,Cundinamarca,2026-08-25,1,Nuevo
+C-1291,Nicolas Torres,Pereira,Risaralda,2026-08-19,1,Nuevo
+C-1292,Juan Rodriguez,Medellin,Antioquia,2026-08-05,2,Recurrente
+C-1293,Sofia Gomez,Cali,Valle del Cauca,2026-08-09,2,Recurrente
+C-1294,Santiago Rodriguez,Medellin,Antioquia,2026-08-07,1,Nuevo
+C-1295,Daniela Martinez,Medellin,Antioquia,2026-08-08,1,Nuevo
+C-1296,Camila Quintero,Cali,Valle del Cauca,2026-08-10,1,Nuevo
+C-1297,Juan Rodriguez,Bogota,Cundinamarca,2026-08-28,1,Nuevo
+C-1298,Nicolas Lopez,Bogota,Cundinamarca,2026-08-09,1,Nuevo
+C-1299,Camila Castano,Pereira,Risaralda,2026-08-18,1,Nuevo
+C-1300,Santiago Rodriguez,Pereira,Risaralda,2026-08-03,1,Nuevo
+C-1301,Daniela Quintero,Bogota,Cundinamarca,2026-08-01,2,Recurrente
+C-1302,Sofia Moreno,Medellin,Antioquia,2026-08-10,2,Recurrente
+C-1303,Felipe Hernandez,Pereira,Risaralda,2026-08-30,1,Nuevo
+C-1304,Felipe Lopez,Pereira,Risaralda,2026-08-25,1,Nuevo
+C-1305,Manuela Lopez,Pereira,Risaralda,2026-08-09,1,Nuevo
+C-1306,Nicolas Hernandez,Barranquilla,Atlantico,2026-08-14,1,Nuevo
+C-1307,Santiago Torres,Pereira,Risaralda,2026-08-29,2,Recurrente
+C-1308,Manuela Hernandez,Pereira,Risaralda,2026-08-24,1,Nuevo
+C-1309,Andres Gomez,Pereira,Risaralda,2026-08-13,1,Nuevo
+C-1310,Nicolas Rodriguez,Bogota,Cundinamarca,2026-08-11,2,Recurrente
+C-1311,Juan Vargas,Pereira,Risaralda,2026-08-11,1,Nuevo
+C-1312,Andres Hernandez,Barranquilla,Atlantico,2026-08-19,1,Nuevo
+C-1313,Juan Perez,Medellin,Antioquia,2026-08-10,1,Nuevo
+C-1314,Nicolas Torres,Pereira,Risaralda,2026-08-08,1,Nuevo
+C-1315,Valentina Lopez,Cali,Valle del Cauca,2026-08-15,1,Nuevo
+C-1316,Nicolas Salazar,Bogota,Cundinamarca,2026-08-21,1,Nuevo
+C-1317,Manuela Quintero,Medellin,Antioquia,2026-08-01,1,Nuevo
+C-1318,Mateo Martinez,Cali,Valle del Cauca,2026-08-05,1,Nuevo
+C-1319,Sofia Rodriguez,Bogota,Cundinamarca,2026-08-31,1,Nuevo
+C-1320,Valentina Perez,Medellin,Antioquia,2026-08-13,1,Nuevo
+C-1321,Maria Quintero,Cartagena,Bolivar,2026-08-05,1,Nuevo
+C-1322,Nicolas Perez,Barranquilla,Atlantico,2026-08-02,1,Nuevo
+C-1323,Andres Martinez,Medellin,Antioquia,2026-08-17,1,Nuevo
+C-1324,Sofia Vargas,Bogota,Cundinamarca,2026-08-11,1,Nuevo
+C-1325,Nicolas Salazar,Bogota,Cundinamarca,2026-08-12,1,Nuevo
+C-1326,Manuela Perez,Medellin,Antioquia,2026-08-29,1,Nuevo
+C-1327,Camila Moreno,Medellin,Antioquia,2026-08-30,2,Recurrente
+C-1328,Camila Martinez,Pereira,Risaralda,2026-08-01,1,Nuevo
+C-1329,Maria Torres,Bogota,Cundinamarca,2026-08-24,1,Nuevo
+C-1330,Daniela Castano,Bogota,Cundinamarca,2026-08-19,1,Nuevo
+C-1331,Mateo Rodriguez,Bogota,Cundinamarca,2026-08-08,2,Recurrente
+C-1332,Felipe Salazar,Bucaramanga,Santander,2026-08-24,1,Nuevo
+C-1333,Manuela Moreno,Bogota,Cundinamarca,2026-08-24,2,Recurrente
+C-1334,Valentina Rodriguez,Pereira,Risaralda,2026-08-01,1,Nuevo
+C-1335,Camila Quintero,Bogota,Cundinamarca,2026-08-13,1,Nuevo
+C-1336,Camila Hernandez,Cali,Valle del Cauca,2026-08-01,1,Nuevo
+C-1337,Sofia Perez,Bogota,Cundinamarca,2026-08-02,1,Nuevo
+C-1338,Felipe Perez,Cali,Valle del Cauca,2026-08-04,1,Nuevo
+C-1339,Maria Gomez,Medellin,Antioquia,2026-08-12,1,Nuevo
+C-1340,Camila Hernandez,Bucaramanga,Santander,2026-08-30,1,Nuevo
+C-1341,Manuela Castano,Bogota,Cundinamarca,2026-08-27,1,Nuevo
+C-1342,Manuela Quintero,Pereira,Risaralda,2026-08-30,1,Nuevo
+C-1343,Mateo Quintero,Pereira,Risaralda,2026-08-01,1,Nuevo
+C-1344,Andres Salazar,Medellin,Antioquia,2026-08-21,2,Recurrente
+C-1345,Sofia Hernandez,Cartagena,Bolivar,2026-08-04,1,Nuevo
+C-1346,Santiago Salazar,Bogota,Cundinamarca,2026-08-13,1,Nuevo
+C-1347,Felipe Hernandez,Medellin,Antioquia,2026-08-27,1,Nuevo
+C-1348,Santiago Hernandez,Cartagena,Bolivar,2026-08-18,1,Nuevo
+C-1349,Daniela Hernandez,Medellin,Antioquia,2026-08-19,1,Nuevo
+C-1350,Valentina Torres,Bogota,Cundinamarca,2026-08-31,1,Nuevo
+C-1351,Daniela Rodriguez,Pereira,Risaralda,2026-08-01,1,Nuevo
+C-1352,Camila Martinez,Pereira,Risaralda,2026-08-04,1,Nuevo
+C-1353,Juan Castano,Bogota,Cundinamarca,2026-08-07,1,Nuevo
+C-1354,Santiago Hernandez,Cartagena,Bolivar,2026-08-14,2,Recurrente
+C-1355,Daniela Torres,Cali,Valle del Cauca,2026-08-26,1,Nuevo
+C-1356,Felipe Salazar,Bucaramanga,Santander,2026-08-04,1,Nuevo
+C-1357,Mateo Rodriguez,Cali,Valle del Cauca,2026-08-19,1,Nuevo
+C-1358,Santiago Martinez,Pereira,Risaralda,2026-08-22,1,Nuevo
+C-1359,Manuela Vargas,Bogota,Cundinamarca,2026-08-31,2,Recurrente
+C-1360,Manuela Rodriguez,Bogota,Cundinamarca,2026-08-31,1,Nuevo
+C-1361,Sofia Perez,Bogota,Cundinamarca,2026-08-24,1,Nuevo
+C-1362,Santiago Vargas,Pereira,Risaralda,2026-08-20,1,Nuevo
+C-1363,Sofia Moreno,Barranquilla,Atlantico,2026-08-08,1,Nuevo
+C-1364,Santiago Lopez,Pereira,Risaralda,2026-08-19,1,Nuevo
+C-1365,Santiago Martinez,Pereira,Risaralda,2026-08-29,1,Nuevo
+C-1366,Camila Vargas,Barranquilla,Atlantico,2026-08-06,1,Nuevo
+C-1367,Felipe Martinez,Pereira,Risaralda,2026-08-27,1,Nuevo
+C-1368,Nicolas Hernandez,Cartagena,Bolivar,2026-08-29,1,Nuevo
+C-1369,Valentina Gomez,Bogota,Cundinamarca,2026-08-23,1,Nuevo
+C-1370,Daniela Salazar,Medellin,Antioquia,2026-08-07,1,Nuevo
+C-1371,Felipe Torres,Bogota,Cundinamarca,2026-08-22,2,Recurrente
+C-1372,Valentina Gomez,Pereira,Risaralda,2026-08-25,1,Nuevo
+C-1373,Juan Quintero,Bogota,Cundinamarca,2026-08-29,3,Recurrente
+C-1374,Daniela Gomez,Cali,Valle del Cauca,2026-08-14,1,Nuevo
+C-1375,Santiago Quintero,Pereira,Risaralda,2026-08-20,1,Nuevo
+C-1376,Sofia Moreno,Pereira,Risaralda,2026-08-13,1,Nuevo
+C-1377,Daniela Quintero,Pereira,Risaralda,2026-08-29,2,Recurrente
+C-1378,Valentina Torres,Cartagena,Bolivar,2026-08-02,1,Nuevo
+C-1379,Daniela Moreno,Barranquilla,Atlantico,2026-08-04,1,Nuevo
+C-1380,Manuela Quintero,Cali,Valle del Cauca,2026-08-25,1,Nuevo
+C-1381,Camila Gomez,Medellin,Antioquia,2026-08-02,1,Nuevo
+C-1382,Juan Salazar,Pereira,Risaralda,2026-09-28,1,Nuevo
+C-1383,Sofia Perez,Medellin,Antioquia,2026-09-03,1,Nuevo
+C-1384,Maria Castano,Bogota,Cundinamarca,2026-09-10,1,Nuevo
+C-1385,Mateo Hernandez,Bogota,Cundinamarca,2026-09-16,2,Recurrente
+C-1386,Andres Castano,Medellin,Antioquia,2026-09-20,1,Nuevo
+C-1387,Mateo Gomez,Cartagena,Bolivar,2026-09-09,2,Recurrente
+C-1388,Camila Martinez,Bogota,Cundinamarca,2026-09-16,1,Nuevo
+C-1389,Andres Martinez,Medellin,Antioquia,2026-09-23,1,Nuevo
+C-1390,Mateo Perez,Barranquilla,Atlantico,2026-09-14,1,Nuevo
+C-1391,Manuela Gomez,Cali,Valle del Cauca,2026-09-04,1,Nuevo
+C-1392,Felipe Moreno,Pereira,Risaralda,2026-09-19,1,Nuevo
+C-1393,Felipe Torres,Bogota,Cundinamarca,2026-09-05,1,Nuevo
+C-1394,Maria Quintero,Cali,Valle del Cauca,2026-09-03,2,Recurrente
+C-1395,Andres Martinez,Medellin,Antioquia,2026-09-22,1,Nuevo
+C-1396,Daniela Martinez,Pereira,Risaralda,2026-09-04,1,Nuevo
+C-1397,Daniela Torres,Bogota,Cundinamarca,2026-09-07,1,Nuevo
+C-1398,Mateo Salazar,Cali,Valle del Cauca,2026-09-07,1,Nuevo
+C-1399,Manuela Torres,Cartagena,Bolivar,2026-09-09,1,Nuevo
+C-1400,Nicolas Castano,Medellin,Antioquia,2026-09-28,1,Nuevo
+C-1401,Juan Vargas,Bogota,Cundinamarca,2026-09-13,1,Nuevo
+C-1402,Santiago Hernandez,Medellin,Antioquia,2026-09-10,1,Nuevo
+C-1403,Santiago Perez,Medellin,Antioquia,2026-09-13,1,Nuevo
+C-1404,Sofia Martinez,Medellin,Antioquia,2026-09-20,1,Nuevo
+C-1405,Mateo Torres,Bogota,Cundinamarca,2026-09-13,1,Nuevo
+C-1406,Andres Martinez,Bogota,Cundinamarca,2026-09-23,1,Nuevo
+C-1407,Mateo Perez,Cali,Valle del Cauca,2026-09-10,1,Nuevo
+C-1408,Mateo Martinez,Cartagena,Bolivar,2026-09-28,2,Recurrente
+C-1409,Maria Hernandez,Medellin,Antioquia,2026-09-24,1,Nuevo
+C-1410,Daniela Lopez,Bogota,Cundinamarca,2026-09-12,2,Recurrente
+C-1411,Valentina Torres,Pereira,Risaralda,2026-09-08,1,Nuevo
+C-1412,Andres Castano,Bogota,Cundinamarca,2026-09-12,1,Nuevo
+C-1413,Camila Hernandez,Cali,Valle del Cauca,2026-09-19,2,Recurrente
+C-1414,Valentina Salazar,Cali,Valle del Cauca,2026-09-26,1,Nuevo
+C-1415,Juan Lopez,Medellin,Antioquia,2026-09-17,1,Nuevo
+C-1416,Sofia Salazar,Bogota,Cundinamarca,2026-09-25,1,Nuevo
+C-1417,Valentina Vargas,Cali,Valle del Cauca,2026-09-24,1,Nuevo
+C-1418,Valentina Castano,Bogota,Cundinamarca,2026-09-16,1,Nuevo
+C-1419,Nicolas Martinez,Medellin,Antioquia,2026-09-03,1,Nuevo
+C-1420,Maria Moreno,Cali,Valle del Cauca,2026-09-28,1,Nuevo
+C-1421,Felipe Castano,Cali,Valle del Cauca,2026-09-18,1,Nuevo
+C-1422,Andres Moreno,Medellin,Antioquia,2026-09-10,1,Nuevo
+C-1423,Juan Salazar,Cartagena,Bolivar,2026-09-15,1,Nuevo
+C-1424,Maria Salazar,Cali,Valle del Cauca,2026-09-13,1,Nuevo
+C-1425,Felipe Hernandez,Bogota,Cundinamarca,2026-09-12,1,Nuevo
+C-1426,Mateo Gomez,Bucaramanga,Santander,2026-09-28,1,Nuevo
+C-1427,Maria Gomez,Bogota,Cundinamarca,2026-09-28,2,Recurrente
+C-1428,Felipe Castano,Bogota,Cundinamarca,2026-09-26,1,Nuevo
+C-1429,Manuela Hernandez,Bogota,Cundinamarca,2026-09-23,1,Nuevo
+C-1430,Camila Perez,Medellin,Antioquia,2026-09-12,1,Nuevo
+C-1431,Nicolas Vargas,Bogota,Cundinamarca,2026-09-28,2,Recurrente
+C-1432,Santiago Hernandez,Bogota,Cundinamarca,2026-09-19,2,Recurrente
+C-1433,Camila Salazar,Medellin,Antioquia,2026-09-20,1,Nuevo
+C-1434,Mateo Salazar,Cartagena,Bolivar,2026-09-06,1,Nuevo
+C-1435,Camila Castano,Cali,Valle del Cauca,2026-09-08,1,Nuevo
+C-1436,Manuela Rodriguez,Pereira,Risaralda,2026-09-27,1,Nuevo
+C-1437,Camila Martinez,Bogota,Cundinamarca,2026-09-02,1,Nuevo
+C-1438,Maria Rodriguez,Bogota,Cundinamarca,2026-09-03,1,Nuevo
+C-1439,Santiago Castano,Cartagena,Bolivar,2026-09-13,1,Nuevo
+C-1440,Manuela Vargas,Bucaramanga,Santander,2026-09-18,1,Nuevo
+C-1441,Manuela Torres,Medellin,Antioquia,2026-09-07,1,Nuevo
+C-1442,Felipe Hernandez,Medellin,Antioquia,2026-09-12,2,Recurrente
+C-1443,Felipe Torres,Pereira,Risaralda,2026-09-19,1,Nuevo
+C-1444,Camila Vargas,Bucaramanga,Santander,2026-09-08,1,Nuevo
+C-1445,Santiago Gomez,Cali,Valle del Cauca,2026-09-07,1,Nuevo
+C-1446,Juan Castano,Medellin,Antioquia,2026-09-15,1,Nuevo
+C-1447,Daniela Rodriguez,Bogota,Cundinamarca,2026-09-11,1,Nuevo
+C-1448,Manuela Martinez,Medellin,Antioquia,2026-09-15,1,Nuevo
+C-1449,Juan Rodriguez,Pereira,Risaralda,2026-09-16,1,Nuevo
+C-1450,Santiago Gomez,Cali,Valle del Cauca,2026-09-02,1,Nuevo
+C-1451,Maria Lopez,Bogota,Cundinamarca,2026-09-26,1,Nuevo
+C-1452,Santiago Vargas,Pereira,Risaralda,2026-09-21,1,Nuevo
+C-1453,Felipe Martinez,Bogota,Cundinamarca,2026-09-18,1,Nuevo
+C-1454,Camila Lopez,Bogota,Cundinamarca,2026-09-15,2,Recurrente
+C-1455,Andres Hernandez,Bogota,Cundinamarca,2026-09-24,1,Nuevo
+C-1456,Nicolas Castano,Bucaramanga,Santander,2026-09-05,1,Nuevo
+C-1457,Daniela Moreno,Medellin,Antioquia,2026-09-11,1,Nuevo
+C-1458,Maria Vargas,Cali,Valle del Cauca,2026-09-08,1,Nuevo
+C-1459,Nicolas Quintero,Barranquilla,Atlantico,2026-09-04,1,Nuevo
+C-1460,Mateo Gomez,Barranquilla,Atlantico,2026-09-16,1,Nuevo
+C-1461,Camila Salazar,Bogota,Cundinamarca,2026-09-08,1,Nuevo
+C-1462,Juan Quintero,Cartagena,Bolivar,2026-09-11,1,Nuevo
+C-1463,Maria Hernandez,Pereira,Risaralda,2026-09-04,1,Nuevo
+C-1464,Andres Lopez,Medellin,Antioquia,2026-09-07,1,Nuevo
+C-1465,Andres Lopez,Medellin,Antioquia,2026-09-12,1,Nuevo
+C-1466,Daniela Moreno,Bogota,Cundinamarca,2026-09-06,1,Nuevo
+C-1467,Maria Hernandez,Cali,Valle del Cauca,2026-09-22,1,Nuevo
+C-1468,Mateo Hernandez,Medellin,Antioquia,2026-09-27,1,Nuevo
+C-1469,Juan Castano,Bucaramanga,Santander,2026-09-07,1,Nuevo
+C-1470,Maria Salazar,Bucaramanga,Santander,2026-09-25,1,Nuevo
+C-1471,Juan Moreno,Pereira,Risaralda,2026-09-12,1,Nuevo
+C-1472,Camila Torres,Barranquilla,Atlantico,2026-09-12,1,Nuevo
+C-1473,Santiago Hernandez,Medellin,Antioquia,2026-09-16,1,Nuevo
+C-1474,Mateo Castano,Medellin,Antioquia,2026-09-02,1,Nuevo
+C-1475,Valentina Gomez,Pereira,Risaralda,2026-09-30,1,Nuevo
+C-1476,Juan Moreno,Bucaramanga,Santander,2026-09-08,1,Nuevo
+C-1477,Maria Gomez,Bucaramanga,Santander,2026-09-04,1,Nuevo
+C-1478,Camila Quintero,Bogota,Cundinamarca,2026-09-07,2,Recurrente
+C-1479,Valentina Torres,Bogota,Cundinamarca,2026-09-23,1,Nuevo
+C-1480,Maria Martinez,Bogota,Cundinamarca,2026-09-29,1,Nuevo
+C-1481,Santiago Hernandez,Bogota,Cundinamarca,2026-09-20,1,Nuevo
+C-1482,Manuela Gomez,Cali,Valle del Cauca,2026-09-09,1,Nuevo
+C-1483,Manuela Lopez,Bogota,Cundinamarca,2026-09-25,1,Nuevo
+C-1484,Nicolas Gomez,Bogota,Cundinamarca,2026-09-16,1,Nuevo
+C-1485,Camila Salazar,Pereira,Risaralda,2026-09-27,1,Nuevo
+C-1486,Santiago Moreno,Bogota,Cundinamarca,2026-09-16,2,Recurrente
+C-1487,Manuela Martinez,Bogota,Cundinamarca,2026-09-03,1,Nuevo
+C-1488,Andres Castano,Bucaramanga,Santander,2026-09-28,1,Nuevo
+C-1489,Maria Quintero,Medellin,Antioquia,2026-09-17,1,Nuevo
+C-1490,Felipe Perez,Medellin,Antioquia,2026-09-05,1,Nuevo
+C-1491,Daniela Castano,Bogota,Cundinamarca,2026-09-11,1,Nuevo
+C-1492,Manuela Torres,Pereira,Risaralda,2026-09-22,1,Nuevo
+C-1493,Santiago Lopez,Pereira,Risaralda,2026-09-15,1,Nuevo
+C-1494,Mateo Quintero,Cali,Valle del Cauca,2026-09-17,1,Nuevo
+C-1495,Maria Martinez,Cartagena,Bolivar,2026-09-02,1,Nuevo
+C-1496,Felipe Gomez,Bogota,Cundinamarca,2026-09-21,1,Nuevo
+C-1497,Daniela Martinez,Cartagena,Bolivar,2026-09-04,1,Nuevo
+C-1498,Juan Moreno,Barranquilla,Atlantico,2026-09-26,1,Nuevo
+C-1499,Andres Hernandez,Pereira,Risaralda,2026-09-23,1,Nuevo
+C-1500,Nicolas Quintero,Bogota,Cundinamarca,2026-09-22,1,Nuevo
+C-1501,Daniela Salazar,Cartagena,Bolivar,2026-09-04,1,Nuevo
+C-1502,Felipe Gomez,Cali,Valle del Cauca,2026-09-23,1,Nuevo
+C-1503,Daniela Martinez,Bucaramanga,Santander,2026-09-19,1,Nuevo
+C-1504,Juan Gomez,Pereira,Risaralda,2026-09-10,1,Nuevo
+C-1505,Manuela Castano,Pereira,Risaralda,2026-09-07,1,Nuevo
+C-1506,Valentina Lopez,Medellin,Antioquia,2026-09-10,1,Nuevo
+C-1507,Daniela Hernandez,Cali,Valle del Cauca,2026-09-08,1,Nuevo
+C-1508,Andres Salazar,Pereira,Risaralda,2026-09-29,1,Nuevo
+C-1509,Sofia Perez,Barranquilla,Atlantico,2026-09-22,1,Nuevo
+C-1510,Camila Lopez,Medellin,Antioquia,2026-09-21,1,Nuevo
+C-1511,Santiago Salazar,Pereira,Risaralda,2026-09-24,1,Nuevo
+C-1512,Nicolas Gomez,Bogota,Cundinamarca,2026-09-27,1,Nuevo
+C-1513,Mateo Rodriguez,Bogota,Cundinamarca,2026-09-01,1,Nuevo
+C-1514,Camila Vargas,Bogota,Cundinamarca,2026-09-15,1,Nuevo
+C-1515,Juan Torres,Pereira,Risaralda,2026-09-19,1,Nuevo
+C-1516,Camila Vargas,Pereira,Risaralda,2026-09-13,1,Nuevo
+C-1517,Juan Castano,Pereira,Risaralda,2026-09-24,1,Nuevo
+C-1518,Andres Gomez,Barranquilla,Atlantico,2026-09-25,1,Nuevo
+C-1519,Santiago Rodriguez,Medellin,Antioquia,2026-09-01,1,Nuevo
+C-1520,Camila Quintero,Pereira,Risaralda,2026-09-28,1,Nuevo
+C-1521,Camila Hernandez,Pereira,Risaralda,2026-10-28,1,Nuevo
+C-1522,Sofia Torres,Pereira,Risaralda,2026-10-04,1,Nuevo
+C-1523,Felipe Lopez,Pereira,Risaralda,2026-10-30,1,Nuevo
+C-1524,Santiago Quintero,Pereira,Risaralda,2026-10-25,1,Nuevo
+C-1525,Felipe Torres,Bogota,Cundinamarca,2026-10-08,1,Nuevo
+C-1526,Santiago Vargas,Bogota,Cundinamarca,2026-10-31,1,Nuevo
+C-1527,Daniela Gomez,Medellin,Antioquia,2026-10-18,1,Nuevo
+C-1528,Juan Vargas,Barranquilla,Atlantico,2026-10-29,1,Nuevo
+C-1529,Andres Moreno,Cali,Valle del Cauca,2026-10-05,1,Nuevo
+C-1530,Daniela Rodriguez,Medellin,Antioquia,2026-10-25,1,Nuevo
+C-1531,Manuela Rodriguez,Bogota,Cundinamarca,2026-10-18,1,Nuevo
+C-1532,Sofia Vargas,Bogota,Cundinamarca,2026-10-07,1,Nuevo
+C-1533,Valentina Castano,Medellin,Antioquia,2026-10-26,1,Nuevo
+C-1534,Juan Perez,Bogota,Cundinamarca,2026-10-07,1,Nuevo
+C-1535,Daniela Torres,Bogota,Cundinamarca,2026-10-02,1,Nuevo
+C-1536,Andres Quintero,Barranquilla,Atlantico,2026-10-16,1,Nuevo
+C-1537,Nicolas Castano,Medellin,Antioquia,2026-10-12,1,Nuevo
+C-1538,Andres Gomez,Pereira,Risaralda,2026-10-04,1,Nuevo
+C-1539,Maria Salazar,Bogota,Cundinamarca,2026-10-13,1,Nuevo
+C-1540,Nicolas Lopez,Bucaramanga,Santander,2026-10-04,1,Nuevo
+C-1541,Juan Lopez,Bogota,Cundinamarca,2026-10-07,1,Nuevo
+C-1542,Felipe Quintero,Medellin,Antioquia,2026-10-07,1,Nuevo
+C-1543,Camila Castano,Bogota,Cundinamarca,2026-10-17,1,Nuevo
+C-1544,Maria Vargas,Medellin,Antioquia,2026-10-28,1,Nuevo
+C-1545,Sofia Moreno,Pereira,Risaralda,2026-10-20,1,Nuevo
+C-1546,Juan Quintero,Medellin,Antioquia,2026-10-03,1,Nuevo
+C-1547,Manuela Gomez,Medellin,Antioquia,2026-10-28,1,Nuevo
+C-1548,Santiago Torres,Bucaramanga,Santander,2026-10-31,1,Nuevo
+C-1549,Santiago Lopez,Bogota,Cundinamarca,2026-10-02,1,Nuevo
+C-1550,Juan Castano,Cali,Valle del Cauca,2026-10-15,1,Nuevo
+C-1551,Nicolas Rodriguez,Pereira,Risaralda,2026-10-21,1,Nuevo
+C-1552,Sofia Castano,Pereira,Risaralda,2026-10-29,1,Nuevo
+C-1553,Manuela Lopez,Cali,Valle del Cauca,2026-10-13,1,Nuevo
+C-1554,Valentina Rodriguez,Barranquilla,Atlantico,2026-10-31,1,Nuevo
+C-1555,Valentina Moreno,Medellin,Antioquia,2026-10-29,1,Nuevo
+C-1556,Valentina Torres,Barranquilla,Atlantico,2026-10-22,1,Nuevo
+C-1557,Valentina Vargas,Bucaramanga,Santander,2026-10-03,1,Nuevo
+C-1558,Juan Salazar,Medellin,Antioquia,2026-10-29,1,Nuevo
+C-1559,Camila Vargas,Bogota,Cundinamarca,2026-10-18,1,Nuevo
+C-1560,Juan Salazar,Bogota,Cundinamarca,2026-10-26,1,Nuevo
+C-1561,Nicolas Perez,Bogota,Cundinamarca,2026-10-14,1,Nuevo
+C-1562,Andres Torres,Cartagena,Bolivar,2026-10-14,1,Nuevo
+C-1563,Daniela Castano,Bucaramanga,Santander,2026-10-17,1,Nuevo
+C-1564,Manuela Moreno,Medellin,Antioquia,2026-10-26,1,Nuevo
+C-1565,Nicolas Martinez,Bogota,Cundinamarca,2026-10-10,1,Nuevo
+C-1566,Andres Moreno,Bogota,Cundinamarca,2026-10-20,1,Nuevo
+C-1567,Juan Torres,Cali,Valle del Cauca,2026-10-07,1,Nuevo
+C-1568,Sofia Quintero,Pereira,Risaralda,2026-10-06,1,Nuevo
+C-1569,Santiago Rodriguez,Medellin,Antioquia,2026-10-06,1,Nuevo
+C-1570,Daniela Castano,Cartagena,Bolivar,2026-10-17,1,Nuevo
+C-1571,Nicolas Torres,Pereira,Risaralda,2026-10-10,2,Recurrente
+C-1572,Andres Vargas,Cartagena,Bolivar,2026-10-28,1,Nuevo
+C-1573,Camila Vargas,Bogota,Cundinamarca,2026-10-14,1,Nuevo
+C-1574,Camila Rodriguez,Pereira,Risaralda,2026-10-24,1,Nuevo
+C-1575,Nicolas Vargas,Cartagena,Bolivar,2026-10-06,1,Nuevo
+C-1576,Sofia Salazar,Pereira,Risaralda,2026-10-13,1,Nuevo
+C-1577,Mateo Salazar,Bucaramanga,Santander,2026-10-09,1,Nuevo
+C-1578,Sofia Quintero,Bogota,Cundinamarca,2026-10-27,1,Nuevo
+C-1579,Juan Quintero,Barranquilla,Atlantico,2026-10-31,1,Nuevo
+C-1580,Mateo Quintero,Barranquilla,Atlantico,2026-10-16,1,Nuevo
+C-1581,Andres Perez,Bogota,Cundinamarca,2026-10-24,1,Nuevo
+C-1582,Camila Moreno,Pereira,Risaralda,2026-10-10,1,Nuevo
+C-1583,Andres Quintero,Bogota,Cundinamarca,2026-10-02,1,Nuevo
+C-1584,Mateo Martinez,Medellin,Antioquia,2026-10-08,1,Nuevo
+C-1585,Sofia Salazar,Pereira,Risaralda,2026-10-01,1,Nuevo
+C-1586,Juan Quintero,Pereira,Risaralda,2026-10-14,1,Nuevo
+C-1587,Santiago Martinez,Medellin,Antioquia,2026-10-28,1,Nuevo
+C-1588,Camila Vargas,Barranquilla,Atlantico,2026-10-17,1,Nuevo
+C-1589,Mateo Gomez,Barranquilla,Atlantico,2026-10-20,1,Nuevo
+C-1590,Camila Vargas,Bogota,Cundinamarca,2026-10-10,1,Nuevo
+C-1591,Manuela Salazar,Cali,Valle del Cauca,2026-10-10,1,Nuevo
+C-1592,Manuela Torres,Bogota,Cundinamarca,2026-10-19,1,Nuevo
+C-1593,Valentina Quintero,Bogota,Cundinamarca,2026-10-09,1,Nuevo
+C-1594,Andres Moreno,Barranquilla,Atlantico,2026-10-30,1,Nuevo
+C-1595,Felipe Rodriguez,Pereira,Risaralda,2026-10-19,1,Nuevo
+C-1596,Andres Salazar,Barranquilla,Atlantico,2026-10-11,1,Nuevo
+C-1597,Nicolas Rodriguez,Bogota,Cundinamarca,2026-10-19,1,Nuevo
+C-1598,Juan Gomez,Cali,Valle del Cauca,2026-10-25,1,Nuevo
+C-1599,Juan Torres,Bogota,Cundinamarca,2026-10-06,1,Nuevo
+C-1600,Manuela Hernandez,Pereira,Risaralda,2026-10-05,1,Nuevo
+C-1601,Mateo Castano,Cali,Valle del Cauca,2026-10-19,1,Nuevo
+C-1602,Daniela Gomez,Cali,Valle del Cauca,2026-10-31,1,Nuevo
+C-1603,Maria Perez,Cali,Valle del Cauca,2026-10-25,1,Nuevo
+C-1604,Juan Quintero,Bucaramanga,Santander,2026-10-19,1,Nuevo
+C-1605,Santiago Castano,Cali,Valle del Cauca,2026-10-23,1,Nuevo
+C-1606,Valentina Rodriguez,Barranquilla,Atlantico,2026-10-23,1,Nuevo
+C-1607,Sofia Perez,Bogota,Cundinamarca,2026-10-18,1,Nuevo
+C-1608,Mateo Torres,Bucaramanga,Santander,2026-10-11,1,Nuevo
+C-1609,Mateo Vargas,Barranquilla,Atlantico,2026-10-19,1,Nuevo
+C-1610,Mateo Torres,Bogota,Cundinamarca,2026-10-29,1,Nuevo
+C-1611,Daniela Salazar,Bucaramanga,Santander,2026-10-14,1,Nuevo
+C-1612,Juan Gomez,Bogota,Cundinamarca,2026-10-05,1,Nuevo
+C-1613,Felipe Quintero,Medellin,Antioquia,2026-10-08,1,Nuevo
+C-1614,Juan Torres,Bogota,Cundinamarca,2026-10-17,1,Nuevo
+C-1615,Daniela Castano,Bogota,Cundinamarca,2026-10-31,1,Nuevo
+C-1616,Mateo Torres,Cartagena,Bolivar,2026-10-25,1,Nuevo
+C-1617,Nicolas Vargas,Cali,Valle del Cauca,2026-10-28,1,Nuevo
+C-1618,Andres Salazar,Medellin,Antioquia,2026-10-27,1,Nuevo
+C-1619,Daniela Rodriguez,Bogota,Cundinamarca,2026-10-25,1,Nuevo
+C-1620,Nicolas Salazar,Bogota,Cundinamarca,2026-10-16,1,Nuevo
+C-1621,Felipe Hernandez,Medellin,Antioquia,2026-10-27,1,Nuevo
+C-1622,Juan Quintero,Bogota,Cundinamarca,2026-10-24,1,Nuevo
+C-1623,Mateo Perez,Bogota,Cundinamarca,2026-10-25,1,Nuevo
+C-1624,Mateo Castano,Bogota,Cundinamarca,2026-10-14,1,Nuevo
+C-1625,Andres Perez,Bogota,Cundinamarca,2026-10-15,1,Nuevo
+C-1626,Nicolas Moreno,Cartagena,Bolivar,2026-10-24,1,Nuevo
+C-1627,Daniela Hernandez,Cali,Valle del Cauca,2026-10-09,1,Nuevo
+C-1628,Daniela Rodriguez,Bucaramanga,Santander,2026-10-24,1,Nuevo
+C-1629,Daniela Torres,Pereira,Risaralda,2026-10-22,1,Nuevo
+C-1630,Camila Martinez,Bogota,Cundinamarca,2026-10-29,1,Nuevo
+C-1631,Daniela Perez,Cartagena,Bolivar,2026-10-07,1,Nuevo
+C-1632,Felipe Quintero,Pereira,Risaralda,2026-10-02,1,Nuevo
+C-1633,Nicolas Torres,Bogota,Cundinamarca,2026-10-29,1,Nuevo
+C-1634,Daniela Rodriguez,Medellin,Antioquia,2026-10-02,1,Nuevo
+C-1635,Nicolas Hernandez,Cali,Valle del Cauca,2026-10-03,2,Recurrente
+C-1636,Manuela Torres,Pereira,Risaralda,2026-10-03,1,Nuevo
+C-1637,Felipe Lopez,Bogota,Cundinamarca,2026-10-19,1,Nuevo
+C-1638,Andres Vargas,Medellin,Antioquia,2026-10-19,1,Nuevo
+C-1639,Valentina Lopez,Cartagena,Bolivar,2026-10-21,1,Nuevo
+C-1640,Mateo Quintero,Pereira,Risaralda,2026-10-13,1,Nuevo
+C-1641,Santiago Torres,Medellin,Antioquia,2026-10-23,1,Nuevo
+C-1642,Felipe Castano,Pereira,Risaralda,2026-10-10,1,Nuevo
+C-1643,Sofia Quintero,Bogota,Cundinamarca,2026-10-02,1,Nuevo
